@@ -1,6 +1,7 @@
 This page cover the basic features of if me
-User Account Creation
+# User Account Creation
 Visit if me homepage: http://www.if-me.org/
+
 
 
 Hit ‘Join’ button on top left menu.
@@ -8,7 +9,7 @@ Option to sign up with Google account credentials is also available
 
 
  
-Nav menu
+# Nav menu
 (link each bullet point to details below)
 Triggers - List your triggers and write about them in detail. 
 Moods - List moods and feelings that trigger bad habits.
