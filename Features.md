@@ -19,34 +19,34 @@ Medications - Organize medications, write notes, comment, and note refill dates
 Groups - Create or join an online support group for support, mentorship, and discussions
 Allies - Search for individuals willing to support you, or allies
 
-Triggers
+# Triggers
 Triggers Menu drops down to two sub categories
 
 Add category by clicking on symbol highlighted below
 
 
-Medications
+# Medications
 Keep track of your medication, add comments, and set a reminder for refill dates
 
 Confirmation page
 
 
 
-Strategies
+# Strategies
 
 
 Support button & commenting feature 
 
 
-Groups
+# Groups
 
 
-Allies
+# Allies
 Search for Allies to help you
 
 
 
-Account Modification
+# Account Modification
 If me logo drops down to allow you to modify account or sign out
 
 
