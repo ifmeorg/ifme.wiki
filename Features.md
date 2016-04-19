@@ -1,7 +1,7 @@
 This page cover the basic features of if me
 # User Account Creation
 Visit if me homepage: http://www.if-me.org/
-
+[https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.21.44%20AM.png?raw=true]
 
 
 Hit ‘Join’ button on top left menu.
