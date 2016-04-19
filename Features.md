@@ -8,7 +8,6 @@ Hit ‘Join’ button on top left menu.
 Option to sign up with Google account credentials is also available
  
 # Nav menu
-(link each bullet point to details below)
 Triggers - List your triggers and write about them in detail. 
 Moods - List moods and feelings that trigger bad habits.
 Categories - organize moods into categories
@@ -41,7 +40,6 @@ Confirmation page
 
 ![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.40%20AM.png?raw=true)
 
-Support button & commenting feature 
 ![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.49%20AM.png?raw=true)
 
 # Groups
@@ -53,6 +51,7 @@ Search for Allies to help you
 
 # Account Modification
 ![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.23.06%20AM.png?raw=true)
+
 If me logo drops down to allow you to modify account or sign out
 
 
