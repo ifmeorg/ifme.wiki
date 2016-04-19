@@ -8,7 +8,7 @@ Hit ‘Join’ button on top left menu.
 Option to sign up with Google account credentials is also available
  
 # Nav menu
-Triggers - List your triggers and write about them in detail.
+Triggers - List your triggers and write about them in detail. <br/>
 Moods - List moods and feelings that trigger bad habits.
 Categories - organize moods into categories
 Strategies - Detail how you’ll overcome cycle of bad habits. Create a plan.
