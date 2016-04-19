@@ -8,12 +8,18 @@ Hit ‘Join’ button on top left menu.
 Option to sign up with Google account credentials is also available
  
 # Nav menu
-Triggers - List your triggers and write about them in detail. 
+Triggers - List your triggers and write about them in detail.
+ 
 Moods - List moods and feelings that trigger bad habits.
+
 Categories - organize moods into categories
+
 Strategies - Detail how you’ll overcome cycle of bad habits. Create a plan.
+
 Medications - Organize medications, write notes, comment, and note refill dates
+
 Groups - Create or join an online support group for support, mentorship, and discussions
+
 Allies - Search for individuals willing to support you, or allies
 
 ![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.01%20AM.png?raw=true)
