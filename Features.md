@@ -25,28 +25,28 @@ Triggers Menu drops down to two sub categories
 
 Add category by clicking on symbol highlighted below
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.11%20AM.png?raw=true)
+![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/triggers-dropdown.png?raw=true)
 
 # Medications
 Keep track of your medication, add comments, and set a reminder for refill dates
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.23%20AM.png?raw=true)
+![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/medications-form.png?raw=true)
 
 Confirmation page
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.33%20AM.png?raw=true)
+![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/medications-confirmation.png?raw=true)
 
 # Strategies
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.40%20AM.png?raw=true)
+![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/strategy.png?raw=true)
 
 ![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.49%20AM.png?raw=true)
 
 # Groups
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.55%20AM.png?raw=true)
+![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/groups.png?raw=true)
 
 # Allies
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.23.00%20AM.png?raw=true)
+![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/allies.png?raw=true)
 Search for Allies to help you
 
 # Account Modification
