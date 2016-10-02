@@ -4,7 +4,7 @@ This page covers the main features of the app.
 
 Visit if me homepage: http://www.if-me.org/
 
-![](https://github.com/julianguyen/ifme/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.21.44%20AM.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/landing-page.png)
 
 Hit ‘Join’ button on top left menu.
 Option to sign up with Google account credentials is also available
@@ -24,44 +24,42 @@ Groups - A Group offers support, mentorship, and discussions on mental health. Y
 
 Allies - Loved ones who are able to interact with your Moments and Strategies. You can also form groups with them.
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.01%20AM.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/nav-menu.png)
 
 # Moments
 
 Moments Menu drops down to two sub-categories
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.06%20AM.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/moments-dropdown.png)
 
 Add category by clicking on symbol highlighted below
 
-![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/triggers-dropdown.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/add-category.png)
 
 # Medications
 
 Keep track of your medication, add comments, and set a reminder for refill dates
 
-![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/medications-form.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/medications-form.png)
 
 Confirmation page
 
-![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/medications-confirmation.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/medications-confirmation.png)
 
 # Strategies
 
-![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/strategy.png?raw=true)
-
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.22.49%20AM.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/strategy.png)
 
 # Groups
-![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/groups.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/groups.png)
 
 # Allies
-![](https://raw.github.com/julianguyen/ifme/master/public/wiki_images/allies.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/allies.png)
 Search for Allies to help you
 
 # Account Modification
 
-![](https://github.com/julianguyen/ifme/blob/master/public/ifme%20wiki%20images/Screen%20Shot%202016-03-31%20at%208.23.06%20AM.png?raw=true)
+![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/account-dropdown.png)
 
 If me logo drops down to allow you to modify account or sign out
 
