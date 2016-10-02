@@ -6,7 +6,7 @@ Visit if me homepage: http://www.if-me.org/
 
 ![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/landing-page.png)
 
-Hit ‘Join’ button on top left menu.
+Hit "Join" button on the menu found on the top-left corner
 Option to sign up with Google account credentials is also available
  
 # Nav menu
