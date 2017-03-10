@@ -1,8 +1,8 @@
 # Internal Mentors
-* Bruno Casali @brunoocasali
-* Susan Esho @andela-oesho
-* Julia Nguyen @julianguyen
-* Nick Ma @nma
+* Bruno Casali [@brunoocasali](https://github.com/brunoocasali)
+* Susan Esho [@andela-oesho](https://github.com/andela-oesho)
+* Julia Nguyen [@julianguyen](https://github.com/julianguyen)
+* Nick Ma [@nma](https://github.com/nma)
 
 # Teams and Mentors
 
