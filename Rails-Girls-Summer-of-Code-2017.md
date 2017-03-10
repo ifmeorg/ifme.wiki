@@ -3,3 +3,20 @@
 # Teams
 
 # Projects
+
+## Feature Work
+* [More writing prompts for Moments](https://github.com/julianguyen/ifme/issues/425)
+* [Invite multiple people by email](https://github.com/julianguyen/ifme/issues/424)
+* [Add a "Add to Google Calendar" button on a group meeting event](https://github.com/julianguyen/ifme/issues/113)
+* [Draft and published mode for Moments and Strategies](https://github.com/julianguyen/ifme/issues/10)
+
+## UI Work
+* [Add dropshadow on modal titlebar upon scrolling](https://github.com/julianguyen/ifme/issues/375)
+* [Improve UX in Moments/Strategies sidebar](https://github.com/julianguyen/ifme/issues/333)
+
+## Refactoring Work
+* [Refactor code for setting up premade content](https://github.com/julianguyen/ifme/issues/410)
+
+## Testing Work
+* [Use jasmine-jquery in JS tests](https://github.com/julianguyen/ifme/issues/362)
+* [JS tests for missing specs](https://github.com/julianguyen/ifme/issues/363)
