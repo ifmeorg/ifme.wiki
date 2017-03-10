@@ -1,5 +1,8 @@
 # Internal Mentors
+Bruno Casali @brunoocasali
+Susan Esho @andela-oesho
 Julia Nguyen @julianguyen
+Nick Ma @nma
 
 # Teams and Mentors
 
