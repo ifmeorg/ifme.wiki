@@ -13,6 +13,8 @@
 * [Invite multiple people by email](https://github.com/julianguyen/ifme/issues/424)
 * [Add a "Add to Google Calendar" button on a group meeting event](https://github.com/julianguyen/ifme/issues/113)
 * [Draft and published mode for Moments and Strategies](https://github.com/julianguyen/ifme/issues/10)
+* _Proposed_ Private API
+* _Proposed_ React Native for mobile apps
 
 ## UI Work
 * [Add dropshadow on modal titlebar upon scrolling](https://github.com/julianguyen/ifme/issues/375)
