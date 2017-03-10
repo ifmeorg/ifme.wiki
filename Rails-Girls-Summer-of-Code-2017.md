@@ -1,6 +1,7 @@
-# Mentors
+# Internal Mentors
+Julia Nguyen @julianguyen
 
-# Teams
+# Teams and Mentors
 
 # Projects
 
