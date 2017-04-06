@@ -6,6 +6,10 @@
 
 # Teams and Mentors
 
+* Codeaholics
+* Jona Azizaj [@jonatoni](https://github.com/jonatoni)
+* Xheni Myrtaj [@xh3n1](https://github.com/xh3n1)
+
 # Projects
 
 ## Feature Work
