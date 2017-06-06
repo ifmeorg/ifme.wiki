@@ -23,11 +23,7 @@
 * _Proposed_ - Moments chat bot integration
 
 ## UI Work
-* [Add dropshadow on modal titlebar upon scrolling](https://github.com/julianguyen/ifme/issues/375)
 * [Improve UX in Moments/Strategies sidebar](https://github.com/julianguyen/ifme/issues/333)
-
-## Refactoring Work
-* [Refactor code for setting up premade content](https://github.com/julianguyen/ifme/issues/410)
 
 ## Testing Work
 * [Use jasmine-jquery in JS tests](https://github.com/julianguyen/ifme/issues/362)
