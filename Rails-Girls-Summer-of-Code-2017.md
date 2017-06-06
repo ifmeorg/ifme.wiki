@@ -19,6 +19,8 @@
 * [Draft and published mode for Moments and Strategies](https://github.com/julianguyen/ifme/issues/10)
 * _Proposed_ - Private API
 * _Proposed_ - React Native for mobile apps
+* _Proposed_ - Secret share Moments posts
+* _Proposed_ - Moments chat bot integration
 
 ## UI Work
 * [Add dropshadow on modal titlebar upon scrolling](https://github.com/julianguyen/ifme/issues/375)
