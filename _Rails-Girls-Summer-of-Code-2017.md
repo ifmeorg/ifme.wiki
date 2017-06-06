@@ -1,1 +1,0 @@
-Rails Girls Summer of Code 2017
