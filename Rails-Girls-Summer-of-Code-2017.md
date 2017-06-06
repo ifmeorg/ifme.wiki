@@ -17,9 +17,9 @@
 * [Invite multiple people by email](https://github.com/julianguyen/ifme/issues/424)
 * [Add a "Add to Google Calendar" button on a group meeting event](https://github.com/julianguyen/ifme/issues/113)
 * [Draft and published mode for Moments and Strategies](https://github.com/julianguyen/ifme/issues/10)
-* _Proposed_ - Private API
+* [Private API](https://github.com/julianguyen/ifme/issues/454)
+* [Secret Share Moments](https://github.com/julianguyen/ifme/issues/455)
 * _Proposed_ - React Native for mobile apps
-* _Proposed_ - Secret share Moments posts
 * _Proposed_ - Moments chat bot integration
 
 ## UI Work
