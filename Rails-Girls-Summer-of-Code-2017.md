@@ -26,5 +26,4 @@
 * [Improve UX in Moments/Strategies sidebar](https://github.com/julianguyen/ifme/issues/333)
 
 ## Testing Work
-* [Use jasmine-jquery in JS tests](https://github.com/julianguyen/ifme/issues/362)
 * [JS tests for missing specs](https://github.com/julianguyen/ifme/issues/363)
