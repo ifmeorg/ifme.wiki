@@ -4,8 +4,20 @@ In general, we want people to do cross-browser and device testing. An example of
 
 ## Browsers
 
-* Browsers: Chrome, Safari, Firefox, IE (> 10), Edge, Opera
-* Platforms: macOS, Linux, Windows, iOS, Android (> 4)
+* Browsers:
+  * Chrome (>= 24)
+  * Safari (>= 6.1)
+  * Mobile Safari (>= 7.1)
+  * Firefox (>= 23)
+  * IE (>= 10)
+  * Edge
+  * Opera (>= 15)
+* Platforms:
+  * macOS
+  * Linux
+  * Windows
+  * iOS
+  * Android (>= 4.4)
 
 If you have a limited amount of time to do testing, test the most common browsers/platforms first. For example, if you test only Chrome for desktop browsers, you have a 63.5% market coverage. Add Firefox, and that nets you another 13.9% market coverage, so those two browsers alone covers 77.4% of our desktop users.
 
