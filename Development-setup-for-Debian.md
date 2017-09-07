@@ -20,10 +20,10 @@
 4. If not, refer to the PostgreSQL documentation for [Starting the Database Server][pg-start] (you may need to select your version at the top of the page).
 
 ## Get Ruby & Rails
-Follow Digital Ocean's [tutorial to install RVM, Ruby, and Rails][rvm] with the versions indicated in `README.md`.
+Follow Digital Ocean's [tutorial to install RVM, Ruby, and Rails][rvm] with the versions indicated in [`README.md`](https://github.com/julianguyen/ifme/blob/master/README.md#installation).
 
 ## Get the required gems
-Follow instructions in the following `README.md` sections as written:
+Follow instructions in the following [`README.md`](https://github.com/julianguyen/ifme/blob/master/README.md#gems-after-updating-or-installing-ruby) sections as written:
 * Gems: After updating or installing Ruby
 * Updating An Existing Rails Installation
 * Install Gems
@@ -31,7 +31,7 @@ Follow instructions in the following `README.md` sections as written:
 Errors may occur while building/installing gems because additional software is needed (e.g., g++). Read any error messages carefully, install the necessary Debian package(s), and try again. Also pay close attention to any post-install messages. Some gems may need additional software at run-time that wasn't required for installation (e.g., graphviz for ruby-graphviz).
 
 ## Configure and run if me
-Instructions in `README.md` from **Configuration Files** onward can be followed as written.
+Instructions in [`README.md`](https://github.com/julianguyen/ifme/blob/master/README.md#configuration-files) from **Configuration Files** onward can be followed as written.
 
 ## Database errors
 The instructions for [PostgreSQL Bad Connection][pg-bad] may be help resolve various database errors you might encounter. If you're still having problems, try setting `PSQL_HOST="localhost"` in `config/env/test.env` and `config/env/development.env`.
