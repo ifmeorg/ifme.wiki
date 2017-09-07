@@ -23,7 +23,7 @@
 Follow Digital Ocean's [tutorial to install RVM, Ruby, and Rails][rvm] with the versions indicated in [`README.md`](https://github.com/julianguyen/ifme/blob/master/README.md#installation).
 
 ## Get the required gems
-Follow instructions in the following [`README.md`](https://github.com/julianguyen/ifme/blob/master/README.md#gems-after-updating-or-installing-ruby) sections as written:
+Follow instructions in the following [`README.md`](https://github.com/julianguyen/ifme/blob/master/README.md#installation) sections as written (hint:expand the sub-heading `Install Ruby on Rails`:
 * Gems: After updating or installing Ruby
 * Updating An Existing Rails Installation
 * Install Gems
