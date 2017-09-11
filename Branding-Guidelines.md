@@ -10,4 +10,4 @@ DON'T
 * Use a translation of the name. In Spanish `si yo`
 
 DO
-* Use a translation after **if me** to clarify its meaning in the other language, e.g. in Vietnamese, "Join if me" `Tham gia **if me** (dịch là **nếu tôi**)`
+* Use a translation after **if me** to clarify its meaning in the other language, e.g. in Vietnamese, "Join if me" `Tham gia if me (dịch là "nếu tôi")`
