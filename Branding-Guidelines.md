@@ -1,3 +1,13 @@
 # Name
 
-The name of the project is **if me**, all lowercase, and a single space between the words **if** and **me** (no other punctuation mark).
+**if me**
+
+The project name is all lowercase, with a single space between the words **if** and **me**.
+
+DON'T
+* Put any punctuation marks between **if** and **me**. `if-me`
+* Capitalize the name. `IF ME`
+* Use a translation of the name. In Spanish `si yo`
+
+DO
+* Use a translation after **if me** to clarify its meaning in the other language, e.g. in Vietnamese, "Join if me" `Tham gia **if me** (dịch là **nếu tôi**)`
