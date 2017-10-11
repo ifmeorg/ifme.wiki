@@ -8,7 +8,7 @@ For example:
 
 It is **highly** recommended that you work on translations with another fluent individual. They don't have to be a developer. Having a second pair of eyes will help catch translation errors!
 
-In every existing main translation file e.g. ptbr.yml, a key/value for the new language
+In every existing main translation file e.g. ptbr.yml, add an entry for the new language
 
 ```
   languages:
@@ -34,5 +34,3 @@ Please do manual testing. View the app on your local development environment and
 We have automated tests for i18n to make sure things don't go wrong.
 
 Please add your new translation files to the `LOCALES_FILES` object in `spec/support/compare_locales_support.rb` and add tests to `spec/compare_locales_support_spec.rb`.
-
-
