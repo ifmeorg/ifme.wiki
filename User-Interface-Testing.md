@@ -1,5 +1,3 @@
-# User Interface
-
 In general, we want people to do cross-browser and device testing. An example of a free tool is [Browserling](https://www.browserling.com).
 
 ## Browsers
