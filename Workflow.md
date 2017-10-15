@@ -1,5 +1,3 @@
-# Workflow
-
 ## Static Code Analysis
 
 These tools helps us to find bugs and ensure quality without having to execute code.
