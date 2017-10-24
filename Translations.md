@@ -38,4 +38,5 @@ Please add your new translation files to the `LOCALES_FILES` object in `spec/sup
 # Dotting your i's and crossing your t's
 
 Your branch will be out of sync over time, and keys may be changed or added to the master branch. After syncing your branch to master you can run some tools to check against these changes to help identify them. The repository [sexybiggetje/ifme-languagetools](https://github.com/sexybiggetje/ifme-languagetools) contains scripts for comparing locales and offers writing style suggestions using a LanguageTool.org instance.
-Useful utilities for finishing up your hard work.
+
+Huge thanks to @sexybiggetje, who translated our site to Dutch, for working on this tool!
