@@ -24,6 +24,7 @@ Add locale initials to:
 * `set_locale` method in `app/controllers/application_controller.rb`
 * `validates :locale` inclusion array in `app/models/user.rb`
 * `config.i18n.available_locales` array in `config/application.rb`
+* the locale shortcut array in `config/routes.rb`
 
 Add language to announcement banner that shows up on our English pages by updating the `translationsAnnouncement` method in `app/assets/javascripts/announcement.js`.
 
