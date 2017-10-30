@@ -67,3 +67,11 @@ rake jasmine:ci
 cd client/
 yarn test:watch
 ```
+
+### Refreshing your If Me test directory
+
+Apart from [syncing the codebase](https://github.com/julianguyen/ifme/wiki/Pull-Requests-&-Syncing#syncing), you must periodically update and migrate the database before running If Me locally. From inside your If Me test directory, please run the following commands before reporting any problems encountered while starting the app:
+
+1. `gem update`
+2. `bundle install`
+3. `bin/rails db:migrate RAILS_ENV=development`
