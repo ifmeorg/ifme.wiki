@@ -18,7 +18,9 @@ In every existing main translation file e.g. ptbr.yml, add an entry for the new 
      sv: Svenska
 ```
 
-# Adding New Locale to i18n
+# Developer Specific
+
+## Adding New Locale to i18n
 
 Add locale initials to:
 * `set_locale` method in `app/controllers/application_controller.rb`
@@ -27,7 +29,7 @@ Add locale initials to:
 
 Add language to announcement banner that shows up on our English pages by updating the `translationsAnnouncement` method in `app/assets/javascripts/announcement.js`.
 
-# Testing
+## Testing
 
 Please do manual testing. View the app on your local development environment and ensure everything is a-ok.
 
@@ -35,7 +37,7 @@ We have automated tests for i18n to make sure things don't go wrong.
 
 Please add your new translation files to the `LOCALES_FILES` object in `spec/support/compare_locales_support.rb` and add tests to `spec/compare_locales_support_spec.rb`.
 
-# Dotting your i's and crossing your t's
+## Dotting your i's and crossing your t's
 
 Your branch will be out of sync over time, and keys may be changed or added to the master branch. After syncing your branch to master you can run some tools to check against these changes to help identify them. The repository [sexybiggetje/ifme-languagetools](https://github.com/sexybiggetje/ifme-languagetools) contains scripts for comparing locales and offers writing style suggestions using a LanguageTool.org instance.
 
