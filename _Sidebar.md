@@ -1,7 +1,7 @@
 ## General
 [Branding Guidelines](https://github.com/julianguyen/ifme/wiki/Branding-Guidelines)
 
-[Features](https://github.com/julianguyen/ifme/wiki/Features)
+[App Features](https://github.com/julianguyen/ifme/wiki/Features)
 
 [Rails Girls Summer of Code 2017](https://github.com/julianguyen/ifme/wiki/Rails-Girls-Summer-of-Code-2017)
 
