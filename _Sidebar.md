@@ -1,31 +1,33 @@
 ## General
-[Branding Guidelines](https://github.com/julianguyen/ifme/wiki/Branding-Guidelines)
 
-[App Features](https://github.com/julianguyen/ifme/wiki/App-Features)
+[Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
 
-[Translations](https://github.com/julianguyen/ifme/wiki/Translations)
+[App Features](https://github.com/ifmeorg/ifme/wiki/App-Features)
 
-[Changelog](https://github.com/julianguyen/ifme/wiki/Changelog)
+[Translations](https://github.com/ifmeorg/ifme/wiki/Translations)
+
+[Changelog](https://github.com/ifmeorg/ifme/wiki/Changelog)
+
 
 ## Development
-[Code Testing](https://github.com/julianguyen/ifme/wiki/Code-Testing)
 
-[Common Dev Environment Errors](https://github.com/julianguyen/ifme/wiki/Common-Dev-Environment-Errors)
+[Workflow](https://github.com/ifmeorg/ifme/wiki/Workflow)
 
-[Development setup for Debian](https://github.com/julianguyen/ifme/wiki/Development-setup-for-Debian)
+[Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
 
-[Pull Requests & Syncing](https://github.com/julianguyen/ifme/wiki/Pull-Requests-&-Syncing)
+[Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
 
-[React](https://github.com/julianguyen/ifme/wiki/React)
+[Development setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
 
-[Setup Google Auth for Testing](https://github.com/julianguyen/ifme/wiki/Setup-Google-Auth-for-Testing)
+[Pull Requests & Syncing](https://github.com/ifmeorg/ifme/wiki/Pull-Requests-&-Syncing)
 
-[Workflow](https://github.com/julianguyen/ifme/wiki/Workflow)
+[React](https://github.com/ifmeorg/ifme/wiki/React)
+
+[Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
+
 
 ## Design
-[Design](https://github.com/julianguyen/ifme/wiki/Design)
 
-[User Interface Testing](https://github.com/julianguyen/ifme/wiki/User-Interface-Testing)
+[Design](https://github.com/ifmeorg/ifme/wiki/Design)
 
-## Blog
-
+[User Interface Testing](https://github.com/ifmeorg/ifme/wiki/User-Interface-Testing)
