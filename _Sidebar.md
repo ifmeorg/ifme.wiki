@@ -23,7 +23,7 @@
 
 [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
 
-[UI Components](https://github.com/ifmeorg/ifme/wiki/React)
+[UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
 
 ## Design
 
