@@ -3,16 +3,16 @@ Table of Contents
 
    * [Folder structure](#folder-structure)
    * [Development environment](#development-environment)
-   * [Development considerations](#development-considerations)
-      * [Static code analysis](#static-code-analysis)
-         * [JSHint for <em>Origin</em>](#jshint-for-origin)
-         * [ESLint for <em>Kujali</em>](#eslint-for-kujali)
-         * [Flow for <em>Kujali</em>](#flow-for-kujali)
+   * [Technical design considerations](#technical-design-considerations)
       * [Internationalization/Localization (i18n/l10n)](#internationalizationlocalization-i18nl10n)
-      * [Test automation (unit tests)](#test-automation-unit-tests)
-         * [<em>Origin</em>](#origin)
-         * [<em>Kujali</em>](#kujali)
       * [Browser/platform support](#browserplatform-support)
+   * [Code Quality](#code-quality)
+      * [JSHint for <em>Origin</em>](#jshint-for-origin)
+      * [ESLint for <em>Kujali</em>](#eslint-for-kujali)
+      * [Flow for <em>Kujali</em>](#flow-for-kujali)
+   * [Unit test automation](#unit-test-automation)
+      * [<em>Origin</em>](#origin)
+      * [<em>Kujali</em>](#kujali)
    * [NPM package dependency](#npm-package-dependency)
       * [Flow types](#flow-types)
 
@@ -34,39 +34,7 @@ yarn && yarn storybook
 
 Once you start it, type the localhost address in your browser indicated by the terminal.
 
-# Development considerations
-
-## Static code analysis
-
-There are tools which can help us to find bugs and ensure quality without having to execute code.
-
-### JSHint for _Origin_
-
-```
-bundle exec rake jshint
-```
-
-Note that there are currently a lot of JSHint errors, so do not expect to run JSHint and have it pass without errors. However, it may prove useful for highlighting errors in the file you are working on. You can read about JSHint [here](http://jshint.com/docs/).
-
-### ESLint for _Kujali_
-
-```
-cd client
-yarn lint:eslint
-```
-
-You can read about ESLint [here](https://eslint.org/).
-
-### Flow for _Kujali_
-
-We use Flow to be able to annotate types in JavaScript (since JavaScript is inherently an untyped language). You can read about Flow [here](https://flow.org).
-
-To run flow checks:
-
-```
-cd client
-yarn lint:flow
-```
+# Technical design considerations
 
 ## Internationalization/Localization (i18n/l10n)
 
@@ -97,11 +65,47 @@ export default class OkButton extends React.Component<any> {
 <OkButton text={localeBundle.OK} />
 ```
 
-## Test automation (unit tests)
+## Browser/platform support
+
+As you are developing your components, it would be a good idea to manually and visually test it in different browsers and devices. An example of a free tool is [Browserling](https://www.browserling.com). Please refer to [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design) for a list of browsers/platforms we should strive to support.
+
+# Code quality
+
+There are tools which can help us to find bugs and ensure quality without having to execute code.
+
+## JSHint for _Origin_
+
+```
+bundle exec rake jshint
+```
+
+Note that there are currently a lot of JSHint errors, so do not expect to run JSHint and have it pass without errors. However, it may prove useful for highlighting errors in the file you are working on. You can read about JSHint [here](http://jshint.com/docs/).
+
+## ESLint for _Kujali_
+
+```
+cd client
+yarn lint:eslint
+```
+
+You can read about ESLint [here](https://eslint.org/).
+
+## Flow for _Kujali_
+
+We use Flow to be able to annotate types in JavaScript (since JavaScript is inherently an untyped language). You can read about Flow [here](https://flow.org).
+
+To run flow checks:
+
+```
+cd client
+yarn lint:flow
+```
+
+# Unit test automation
 
 This section is primarily concerned with unit tests. For integration tests, we use Selenium running in Chrome, written in RSpec. See [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing).
 
-### _Origin_
+## _Origin_
 
 We use [Jasmine](https://jasmine.github.io/) to write the tests, which are located in `spec/javascripts`. Make sure PhantomJS is installed locally, either through their [website](http://phantomjs.org) or by running `brew install phantomjs`.
 
@@ -109,7 +113,7 @@ To run the tests in GUI mode, in a new terminal window, run `rake jasmine`, then
 
 To run the tests in CLI mode, run `rake jasmine:ci`.
 
-### _Kujali_
+## _Kujali_
 
 We use [Karma](https://karma-runner.github.io) to run unit tests written in [Jasmine](https://jasmine.github.io/), and [Enzyme](http://airbnb.io/enzyme/) to assist with writing tests for React components.
 
@@ -136,10 +140,6 @@ You can also run the tests in watch mode while developing the tests:
 cd client
 yarn test:watch
 ```
-
-## Browser/platform support
-
-As you are developing your components, it would be a good idea to test it in different browsers and devices. An example of a free tool is [Browserling](https://www.browserling.com). Please refer to [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design) for a list of browsers/platforms we should strive to support.
 
 # NPM package dependency
 
