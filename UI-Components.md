@@ -1,0 +1,95 @@
+# Folder structure
+
+The UI is served up by the Rails application using eRuby HTML templates (in the `app/views` folder), which in turn contains `<script>` tags that load up JavaScript bundles. There are two main JavaScript codebases:
+
+1. **Origin** in `app/assets/javascripts`, which the app is currently mostly written in, uses jQuery, and is no longer considered the latest best practice for web applications.
+2. **Kujali** in `client/app/bundles` is written in React, is currently work in progress. Part of this new codebase is also revamping the UI/UX design of the application.
+
+# Development environment
+
+For the Kujali codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
+
+```
+cd client
+yarn && yarn storybook
+```
+
+Once you start it, type the localhost address in your browser indicated by the terminal.
+
+# Development considerations
+
+## Static code analysis
+
+There are tools which can help us to find bugs and ensure quality without having to execute code.
+
+### JSHint for _Origin_
+
+```
+bundle exec rake jshint
+```
+
+You can read about JSHint [here](http://jshint.com/docs/).
+
+### ESLint for _Kujali_
+
+```
+cd client
+yarn lint:eslint
+```
+
+You can read about ESLint [here](https://eslint.org/).
+
+### Flow for _Kujali_
+
+```
+cd client
+yarn lint:flow
+```
+
+You can read about Flow [here](https://flow.org/en/).
+
+## Internationalization/Localization (i18n/l10n)
+
+In order for UI components to be reusable across multiple languages and locales, you will want to be able to pass-in text that could be written in any language. For example, creating an OK button:
+
+**Not i18n-friendly**
+```
+export default class OkButton extends React.Component<any> {
+  render() {
+    return <button {...this.props}>OK</button>;
+  }
+}
+
+// The JSX would be used like this
+<OkButton />
+```
+
+**i18n-friendly**
+```
+export default class OkButton extends React.Component<any> {
+  render() {
+    const { text, ...props } = this.props;
+    return <button {...props}>{text}</button>;
+  }
+}
+
+// The JSX would be used like this
+<OkButton text={localeBundle.OK} />
+```
+
+## Test automation
+
+We use [Karma](https://karma-runner.github.io) to run unit tests written in [Jasmine](https://jasmine.github.io/), and [Enzyme](http://airbnb.io/enzyme/) to assist with writing tests for React components.
+
+Generally you create tests within a `__tests__` folder as the React component you created. So for example, if you created a React component as `client/app/bundles/shared/components/Logo.jsx`, then you can write your test for this component within `client/app/bundles/shared/components/__tests__/Logo.spec.jsx`. Note that test files should always be in a `__tests__` folder, and end in a `*.spec.jsx` file extension.
+
+## NPM package dependency
+
+Some NPM packages have flow type enabled but fail the flow checks (e.g. radium) because it relies on an older Flow version compared to the main project. You'll want to put the package path under the `[ignore]` section of `client/.flowconfig`, for example:
+
+```
+[ignore]
+.*/node_modules/radium/.*
+```
+
+If you're wondering why we don't just ignore the entire `node_modules` folder, it's because some NPM Packages _do_ have correct type definitions, and we don't want to ignore those.
