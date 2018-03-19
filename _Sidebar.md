@@ -21,13 +21,10 @@
 
 [Pull Requests & Syncing](https://github.com/ifmeorg/ifme/wiki/Pull-Requests-&-Syncing)
 
-[React](https://github.com/ifmeorg/ifme/wiki/React)
-
 [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
 
+[UI Components](https://github.com/ifmeorg/ifme/wiki/React)
 
 ## Design
-
-[Design](https://github.com/ifmeorg/ifme/wiki/Design)
 
 [User Interface Testing](https://github.com/ifmeorg/ifme/wiki/User-Interface-Testing)
