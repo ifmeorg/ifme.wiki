@@ -12,6 +12,7 @@ Table of Contents
       * [Test automation (unit tests)](#test-automation-unit-tests)
          * [<em>Origin</em>](#origin)
          * [<em>Kujali</em>](#kujali)
+      * [Browser/platform support](#browserplatform-support)
    * [NPM package dependency](#npm-package-dependency)
       * [Flow types](#flow-types)
 
