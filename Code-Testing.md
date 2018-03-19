@@ -44,30 +44,6 @@ Then at your project root directory:
 rspec
 ```
 
-### Jasmine for Rails JavaScript
-
-Make sure PhantomJS is installed locally, either through their
-[website](http://phantomjs.org) or by running `brew install phantomjs`.
-
-#### GUI Version
-
-In a new terminal window, run `rake jasmine`.
-
-To view the test results, go to `http://localhost:8888`.
-
-#### Command Line Version
-
-```
-rake jasmine:ci
-```
-
-### Jasmine for React JavaScript
-
-```
-cd client/
-yarn test:watch
-```
-
 ### Refreshing your If Me test directory
 
 Apart from [syncing the codebase](https://github.com/julianguyen/ifme/wiki/Pull-Requests-&-Syncing#syncing), you must periodically update and migrate the database before running If Me locally. From inside your If Me test directory, please run the following commands before reporting any problems encountered while starting the app:
