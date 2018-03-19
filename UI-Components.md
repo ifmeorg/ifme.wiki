@@ -81,7 +81,15 @@ export default class OkButton extends React.Component<any> {
 
 We use [Karma](https://karma-runner.github.io) to run unit tests written in [Jasmine](https://jasmine.github.io/), and [Enzyme](http://airbnb.io/enzyme/) to assist with writing tests for React components.
 
-Generally you create tests within a `__tests__` folder as the React component you created. So for example, if you created a React component as `client/app/bundles/shared/components/Logo.jsx`, then you can write your test for this component within `client/app/bundles/shared/components/__tests__/Logo.spec.jsx`. Note that test files should always be in a `__tests__` folder, and end in a `*.spec.jsx` file extension.
+Generally you create tests within a `__tests__` folder as the React component you created. So for example, if you created a React component as
+
+`client/app/bundles/shared/components/Logo.jsx`
+
+then you can write your test for this component within 
+
+`client/app/bundles/shared/components/__tests__/Logo.spec.jsx`
+
+Note that test files should always be in a `__tests__` folder, and end in a `*.spec.jsx` file extension.
 
 ## NPM package dependency
 
