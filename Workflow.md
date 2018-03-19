@@ -2,6 +2,8 @@
 
 `foreman start -f Procfile.dev`
 
+# Static Code Analysis
+
 ## Rubocop for Ruby
 
 ```
@@ -9,6 +11,10 @@ rubocop
 ```
 
 You can read about Rubocop [here](http://rubocop.readthedocs.io/en/latest/).
+
+## UI
+
+See [UI Components (Code quality)](https://github.com/ifmeorg/ifme/wiki/UI-Components#code-quality)
 
 # Committing Work
 
