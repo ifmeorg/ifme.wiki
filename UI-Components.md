@@ -136,6 +136,10 @@ cd client
 yarn test:watch
 ```
 
+## Browser/platform support
+
+As you are developing your components, it would be a good idea to test it in different browsers and devices. An example of a free tool is [Browserling](https://www.browserling.com). Please refer to [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design) for a list of browsers/platforms we should strive to support.
+
 # NPM package dependency
 
 ## Flow types
