@@ -1,3 +1,20 @@
+Table of Contents
+=================
+
+   * [Folder structure](#folder-structure)
+   * [Development environment](#development-environment)
+   * [Development considerations](#development-considerations)
+      * [Static code analysis](#static-code-analysis)
+         * [JSHint for <em>Origin</em>](#jshint-for-origin)
+         * [ESLint for <em>Kujali</em>](#eslint-for-kujali)
+         * [Flow for <em>Kujali</em>](#flow-for-kujali)
+      * [Internationalization/Localization (i18n/l10n)](#internationalizationlocalization-i18nl10n)
+      * [Test automation (unit tests)](#test-automation-unit-tests)
+         * [<em>Origin</em>](#origin)
+         * [<em>Kujali</em>](#kujali)
+      * [NPM package dependency](#npm-package-dependency)
+         * [Flow types](#flow-types)
+
 # Folder structure
 
 The UI is served up by the Rails application using eRuby HTML templates (in the `app/views` folder), which in turn contains `<script>` tags that load up JavaScript bundles. There are two main JavaScript codebases:
