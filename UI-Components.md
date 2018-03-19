@@ -12,8 +12,8 @@ Table of Contents
       * [Test automation (unit tests)](#test-automation-unit-tests)
          * [<em>Origin</em>](#origin)
          * [<em>Kujali</em>](#kujali)
-      * [NPM package dependency](#npm-package-dependency)
-         * [Flow types](#flow-types)
+   * [NPM package dependency](#npm-package-dependency)
+      * [Flow types](#flow-types)
 
 # Folder structure
 
@@ -136,9 +136,9 @@ cd client
 yarn test:watch
 ```
 
-## NPM package dependency
+# NPM package dependency
 
-### Flow types
+## Flow types
 
 Some NPM packages have flow type enabled but fail the flow checks (e.g. radium) because it relies on an older Flow version compared to the main project. You'll want to put the package path under the `[ignore]` section of `client/.flowconfig`, for example:
 
