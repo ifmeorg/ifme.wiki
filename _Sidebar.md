@@ -13,6 +13,8 @@
 
 [Workflow](https://github.com/ifmeorg/ifme/wiki/Workflow)
 
+[UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
+
 [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
 
 [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
@@ -23,8 +25,6 @@
 
 [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
 
-[UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
-
 ## Design
 
-[User Interface Testing](https://github.com/ifmeorg/ifme/wiki/User-Interface-Testing)
+[UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
