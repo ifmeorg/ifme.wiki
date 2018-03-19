@@ -6,7 +6,7 @@ Table of Contents
    * [Technical design considerations](#technical-design-considerations)
       * [Internationalization/Localization (i18n/l10n)](#internationalizationlocalization-i18nl10n)
       * [Browser/platform support](#browserplatform-support)
-   * [Code Quality](#code-quality)
+   * [Code quality](#code-quality)
       * [JSHint for <em>Origin</em>](#jshint-for-origin)
       * [ESLint for <em>Kujali</em>](#eslint-for-kujali)
       * [Flow for <em>Kujali</em>](#flow-for-kujali)
