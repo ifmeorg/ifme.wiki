@@ -4,8 +4,13 @@ All React components are located in the `client/app/bundles` folder.
 
 # Development environment
 
-The development environment for React components is the [Storybook](https://github.com/storybooks/storybook) app.
+# UI Development Environment
+
+We use [Storybook](https://storybook.js.org) for interactive development and testing for our React UI components.
+
 ```
 cd client
 yarn && yarn storybook
 ```
+
+Once you start it, type the localhost address in your browser indicated by the terminal.
