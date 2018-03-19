@@ -25,7 +25,7 @@ The UI is served up by the Rails application using eRuby HTML templates (in the 
 
 # Development environment
 
-For the Kujali codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
+For the _Kujali_ codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
 
 ```
 cd client
