@@ -28,7 +28,7 @@ There are tools which can help us to find bugs and ensure quality without having
 bundle exec rake jshint
 ```
 
-You can read about JSHint [here](http://jshint.com/docs/).
+Note that there are currently a lot of JSHint errors, so do not expect to run JSHint and have it pass without errors. However, it may prove useful for highlighting errors in the file you are working on. You can read about JSHint [here](http://jshint.com/docs/).
 
 ### ESLint for _Kujali_
 
