@@ -79,7 +79,9 @@ export default class OkButton extends React.Component<any> {
 <OkButton text={localeBundle.OK} />
 ```
 
-## Test automation
+## Test automation (unit tests)
+
+This section is primarily concerned with unit tests. For integration tests, we use Selenium running in Chrome, written in RSpec. See [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing).
 
 ### _Origin_
 
