@@ -32,7 +32,7 @@ cd client
 yarn && yarn storybook
 ```
 
-Once you start it, type the localhost address in your browser indicated by the terminal.
+Once you start it, type the localhost address in your browser indicated by the terminal. You can develop your React components in here by creating a `*.stories.jsx` file inside the `client/app/stories` folder. Look at the other existing stories as inspiration.
 
 # Technical design considerations
 
