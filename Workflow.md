@@ -1,6 +1,8 @@
 # Running the app
 
-`yarn && yarn start`
+```
+yarn && yarn start
+```
 
 # Static Code Analysis
 
