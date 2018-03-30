@@ -1,6 +1,6 @@
 # Running the app
 
-`foreman start -f Procfile.dev`
+`yarn && yarn start`
 
 # Static Code Analysis
 
