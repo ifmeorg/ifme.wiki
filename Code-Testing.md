@@ -42,6 +42,9 @@ yarn build:test
 Then at your project root directory:
 ```
 rspec
+
+# For specific tests
+rspec spec/services/profile_picture_spec.rb
 ```
 
 ### Refreshing your If Me test directory
