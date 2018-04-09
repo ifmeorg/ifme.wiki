@@ -28,8 +28,6 @@ Add locale initials to:
 * `validates :locale` inclusion array in `app/models/user.rb`
 * `config.i18n.available_locales` array in `config/application.rb`
 
-Add language to announcement banner that shows up on our English pages by updating the `translationsAnnouncement` method in `app/assets/javascripts/announcement.js`.
-
 ### React
 We'll want to add the locale initials to `client/app/libs/i18n/I18nSetup.js`
 * e.g. `import xx from 'react-intl/locale-data/xx';`
