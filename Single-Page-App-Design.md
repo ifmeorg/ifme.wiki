@@ -8,6 +8,8 @@ The goal of this document is to outline the transition of the _if me_ applicatio
 
 The Rails application will use [react_on_rails](https://github.com/shakacode/react_on_rails) gem for inclusion of modern NodeJS based projects inside the Rails asset pipeline.
 
+## Server-side rendering / isomorphism
+
 ## API
 
 RESTful or GraphQL?
