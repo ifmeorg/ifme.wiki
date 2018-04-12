@@ -1,5 +1,4 @@
-
-# _if me_ Single-Page App Design
+# Overview
 
 The goal of this document is to outline the transition of the _if me_ application to become a modern web experience. This document assumes you have basic familiarity with Rails and its accompanying folder structure.
 
