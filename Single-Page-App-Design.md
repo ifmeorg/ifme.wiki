@@ -12,7 +12,8 @@ The Rails application will use [react_on_rails](https://github.com/shakacode/rea
 
 ## API
 
-RESTful or GraphQL?
+* RESTful or GraphQL?
+* Documentation?
 
 ## Bundling and deployment
 
