@@ -11,6 +11,8 @@
 
 ## Development
 
+[SPA Design](https://github.com/ifmeorg/ifme/wiki/if-me-Single-Page-App-Design)
+
 [Workflow](https://github.com/ifmeorg/ifme/wiki/Workflow)
 
 [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
