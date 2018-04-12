@@ -1,3 +1,4 @@
+
 # Overview
 
 The goal of this document is to outline the transition of the _if me_ application to become a modern web experience. This document assumes you have basic familiarity with Rails and its accompanying folder structure.
@@ -23,19 +24,11 @@ Webpack, dynamic chunking
 
 ### Asset location and code generation
 
-The I18N feature is provided by [react_on_rails](https://github.com/shakacode/react_on_rails) to allow our NodeJS application to inherit from the work on the Rails side. The process by which the rails application generates the I18N configs is by reading the default Rails I18N file locations.
-```
-config/locales/*.yml
-```
-From there we can use the react_on_rails rake tasks to generate JavaScript consumable locale files.
+The I18N feature is provided by [react_on_rails](https://github.com/shakacode/react_on_rails) to allow our NodeJS application to inherit from the work on the Rails side. The process by which the rails application generates the I18N configs is by reading the default Rails I18N file locations in `config/locales/*.yml`. From there we can use the react_on_rails rake tasks to generate JavaScript consumable locale files.
 ```
 rake react_on_rails:locale # Generate i18n javascript files
 ```
-These files will live in the path defined by the react_on_rails configurations found here.
-```
-config/initializers/react_on_rails.rb
-```
-These files will compile the Rails locale files and then distribute them out to the I18N config directory. In our app this is:
+These files will live in the path defined by the react_on_rails configurations found in `config/initializers/react_on_rails.rb`. These files will compile the Rails locale files and then distribute them out to the I18N config directory. In our app this is:
 ```
 config.i18n_dir = Rails.root.join("client", "app", "libs", "i18n")
 ```
@@ -55,10 +48,8 @@ const defaultMessages = defineMessages({
 
 This does lead to camelCasing of the keys, which deviates from the hash key references found in Rails.
 
-We then consume the I18N outputs in our React components through the setup methods found in:
-```
-client/apps/libs/i18n/
-```
+We then consume the I18N outputs in our React components through the setup methods found in `client/apps/libs/i18n/`.
+
 `I18nSetup.js` is the first loaded object to load the I18N JSON file into the client side. This increases bundle size slow downs as we grow the size of these JSON files. There may be a way to lazy load the I18N translations, but further digging into react-intl is pending on that task.
 
 `I18nUtils.js` is a temporary compatibility layer, as we want our React component to be able to change the Rails I18N state. So we resort to having some helper libraries that will transparently interface with the Rails I18N context through the cookie mechanism that Rails defines.
