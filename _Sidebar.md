@@ -11,7 +11,7 @@
 
 ## Development
 
-[SPA Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
+[Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
 
 [Workflow](https://github.com/ifmeorg/ifme/wiki/Workflow)
 
@@ -21,11 +21,13 @@
 
 [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
 
-[Development setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
+[Development Setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
 
 [Pull Requests & Syncing](https://github.com/ifmeorg/ifme/wiki/Pull-Requests-&-Syncing)
 
 [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
+
+[Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 
 ## Design
 
