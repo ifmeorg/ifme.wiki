@@ -1,4 +1,4 @@
-We don't want access to developer tools preventing folks from having a positive experience contributing to our project! We try our best to provide helpful recommendations and give free licenses to paid tooling from organizations that so generously offer them for free to open source projects.
+We don't want access to developer tools preventing folks from having a positive experience contributing to our project! We try our best to provide helpful recommendations and give free licenses to paid tooling from organizations that so generously offer them for free to open source projects. Feel free to share your recommendations here!
 
 # Free Tools We Recommend
 
