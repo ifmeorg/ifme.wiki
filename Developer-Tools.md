@@ -11,8 +11,8 @@ We don't want access to developer tools preventing folks from having a positive 
 * [Oh My Zsh](https://github.com/robbyrussell/oh-my-zsh) (Zsh configuration management)
 
 ## Pair Programming
-* [atom-pair](https://atom.io/packages/atom-pair) (Use in combination with communication tool like Google Hangouts)
-* [Visual Studio Code Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) (Use in combination with communication tool like Google Hangouts)
+* [atom-pair](https://atom.io/packages/atom-pair) (Use in combination with communication tool like Google Hangouts, Slack's built-in calls)
+* [Visual Studio Code Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) (Use in combination with communication tool like Google Hangouts, Slack's built-in calls)
 
 # Free Licenses to Tools
 
