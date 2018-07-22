@@ -2,4 +2,6 @@ Please check out our [GitHub issues](https://github.com/ifmeorg/ifme/issues) for
 
 Many of our developer tasks will require designer collaboration, please use Slack for communication. We also have a public `#design` channel.
 
-* [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
+We're in the process of moving all of our interactive JS code and UI components to React from the Rails JS pipeline.
+
+The design documents created by the talented Nishiki Liu can be found [here](https://github.com/ifmeorg/ifme/issues/691).
