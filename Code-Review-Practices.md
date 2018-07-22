@@ -17,4 +17,4 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 
 * Code must adhere to our [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices) and [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
 * Test coverage is required and must follow our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) practices.
-* We set up CircleCI, a continuous integration and delivery tool, to automatically run our tests and Codeclimate in pull requests. To save time, a reviewer does not have to point out syntax errors as the reviewee should update their code to meet Codeclimate's expectations
+* We set up CircleCI, a continuous integration and delivery tool, to automatically run our tests and Codeclimate, a tool to run automated code quality checks, in pull requests. To save time, a reviewer does not have to point out syntax errors as the reviewee should update their code to meet Codeclimate's expectations. If a reviewee forgets to update their code based on Codeclimate's feedback before merging, a reviewer should kindly remind them to.
