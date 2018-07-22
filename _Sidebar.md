@@ -13,7 +13,11 @@
 
 # Contributor Specific Documentation
 
-* [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
+## [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
+
+* # Designers
+[UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
+
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 * [Translations](https://github.com/ifmeorg/ifme/wiki/Translations)
