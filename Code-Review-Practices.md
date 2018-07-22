@@ -1,0 +1,1 @@
+https://runnable.com/blog/the-10-commandments-of-code-reviews
