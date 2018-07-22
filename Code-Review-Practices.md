@@ -4,7 +4,10 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 
 # Our Code Review Commandments
 
-1. The [Contributor Convenant](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies every communication channel we have in our contributor community, code reviews are no exception.
-2. Code reviews are a learning experience for all parties involved so be cognisant of that. It's not an opportunithy to shame others for knowing something or implementing something a certain way.
-3. A lot of back and forth conversations in GitHub can create tension, so we recommend taking the conversation to another place if it's difficult to get your point across or understand something. Examples: one-on-one conversations on Slack or a voice/video call on Google Hangouts.
-4. Ask lots of questions as both reviewers and reviewees! Making assumptions often leads to the negative reprussions of [unconscious bias and conscious bias](https://diversity.ucsf.edu/resources/unconscious-bias).
+## Collaboration
+* The [Contributor Convenant](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies every communication channel we have in our contributor community, code reviews are no exception.
+* Code reviews are a learning experience for all parties involved so be cognizant of that. It's not an opportunity to shame others for knowing something or implementing something a certain way.
+* A lot of back and forth conversations in GitHub can create tension, so we recommend taking the conversation to another place if it's difficult to get your point across or understand something. Examples: one-on-one conversations on Slack or a voice/video call on Google Hangouts.
+* Ask lots of questions as both reviewers and reviewees! Making unconfirmed or false assumptions often leads to the negative repercussions of [unconscious bias and conscious bias](https://diversity.ucsf.edu/resources/unconscious-bias).
+
+## Code Quality
