@@ -11,9 +11,10 @@
 * [Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
 * [Changelog](https://github.com/ifmeorg/ifme/wiki/Changelog)
 
-# Contributor Roles
-* [Designer](https://github.com/ifmeorg/ifme/wiki/Designers)
-* [Developer](https://github.com/ifmeorg/ifme/wiki/Developers)
-* [Tester](https://github.com/ifmeorg/ifme/wiki/Testers)
+# Contributor Specific Documentation
+
+* [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
+* [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
+* [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 * [Translations](https://github.com/ifmeorg/ifme/wiki/Translations)
-* [Writer](https://github.com/ifmeorg/ifme/wiki/Writers)
+* [Writers](https://github.com/ifmeorg/ifme/wiki/Writers)
