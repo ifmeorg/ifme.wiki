@@ -1,5 +1,6 @@
 If you've been added as a collaborator to the repository, please do not push unless the commit you are making is _trivial_ i.e. doesn't require a code review. If you're unsure about this, please ask! 
 
+* Keep pull requests as small as possible. A pull request should cover one feature or bug fix or type of refactoring. If you find yourself committing more than 500 lines of code, that's a tell-tale sign that you need to split up your branches and pull requests.
 * Please run static code analysis tools locally before you make a pull request, don't rely on Codeclimate to do that for you.
   - [Frontend Practices for Code Quality](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices#code-quality)
   - [Backend Practices for Code Quality](https://github.com/ifmeorg/ifme/wiki/Backend-Practices#code-quality)
