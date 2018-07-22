@@ -13,4 +13,4 @@ number e.g. "[#99] Fixes some sample issue".
 (including passing tests) make sure to comment with LGTM (looks good to me).
 * You can either merge it yourself or tell the PR creator to do it themselves once approved.
 
-**Everyone is encouraged to participate in code reviews, so please do so!**
+**Everyone is encouraged to participate in code reviews, so please do so! Check out our [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)!**
