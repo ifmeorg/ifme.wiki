@@ -29,6 +29,7 @@
     - [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
     - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
+  - [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)
 
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 
