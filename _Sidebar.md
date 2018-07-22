@@ -18,7 +18,7 @@
   - [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
 
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
-  - [Installation](https://github.com/ifmeorg/ifme/blob/master/INSTALLATION.md)
+  - [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
   - [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
   - [Development Setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
   - [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
