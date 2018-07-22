@@ -26,3 +26,4 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * Reviewers should be explicit about whether they approve a review or require changes to be made.
 * After the reviewee has made changes after the first round of reviews, the reviewee can re-add someone as the reviewer and that will trigger a notification for them to review again.
 * The [Pull Requests](https://github.com/pulls) page on GitHub is a nifty tool of keeping track of what issues are assigned to you and what PRs you were requested to review.
+* If a reviewer hasn't reviewed your code after a certain period of time you need it to be reviewed, kindly @ them in a comment in the PR.
