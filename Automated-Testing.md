@@ -37,34 +37,5 @@ Password: password99
 We are using Selenium with Chrome for web browser automation. Always write tests
 for the changes you've made! If you see any missing tests, write them!
 
-## Rspec for Ruby
-
-```
-rspec
-
-# For specific tests
-rspec spec/services/profile_picture_spec.rb
-```
-
-## Jasmine for Rails JavaScript
-
-Make sure PhantomJS is installed locally, either through their [website](http://phantomjs.org) or by running `brew install phantomjs`.
-
-### GUI Version
-
-In a new terminal window, run `rake jasmine`.
-
-To view the test results, go to `http://localhost:8888`.
-
-### Command Line Version
-
-```
-rake jasmine:ci
-```
-
-## Jasmine for React JavaScript
-
-```
-cd client/
-yarn test:watch
-```
+* [Front-end Automated Testing](https://github.com/ifmeorg/ifme/wiki/Front-end-Automated-Testing)
+* [Back-end Automated Testing](https://github.com/ifmeorg/ifme/wiki/Back-end-Automated-Testing)
