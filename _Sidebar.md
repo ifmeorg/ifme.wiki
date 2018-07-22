@@ -23,6 +23,8 @@
   - [Development Setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
   - [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
   - [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
+  - [Code Quality](https://github.com/ifmeorg/ifme/wiki/Code-Quality)
+  - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
   - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
   - [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
   - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
