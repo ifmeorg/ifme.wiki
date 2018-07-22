@@ -19,3 +19,10 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * Test coverage is required and must follow our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) practices.
 * We set up CircleCI, a continuous integration and delivery tool, to automatically run our tests and Codeclimate, a tool to run automated code quality checks, in pull requests. To save time, a reviewer does not have to point out syntax errors as the reviewee should update their code to meet Codeclimate's expectations. If a reviewee forgets to update their code based on Codeclimate's feedback before merging, a reviewer should kindly remind them to.
 * When describing a way to solve a coding problem, be concise and clear. You may link to articles that could help emphasize your point but don't overdo it. No one wants to be just told to read the manual.
+
+## Review Cycles
+
+* Please use GitHub's nifty tools on requesting reviewers. It's there for a reason!
+* Reviewers should be explicit about whether they approve a review or require changes to be made.
+* After the reviewee has made changes after the first round of reviews, the reviewee can re-add someone as the reviewer and that will trigger a notification for them to review again.
+* The [Pull Requests](https://github.com/pulls) page on GitHub is a nifty tool of keeping track of what issues are assigned to you and what PRs you were requested to review.
