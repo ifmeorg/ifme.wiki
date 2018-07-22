@@ -2,8 +2,6 @@ Welcome to the if me wiki! Feel free to make revisions and create new pages to h
 
 # New?
 
-# if me
-
 [if me](https://www.if-me.org/) is a community for mental health experiences
 that encourages people to share their personal stories with trusted allies.
 Trusted allies are the people we interact with on a daily basis, including
