@@ -1,10 +1,1 @@
-* [Installation](https://github.com/ifmeorg/ifme/blob/master/INSTALLATION.md)
-* [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
-* [Development Setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
-* [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
-* [Workflow](https://github.com/ifmeorg/ifme/wiki/Workflow)
-* [Pull Requests & Syncing](https://github.com/ifmeorg/ifme/wiki/Pull-Requests-&-Syncing)
-* [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
-* [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
-* [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
-* [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
+Only pick up one issue at a time and please assigned yourself as the assignee to it. If you need to be added as a collaborator to the repo, please let us know in #dev in Slack. 
