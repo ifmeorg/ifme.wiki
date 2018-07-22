@@ -37,5 +37,5 @@ Password: password99
 We are using Selenium with Chrome for web browser automation. Always write tests
 for the changes you've made! If you see any missing tests, write them!
 
-* [Front-end Automated Testing](https://github.com/ifmeorg/ifme/wiki/Front-end-Automated-Testing)
-* [Back-end Automated Testing](https://github.com/ifmeorg/ifme/wiki/Back-end-Automated-Testing)
+* [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
+* [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
