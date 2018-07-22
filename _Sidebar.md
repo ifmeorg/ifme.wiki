@@ -10,12 +10,12 @@
 
 * [App Features](https://github.com/ifmeorg/ifme/wiki/App-Features)
 * [Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
+* [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms)
 * [Changelog](https://github.com/ifmeorg/ifme/wiki/Changelog)
 
 # Contributor Specific
 
 * [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
-  - [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
 
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
   - [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
@@ -25,8 +25,8 @@
   - [Code Quality](https://github.com/ifmeorg/ifme/wiki/Code-Quality)
   - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
-  - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
   - [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
+  - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
 
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 
