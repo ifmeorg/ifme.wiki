@@ -1,8 +1,11 @@
 If you've been added as a collaborator to the repository, please do not push unless the commit you are making is _trivial_ i.e. doesn't require a code review. If you're unsure about this, please ask!
 
-* Please run [Static Code Analysis](#static-code-analysis) locally before you make a pull request, don't rely on Codeclimate to do that for you.
+* Please run static code analysis tools locally before you make a pull request, don't rely on Codeclimate to do that for you.
+  - [Frontend Practices for Code Quality](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices#code-quality)
+  - [Backend Practices for Code Quality](https://github.com/ifmeorg/ifme/wiki/Backend-Practices#code-quality)
 * Make sure you run the test suite locally before you make a pull request, don't rely on
 CircleCI to do that for you.
+  - [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing)
 * Make sure commit messages are clear and concise are tagged with the issue
 number e.g. "[#99] Fixes some sample issue".
 * Make sure pull requests reference the corresponding issue.
