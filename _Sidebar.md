@@ -25,7 +25,8 @@
   - [Code Quality](https://github.com/ifmeorg/ifme/wiki/Code-Quality)
   - [Front-end Practices](https://github.com/ifmeorg/ifme/wiki/Front-end-Practices)
   - [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing)
-    - [Front-end Automated Testing](https://github.com/ifmeorg/ifme/wiki/Front-end-Automated-Testing)
+    - [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
+    - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
 
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
