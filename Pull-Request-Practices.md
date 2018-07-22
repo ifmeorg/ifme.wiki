@@ -14,12 +14,3 @@ You can either merge it yourself or tell the PR creator to do it themselves.
 comments and `rake db:drop db:create db:migrate; rake db:schema:load` to update `db/schema.rb`.
 
 **Everyone is encouraged to participate in code reviews, so please do so!**
-
-## Code Style Guide
-
-* We use **2 space** indentation.
-* We use **snakecase** for Ruby files and id/class names in HTML.
-* We use **single quotes** for Ruby files.
-* We use **camelcase** for JS files.
-* We use **double quotes** for JS files.
-* We follow Airbnb's [Ruby](https://github.com/airbnb/ruby) and [JavaScript](https://github.com/airbnb/javascript) style guides.
