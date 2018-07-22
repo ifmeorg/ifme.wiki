@@ -4,6 +4,7 @@
 * [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
 * [Contributing](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
 * [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+* [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
 
 # App Overview
