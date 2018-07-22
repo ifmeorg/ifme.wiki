@@ -1,6 +1,6 @@
 Welcome to the if me wiki! Feel free to make revisions and create new pages to help improve our documentation and processes.
 
-# New?
+# Welcome
 
 [if me](https://www.if-me.org/) is a community for mental health experiences
 that encourages people to share their personal stories with trusted allies.
