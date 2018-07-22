@@ -22,7 +22,6 @@
   - [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
   - [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
   - [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
-  - [Code Quality](https://github.com/ifmeorg/ifme/wiki/Code-Quality)
   - [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices)
   - [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
   - [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing)
