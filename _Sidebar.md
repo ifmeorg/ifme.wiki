@@ -18,17 +18,15 @@
   - [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
 
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
+  - [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
   - [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
   - [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
-  - [Development Setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
-  - [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
   - [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
   - [Code Quality](https://github.com/ifmeorg/ifme/wiki/Code-Quality)
+  - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
   - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
   - [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
-  - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
-  - [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 
