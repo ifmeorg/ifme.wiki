@@ -12,3 +12,7 @@ Rubocop is a Ruby static code analyzer that we also integrate in Codeclimate, an
 ```
 rubocop
 ```
+
+# Automated Testing
+
+Please see our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) document, specifically the backend document.
