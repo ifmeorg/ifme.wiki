@@ -1,5 +1,6 @@
 # Welcome
 
+* [Wiki Home](https://github.com/ifmeorg/ifme/wiki)
 * [README](https://github.com/ifmeorg/ifme/blob/master/README.md)
 * [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
 * [Contributing to if me](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
