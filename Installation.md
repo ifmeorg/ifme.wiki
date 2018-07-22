@@ -1,5 +1,3 @@
-# Installation
-
 The app uses  **Ruby 2.3.4** and **Rails 5.0.6**. Please stick to these versions.
 
 The steps below should work for Linux and macOS users. 
@@ -14,12 +12,12 @@ Commons errors faced during installation are documented in this
 <details>
   <summary>1) Install Postgres (click to expand)</summary>
 
-## Postgres
+# Postgres
 
 After installing Postgres, if you are asked to create a new user, please follow
 these [instructions](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors#postgresql-bad-connection).
 
-### A. macOS
+## A. macOS
 
 Install via [Homebrew](http://brew.sh/)
 
@@ -33,7 +31,7 @@ For more information, follow
 [this postgresql guide](http://exponential.io/blog/2015/02/21/install-postgresql-on-mac-os-x-via-brew/)
 for a more detailed setup
 
-### B. Linux
+## B. Linux
 
 Install using your package management software (e.g. apt, yum, etc.).
 
@@ -52,7 +50,7 @@ sudo -u postgres createuser -s $(whoami)
 createdb $(whoami)
 ```
 
-### C. Windows
+## C. Windows
 
 Install via [graphical installer](http://www.postgresql.org/download/windows/)
 </details>
@@ -60,14 +58,14 @@ Install via [graphical installer](http://www.postgresql.org/download/windows/)
 <details>
   <summary>2) Install Ruby on Rails (click to expand)</summary>
 
-## Ruby on Rails
+# Ruby on Rails
 
 If you do not have Rails, use this handy [guide](http://installrails.com).
 
 If you're updating an existing installation through RVM or rbenv, continue to
 (A) or (B).
 
-### Option (A) RVM
+## Option (A) RVM
 
 Assuming you have [RVM](https://rvm.io/rvm/install) installed, update to the
 latest version
@@ -84,7 +82,7 @@ rvm install ruby-2.3.4
 
 Check that Ruby has been updated by running `ruby -v`.
 
-### Option (B) rbenv
+## Option (B) rbenv
 
 Follow instructions for updating rbenv at the project's [GitHub](https://github.com/rbenv/rbenv).
 Make sure you also upgrade `ruby-build` if you used Homebrew to install rbenv.
@@ -95,7 +93,7 @@ Run the following to install Ruby 2.3.4:
 rbenv install 2.3.4
 ```
 
-## Gems: After updating or installing Ruby
+# Gems: After updating or installing Ruby
 
 Update the gem manager by running `gem update --system`.
 
@@ -110,13 +108,13 @@ gem install bundler
 Make a gemset for the specific Ruby on Rails version through RVM or rbenv.
 Continue to (A) or (B).
 
-### Option (A) RVM
+## Option (A) RVM
 
 ```
 rvm use ruby-2.3.4@rails5.0.5 --create
 ```
 
-### Option (B) rbenv
+## Option (B) rbenv
 
  [rbenv-gemset](https://github.com/jf/rbenv-gemset)
 </details>
@@ -124,7 +122,7 @@ rvm use ruby-2.3.4@rails5.0.5 --create
 <details>
   <summary>3) Install Yarn (click to expand)</summary>
 
-## Install Yarn
+# Install Yarn
 
 There are step-by-steps [here](https://yarnpkg.com/en/docs/install) for all of the major operating systems.
 
@@ -135,7 +133,7 @@ yarn install
 
 </details>
 
-## Install Gems
+# Install Gems
 
 After cloning the app on your local machine, in your terminal run the following
 command in the `/ifme` directory
@@ -144,24 +142,24 @@ command in the `/ifme` directory
 bundle install
 ```
 
-## Configuration Files
+# Configuration Files
 
 <details>
   <summary>Mandatory (click to expand)</summary>
 
-### Mandatory
+## Mandatory
 
 There are two config files: `config/env/test.env` and
 `config/env/development.env`. To run the app locally, you should modify
 `test.env` and `development.env`. They are ignored in git to prevent
 accidentally committing sensitive information.
 
-#### Automatic setup
+### Automatic setup
 
 For your development and test environments, you can automatically generate the
 env files by running `bin/rake setup_workspace`.
 
-#### Manual setup
+### Manual setup
 
 Copy the sample files to create your own configuration files:
 
@@ -180,18 +178,18 @@ The example files are not ignored by git.
 <details>
   <summary>Optional (click to expand)</summary>
 
-### Optional
+## Optional
 The following are not mandatory, but are required if you would like to test/use
 these features.
 
-#### Pusher
+### Pusher
 
 [Pusher](http://pusher.com) is used in-app notifications. If you would like to
 use this feature in your local environment, please create your own account,
 generate keys, and update `PUSHER_APP_ID`, `PUSHER_KEY`, `PUSHER_SECRET` in
 `config/env/test.env` and `config/env/development.env`.
 
-#### Google OAuth 2.0 IDs
+### Google OAuth 2.0 IDs
 
 [Google OAuth 2.0 IDs](https://console.developers.google.com) is used for
 OAuth (Sign in with Google) and Calendars (refill dates for Medications).
@@ -206,7 +204,7 @@ Note, you may have to hit the Save button twice for this to take effect.
 We have a [wiki](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
 with step by step instructions if you get lost in the process.
 
-#### Google API
+### Google API
 
 [Google API](https://console.developers.google.com) is used for location
 autocomplete, specifically the Maps JavaScript API (which needs to be activated).
@@ -217,7 +215,7 @@ your own account, generate keys, and update `GOOGLE_API_KEY` in
 We have a [wiki](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
 with step by step instructions if you get lost in the process.
 
-#### Cloudinary
+### Cloudinary
 
 [Cloudinary](https://cloudinary.com) is used to store profile pictures. If you
 would like to use this feature in your local environment, please create your own
@@ -229,7 +227,7 @@ If want to generate
 [static images](http://cloudinary.com/blog/how_to_deliver_your_static_images_through_a_cdn_in_ruby_on_rails)
 through the Cloudinary CDN, run `heroku run rake cloudinary:sync_static`.
 
-#### Email Notifications
+### Email Notifications
 
 To get email notifications working, you must configure SMTP settings in
 `config/env/test.env` and `config/env/development.env`.
@@ -250,7 +248,7 @@ If you want to test out scheduled emails, run the following commands:
 
 `bundle exec rake scheduler:send_meeting_reminders`
 
-#### Letter Opener
+### Letter Opener
 
 The gem `letter_opener` enables test e-mails to be sent without actually sending
 an e-mail accidentally to someone through SMTP.
@@ -263,7 +261,7 @@ You can disable this gem when you deploy the app by commenting it out.
 
 You can read more about this gem [here](https://github.com/ryanb/letter_opener).
 
-#### Secret Share
+### Secret Share
 
 Secret Share is a feature to share a moment, with a secret URL for a certain amount of time.
 
@@ -271,7 +269,7 @@ You can enable this feature by adding `config.secret_share_enabled = true` to th
 
 </details>
 
-## Running the App Locally
+# Running the App Locally
 
 Create the development and test databases:
 
@@ -294,7 +292,7 @@ To view the app on your mobile device, go to `http://[YOUR IP ADDRESS]:3000`.
 <details>
   <summary>Docker (click to expand)</summary>
 
-### Docker
+## Docker
 
 Assuming [Docker](https://www.docker.com) is setup, you can start the server
 using
@@ -314,7 +312,7 @@ bash
 <details>
   <summary>Vagrant (click to expand)</summary>
 
-### Vagrant
+## Vagrant
 
 Assuming [Vagrant](https://www.vagrantup.com/docs/installation/) is setup, you
 can add the following line to your Vagrantfile. Make sure to add it exactly as
@@ -333,7 +331,7 @@ bin/rails server -b 0.0.0.0
 ```
 </details>
 
-## Accessing the Database
+# Accessing the Database
 
 ```
 rails db
