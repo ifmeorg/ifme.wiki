@@ -1,4 +1,4 @@
-Welcome to the if me wiki! Feel free to make revisions and create new pages to help improve our documentation and processes.
+Welcome to our Wiki! Please contribute to it to improve our documentation and processes.
 
 # Welcome
 
