@@ -23,9 +23,9 @@
   - [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
   - [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
   - [Code Quality](https://github.com/ifmeorg/ifme/wiki/Code-Quality)
-  - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
+  - [Front-end Practices](https://github.com/ifmeorg/ifme/wiki/Front-end-Practices)
+  - [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
-  - [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
 
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 
