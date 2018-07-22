@@ -63,9 +63,9 @@ export default class OkButton extends React.Component<any> {
 
 As you are developing your components, it would be a good idea to manually and visually test it in different browsers and devices. An example of a free tool is [Browserling](https://www.browserling.com). Please refer to [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design) for a list of browsers/platforms we should strive to support.
 
-## Flow Types
+# Flow
 
-Some NPM packages have flow type enabled but fail the flow checks (e.g. radium) because it relies on an older Flow version compared to the main project. You'll want to put the package path under the `[ignore]` section of `client/.flowconfig`, for example:
+Some NPM packages have Flow type enabled but fail the Flow checks (e.g. radium) because it relies on an older Flow version compared to the main project. You'll want to put the package path under the `[ignore]` section of `client/.flowconfig`, for example:
 
 ```
 [ignore]
