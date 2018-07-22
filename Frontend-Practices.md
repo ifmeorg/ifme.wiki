@@ -104,3 +104,7 @@ export default class OkButton extends React.Component<any> {
 // The JSX would be used like this
 <OkButton text={localeBundle.OK} />
 ```
+
+# Automated Testing
+
+Please see our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) document, specifically the frontend document.
