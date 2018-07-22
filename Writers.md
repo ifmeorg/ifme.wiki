@@ -33,4 +33,4 @@ The editing process happens in Google Docs, before notifying our editor(s) to ta
 
 1. We'll do all the formatting and scheduling for publishing your post.
 2. We'll share your post on our social media.
-3. Within a week of the post being published, you will send you your compensation.
+3. Within a few days of the post being published, your compensation will be sent.
