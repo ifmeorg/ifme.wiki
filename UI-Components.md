@@ -61,4 +61,4 @@ export default class OkButton extends React.Component<any> {
 
 ## Supported Browsers and Platforms
 
-As you are developing your components, it would be a good idea to manually and visually test it in different browsers and devices. Please refer to [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms) for more details.
+As you are developing your components, you must manually and visually test it in different browsers and devices. Please refer to [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms) for more details.
