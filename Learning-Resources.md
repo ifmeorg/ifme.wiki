@@ -12,6 +12,7 @@ These are helpful resources to help further along skills!
 
 ## Collaboration
 
+* [The Recurse Center's Manual](https://www.recurse.com/manual)
 * [10 Ways to Improve Your Pairing Experience - ThoughtWorks](https://www.thoughtworks.com/insights/blog/10-ways-improve-your-pairing-experience)
 * [The 10 Commandments of Navigating Code Reviews by Angie Jones](https://techbeacon.com/10-commandments-navigating-code-reviews)
 
