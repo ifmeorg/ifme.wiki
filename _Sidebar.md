@@ -3,6 +3,7 @@
 * [Home](https://github.com/ifmeorg/ifme/wiki)
 * [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
 * [Contributing](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
+* [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
 
 # App Overview
