@@ -33,5 +33,5 @@
 
 * [Writers](https://github.com/ifmeorg/ifme/wiki/Writers)
 
-# Work in Progress Documents
+# Work in Progress
   - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
