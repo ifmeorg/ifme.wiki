@@ -26,10 +26,12 @@
   - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
   - [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
-  - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
 
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
 
 * [Translations](https://github.com/ifmeorg/ifme/wiki/Translations)
 
 * [Writers](https://github.com/ifmeorg/ifme/wiki/Writers)
+
+# Work in Progress Documents
+  - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
