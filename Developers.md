@@ -17,3 +17,13 @@ If you need help figuring out what to work on, let us know in #dev!
 
 * If you can no longer work on an issue, please unassign yourself
 * The [issue template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/ISSUE_TEMPLATE.md) will appear when you create an issue. Please follow the instructions there!
+
+# Collaboration
+
+Open source is all about collaboration, the same goes for software engineering! Please make use of our #dev channel in Slack to ask for help or open up a discussion about what you're working on. If you search our channels in Slack, you'll also find specific channels for technical domains.
+
+## Pair Programming
+
+We highly encourage this, in-person and remotely. It's a great way of meeting other contributors, learning from each other, and finishing up an issue quicker. Here are [tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools#pair-programming) we recommend for remote pairing.
+
+There are plenty of resources online on how to facilitate good pair programming, if any resonate with you please share in our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources#developers).
