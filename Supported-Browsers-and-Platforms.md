@@ -1,7 +1,5 @@
 We have a free open source license account for [BrowserStack](https://www.browserstack.com/start)! Ping @julia on Slack if you need one.
 
-# Supported browsers and platforms
-
 * Browsers:
   * Chrome (>= 24)
   * Safari (>= 6.1)
