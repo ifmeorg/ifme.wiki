@@ -1,3 +1,7 @@
+# File and Folder Structure
+
+Our backend is in Ruby on Rails and follows the typical file and folder structure of scaffolded apps. To learn more read the official [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html) guide.
+
 # Code Quality
 
 * We use **2 space** indentation.
