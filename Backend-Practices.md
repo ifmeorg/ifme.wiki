@@ -17,6 +17,10 @@ Rubocop is a Ruby static code analyzer that we also integrate in Codeclimate, an
 rubocop
 ```
 
+# Schema Documentation
+
+If you add or modify a model, please run `annotate` to update the schema comments and `rake db:drop db:create db:migrate; rake db:schema:load` to update `db/schema.rb`.
+
 # Automated Testing
 
 Please see our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) document, specifically the backend document.
