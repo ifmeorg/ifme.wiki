@@ -1,8 +1,8 @@
 # Welcome
 
-* [Wiki Home](https://github.com/ifmeorg/ifme/wiki)
+* [Home](https://github.com/ifmeorg/ifme/wiki)
 * [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
-* [Contributing to if me](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
+* [Contributing](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
 
 # App Overview
