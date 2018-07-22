@@ -4,9 +4,16 @@ These are helpful resources to help further along skills!
 
 # Developers
 
+## Language and Framework Specific
+
 * [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
 * [Getting Started - React](https://reactjs.org/docs/getting-started.html)
 * [Introduction - Storybook](https://storybook.js.org/basics/introduction)
+
+## Collaboration
+
+* [10 Ways to Improve Your Pairing Experience - ThoughtWorks](https://www.thoughtworks.com/insights/blog/10-ways-improve-your-pairing-experience)
+* [The 10 Commandments of Code Reviews by Angie Jones](https://runnable.com/blog/the-10-commandments-of-code-reviews)
 
 # Testers
 
