@@ -11,12 +11,25 @@
 * [Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
 * [Changelog](https://github.com/ifmeorg/ifme/wiki/Changelog)
 
-# Contributor Specific Documentation
+# Contributor Specific
 
 * [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
   - [UI Design](https://github.com/ifmeorg/ifme/wiki/UI-Design)
 
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
+  - [Installation](https://github.com/ifmeorg/ifme/blob/master/INSTALLATION.md)
+  - [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
+  - [Development Setup for Debian](https://github.com/ifmeorg/ifme/wiki/Development-setup-for-Debian)
+  - [Setup Google Auth for Testing](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
+  - [Workflow](https://github.com/ifmeorg/ifme/wiki/Workflow)
+  - [Pull Requests & Syncing](https://github.com/ifmeorg/ifme/wiki/Pull-Requests-&-Syncing)
+  - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
+  - [UI Components](https://github.com/ifmeorg/ifme/wiki/UI-Components)
+  - [Code Testing](https://github.com/ifmeorg/ifme/wiki/Code-Testing)
+  - [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
+
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
+
 * [Translations](https://github.com/ifmeorg/ifme/wiki/Translations)
+
 * [Writers](https://github.com/ifmeorg/ifme/wiki/Writers)
