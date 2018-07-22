@@ -1,3 +1,9 @@
+Apart from [syncing the codebase](https://github.com/ifmeorg/ifme/wiki/Git-Workflow), you must periodically update and migrate the database before running the app locally. Please run the following commands before reporting any problems encountered while starting the app:
+
+1. `gem update`
+2. `bundle install`
+3. `bin/rails db:migrate RAILS_ENV=development`
+
 # Debugging With Foreman
 
 In one terminal tab, run `bin/start_app` which runs `bundle exec foreman start client -f Procfile.dev`.
@@ -62,11 +68,3 @@ rake jasmine:ci
 cd client/
 yarn test:watch
 ```
-
-# Refreshing Your Directory for Testing
-
-Apart from [syncing the codebase](https://github.com/ifmeorg/ifme/wiki/Git-Workflow), you must periodically update and migrate the database before running the app locally. Please run the following commands before reporting any problems encountered while starting the app:
-
-1. `gem update`
-2. `bundle install`
-3. `bin/rails db:migrate RAILS_ENV=development`
