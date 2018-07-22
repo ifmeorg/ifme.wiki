@@ -1,6 +1,4 @@
-# Cross-browser testing
-
-We have a free open source license account for [BrowserStack](https://www.browserstack.com/start)! Ping Julia on Slack if you need one.
+We have a free open source license account for [BrowserStack](https://www.browserstack.com/start)! Ping @julia on Slack if you need one.
 
 # Supported browsers and platforms
 
@@ -19,7 +17,7 @@ We have a free open source license account for [BrowserStack](https://www.browse
   * iOS
   * Android (>= 4.4)
 
-## Estimated browser/platform statistics
+# Estimated browser/platform statistics
 
 If you have a limited amount of time to do testing, test the most common browsers/platforms first. For example, if you test only Chrome for desktop browsers, you have a 63.5% market coverage. Add Firefox, and that nets you another 13.9% market coverage, so those two browsers alone covers 77.4% of our desktop users.
 
