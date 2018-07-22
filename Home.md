@@ -1,5 +1,3 @@
-Welcome to our Wiki! Please contribute to it to improve our documentation and processes.
-
 # Welcome
 
 [if me](https://www.if-me.org/) is a community for mental health experiences
@@ -20,3 +18,9 @@ We use the wonderful [Contributor Covenant](http://contributor-covenant.org) for
 our code of conduct. Please
 [read it](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
 before joining our project.
+
+# Contributing to the Wiki
+
+The documentation in our Wiki is arguably the most important work in our project. Without it, contributors of different skill sets and backgrounds wouldn't be able to help out.
+
+Everyone is encouraged to contribute to this Wiki! Any new pages that are not completed should go under the "Work in Progress" heading in the sidebar.
