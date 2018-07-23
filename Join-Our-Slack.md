@@ -1,4 +1,4 @@
-We use [Slack](https://slack.com/) as our primary communication tool for contributors.
+We use [Slack](https://slack.com/) as our primary communication tool for contributors. You must read our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) before taking the next steps to join.
 
 # Steps to Join
 
