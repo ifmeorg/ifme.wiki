@@ -1,0 +1,18 @@
+We use [Slack](https://slack.com/) as our primary communication tool for contributors.
+
+# Steps to Join
+
+1. Email us at `join.ifme@gmail.com` - tell us about yourself and what you're interested in working on.
+2. If you're a developer or designer, also let us know your GitHub username (sign up if you haven't already) so we can add you to the organization.
+3. We'll send you an invitation to join our Slack team and, if it applies to you, add you to our GitHub organization.
+4. Once you accept the invite, you'll be automatically added to the #general and #introduction channels.
+5. Feel free to introduce yourself in #introduction, but know it's not mandatory. 
+6. We recommend that you put your preferred [pronoun](http://pronoun.is/) in the full name field of your Slack profile e.g. `Full name: Julia Nguyen (she/her)
+
+# Slack Code of Conduct
+
+* Our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies to Slack as well.
+* In Slack channels, we encourage the use of threads when a conversation about a topic goes back and forth.
+* Use `@here` and `@channel` only if you want to communicate something to the entire channel.
+* Use `@everyone` only if you want to communicate something to **ALL** of our contributors.
+* If a one-on-one conversation is going on for a long time in a channel, please take it to a direct message conversation.
