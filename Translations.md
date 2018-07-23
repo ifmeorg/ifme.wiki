@@ -1,3 +1,5 @@
+Doing translations require collaboration between translators and developers! Sometimes the translator is also a developer which is cool, but not required. If you're interested in proposing a new language for our app to be in, please file ([example](https://github.com/ifmeorg/ifme/issues/830)] an issue and tag it under the label "translations". You don't have to be the person working on the translations either, but it would be helpful to suggest translators and developers who could help.
+
 # Translating
 
 All of our translation files can be found in [/config/locales](https://github.com/julianguyen/ifme/tree/master/config/locales). Assuming that you'll be translating from English to a new language, you'll want to duplicate all of the files containing `en.yml`. We recommend copying and pasting the contents the English files into your new language files and then doing translations line by line.
