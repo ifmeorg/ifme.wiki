@@ -5,6 +5,7 @@
 * [Contributing](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
 * [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
 * [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources)
+* [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
 
 # App Overview
