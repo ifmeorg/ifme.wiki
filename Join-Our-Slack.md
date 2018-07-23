@@ -7,7 +7,7 @@ We use [Slack](https://slack.com/) as our primary communication tool for contrib
 3. We'll send you an invitation to join our Slack team and, if it applies to you, add you to our GitHub organization.
 4. Once you accept the invite, you'll be automatically added to the #general and #introduction channels. Depending on what you shared with us in your email, we'll also add you to channels related to your interest area for contributing.
 5. Feel free to introduce yourself in #introduction, but know it's not mandatory. 
-6. We recommend that you put your preferred [pronoun](http://pronoun.is/) in the full name field of your Slack profile e.g. `Full name: Julia Nguyen (she/her)`. Otherwise, you will be referred to by your first name.
+6. We recommend that you put your preferred [pronoun](http://pronoun.is/) in the full name field of your Slack profile e.g. `Full name: Julia Nguyen (she/her)`. Otherwise, you will be referred to by your first name instead of using pronouns.
 
 # Slack Code of Conduct
 
