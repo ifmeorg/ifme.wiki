@@ -10,6 +10,7 @@ CircleCI to do that for you.
 * Make sure commit messages are clear and concise are tagged with the issue
 number e.g. "[#99] Fixes some sample issue".
 * The following [pull request template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/PULL_REQUEST_TEMPLATE.md) will appear when you create your PR. Please follow the instructions there!
+* Make sure your branch is rebased off the latest version of master.
 * As a pull request (PR) reviewer, if you think the PR is good to go
 (including passing tests) make sure to comment with LGTM (looks good to me).
 * You can either merge it yourself or tell the PR creator to do it themselves once approved.
