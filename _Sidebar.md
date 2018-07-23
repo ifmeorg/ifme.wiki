@@ -22,7 +22,6 @@
 # Contributor Specific
 
 * [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
-
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
   - [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
   - [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
@@ -35,11 +34,8 @@
     - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
   - [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)
-
 * [Testers](https://github.com/ifmeorg/ifme/wiki/Testers)
-
 * [Translations](https://github.com/ifmeorg/ifme/wiki/Translations)
-
 * [Writers](https://github.com/ifmeorg/ifme/wiki/Writers)
 
 # Templates
