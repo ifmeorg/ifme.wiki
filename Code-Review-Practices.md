@@ -29,3 +29,4 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * The [Pull Requests](https://github.com/pulls) page on GitHub is a nifty tool of keeping track of what issues are assigned to you and what PRs you were requested to review.
 * If a reviewer hasn't reviewed your code after a certain period of time you need it to be reviewed, kindly @ them in a comment in the PR with a reminder.
 * Oh no! You haven't heard back from your reviewer in a while. Unfortunately and fortunately, that's the nature of open source software. We're all working on this project voluntarily and it's important to create boundaries. As a mental health project, we gotta practice what we preach! Don't harass the reviewer to review your code. Post in #dev on Slack that you need a new pair of eyes to review.
+* Once the PR is approved, the reviewer can merge it or whoever else.
