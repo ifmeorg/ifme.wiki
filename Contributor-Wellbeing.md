@@ -1,0 +1,1 @@
+As a mental health project, we acknowledge the utmost importance of putting yourself first. Whether it's emotional, mental, or physical health, we all need to be making time and space to care for ourselves. We recognize that contributing to open source is volunteer work that is unpaid and exerts all kinds of labour.
