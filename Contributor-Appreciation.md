@@ -1,4 +1,4 @@
-As a volunteer-based open source community, we recognize more the importance of acknowledging each other's successes and showing appreciation for one another. We want to build a culture of empathy, appreciation, and transparency.
+As a volunteer-based open source community, we recognize more importance of acknowledging each other's successes and showing appreciation for one another. We want to build a culture of empathy, appreciation, and transparency.
 
 In our #general channel in Slack, we give weekly or bi-weekly updates on project accomplishments and shoutouts to the individuals who yielded them. We also encourage everyone to give shoutouts to folks who have helped them whether it's in our public channels or one-on-one!
 
