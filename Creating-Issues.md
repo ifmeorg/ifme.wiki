@@ -16,3 +16,5 @@ a collaborator.
 
 For bugs, please list the reproduction steps and specify if the bug was produced
 locally or on production. Please also mention what OS and browser you are using.
+
+Please follow the instructions in the [issue template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/ISSUE_TEMPLATE.md) that appears when creating a new issue.
