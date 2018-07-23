@@ -11,12 +11,12 @@ Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/i
 * Name
 * Image of yourself that is at least 800x800 px and be in .jpg or .png format
 * As many words as you want for your blurb
-* Desired social media profile (optional)
+* Desired social media profile
 
 ## Basic Profile
 
 * Name
-* Desired social media profile (optional)
+* Desired social media profile
 
 # For Folks Who Don't Code
 
