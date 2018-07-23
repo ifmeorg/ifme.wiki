@@ -24,7 +24,7 @@ Create an issue in GitHub with your request to be added to the page, including i
 
 # For Folks Who Do Code
 
-This is a good first issue to navigate the codebase. Many contributors have often said, "I don't feel right adding my profile without contributing anything". This is a contribution within itself!
+This is a good first pull request to navigate the codebase. Many contributors have often said, "I don't feel right adding my profile without contributing anything". This is a contribution within itself!
 
 ## Full Profile
 
