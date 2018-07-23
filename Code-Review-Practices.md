@@ -18,6 +18,7 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * Code must adhere to our [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices) and [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
 * Test coverage is required and must follow our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) practices.
 * We set up CircleCI, a continuous integration and delivery tool, to automatically run our tests and Codeclimate, a tool to run automated code quality checks, in pull requests. To save time, a reviewer does not have to point out syntax errors as the reviewee should update their code to meet Codeclimate's expectations. If a reviewee forgets to update their code based on Codeclimate's feedback before merging, a reviewer should kindly remind them to.
+* Sometimes Codeclimate is too picky! A PR is only mergeable to master when the CircleCI tests go green and a reviewer has approved it. If you're unable to make the Codeclimate tests go green because what it's asking for is unrelated to your changes or not a good ask, make a note of it in a PR comment. We will update our Codeclimate settings accordingly.
 * When describing a way to solve a coding problem, be concise and clear. You may link to articles that could help emphasize your point but don't overdo it. No one wants to be just told to read the manual.
 
 ## Review Cycles
