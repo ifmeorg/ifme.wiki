@@ -8,6 +8,7 @@ We use [Slack](https://slack.com/) as our primary communication tool for contrib
 4. Once you accept the invite, you'll be automatically added to the #general and #introduction channels.
 5. Feel free to introduce yourself in #introduction, but know it's not mandatory. 
 6. We recommend that you put your preferred [pronoun](http://pronoun.is/) in the full name field of your Slack profile e.g. `Full name: Julia Nguyen (she/her)`. Otherwise, you will be referred to by your first name.
+
 # Slack Code of Conduct
 
 * Our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies to Slack as well.
