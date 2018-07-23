@@ -2,8 +2,8 @@
 
 * [Home](https://github.com/ifmeorg/ifme/wiki)
 * [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
-* [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
 * [Contributing](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
+* [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
 * [Contributor Blurb](https://github.com/ifmeorg/ifme/wiki/Contributor-Blurb)
 * [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
 * [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources)
