@@ -24,3 +24,5 @@ before joining our project.
 The documentation in our Wiki is arguably the most important work in our project. Without it, contributors of different skill sets and backgrounds wouldn't be able to help out.
 
 Everyone is encouraged and empowered to contribute to this Wiki! Any new pages that are not completed should go under the "Work in Progress" heading in the sidebar.
+
+Join #documentation on our Slack!
