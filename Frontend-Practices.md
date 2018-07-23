@@ -22,7 +22,7 @@ Note that there are currently a lot of JSHint errors, so do not expect to run JS
 
 ## Linting for React JavaScript
 
-Running `yarn lint` will run ESLint, Prettier, and Flow.
+Running `yarn lint` in the client directory will run ESLint, Prettier, and Flow.
 
 ### ESLint for React JavaScript
 
