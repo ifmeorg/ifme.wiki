@@ -17,4 +17,4 @@ We use [Slack](https://slack.com/) as our primary communication tool for contrib
 * Use `@everyone` only if you want to communicate something to **ALL** of our contributors.
 * If a one-on-one conversation is going on for a long time in a channel, please take it to a direct message conversation.
 * Be mindful with pronouns and gendered language. Use the preferred pronouns indicated in someone's Slack profile, otherwise, use their first name. Instead of saying "guys" or other words that imply gender, use words like "everyone", "y'all", or "folks" to describe a group of people.
-* As a mental health project, we should also be mindful of the language we use to describe mental health and mental illness. For instance, using words like "crazy", "retarded", and "mental" to describe someone's mental health state is inappropriate.
+* As a mental health project, we should also be mindful of the language we use to describe mental health and mental illness. For instance, using words like "crazy", "retarded", and "mental" to describe someone's mental health state is incredibly stigmatizing.
