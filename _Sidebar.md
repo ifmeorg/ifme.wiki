@@ -40,5 +40,10 @@
 
 * [Writers](https://github.com/ifmeorg/ifme/wiki/Writers)
 
+# Templates
+
+* [Pull Request Template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/PULL_REQUEST_TEMPLATE.md)
+* [Issue Template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/ISSUE_TEMPLATE.md)
+
 # Work in Progress
   - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
