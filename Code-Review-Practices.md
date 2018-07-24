@@ -30,4 +30,12 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * The [Pull Requests](https://github.com/pulls) page on GitHub is a nifty tool of keeping track of what issues are assigned to you and what PRs you were requested to review.
 * If a reviewer hasn't reviewed your code after a certain period of time you need it to be reviewed, kindly @ them in a comment in the PR with a reminder.
 * Oh no! You haven't heard back from your reviewer in a while. Unfortunately and fortunately, that's the nature of open source software. We're all working on this project voluntarily and it's important to create boundaries. As a mental health project, we gotta practice what we preach! Don't harass the reviewer to review your code. Post in #dev on Slack that you need a new pair of eyes to review.
+
+## Merging to Master
+
 * Once the PR is approved, the reviewer can merge it or whoever else.
+* Monitor for a successful merge to master by checking the CircleCI build. You can find it for each commit in master [here](https://github.com/ifmeorg/ifme/commits/master)
+* If the build goes green, you're done! Your changes are deployed to master!
+* If it goes read, don't panic! There two scenarios:
+  - Flakey failing tests: we've noticed that acceptance tests involving translations will sometimes fail because of a race condition. If that's the case, rebuild the test in CircleCI.
+  - Valid failing tests: the first thing to do is to revert the commit on master. Open a new PR when you've fixed the failing tests. Experiencing valid failing tests after merging to master should be unlikely because your PR must have passed tests before being merged to master.
