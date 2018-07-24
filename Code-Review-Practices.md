@@ -36,6 +36,6 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * Once the PR is approved, the reviewer can merge it or whoever else.
 * Monitor for a successful merge to master by checking the CircleCI build. You can find it for each commit in master [here](https://github.com/ifmeorg/ifme/commits/master)
 * If the build goes green, you're done! Your changes are deployed to master!
-* If it goes read, don't panic! There two scenarios:
-  - Flakey failing tests: we've noticed that acceptance tests involving translations will sometimes fail because of a race condition. If that's the case, rebuild the test in CircleCI.
-  - Valid failing tests: the first thing to do is to revert the commit on master. Open a new PR when you've fixed the failing tests. Experiencing valid failing tests after merging to master should be unlikely because your PR must have passed tests before being merged to master.
+* If it goes red, don't panic! There two scenarios:
+  - _Flakey failing tests_: we've noticed that acceptance tests involving translations will sometimes fail because of a race condition. If that's the case, rebuild the test in CircleCI.
+  - _Valid failing tests_: the first thing to do is to revert the commit on master. Open a new PR when you've fixed the failing tests. Experiencing valid failing tests after merging to master should be unlikely because your PR must have passed tests before being merged to master.
