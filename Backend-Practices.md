@@ -17,6 +17,27 @@ Rubocop is a Ruby static code analyzer that we also integrate in Codeclimate, an
 rubocop
 ```
 
+# Concern vs. Service vs. Helper
+
+Ruby on Rails encourages various patterns to yield modularity in the codebase. It can be tricky to figure out where you want your code to go. 
+
+### Useful Terms
+* **Business logic**: Operations that get carried out when Models calls are made
+* **Modularity**:  Separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality
+* **Mixins**: A class that contains methods for use by other classes without having to be the parent class of those other classes
+
+# Concern
+* Dependency-free
+* No business logic
+* Mixins
+
+# Service
+* Can have dependencies
+* Business logic
+
+# Helper
+* Presentation methods that are called from your views or controllers
+
 # Schema Documentation
 
 If you add or modify a model, please run `annotate` to update the schema comments and `rake db:drop db:create db:migrate; rake db:schema:load` to update `db/schema.rb`.
