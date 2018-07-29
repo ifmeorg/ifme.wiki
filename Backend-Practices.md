@@ -26,16 +26,16 @@ Ruby on Rails encourages various patterns to yield modularity in the codebase. I
 * **Modularity**:  Separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality
 * **Mixins**: A class that contains methods for use by other classes without having to be the parent class of those other classes
 
-# Concern
+## Concern
 * Dependency-free
 * No business logic
 * Mixins
 
-# Service
+## Service
 * Can have dependencies
 * Business logic
 
-# Helper
+## Helper
 * Presentation methods that are called from your views or controllers
 
 # Schema Documentation
