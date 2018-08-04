@@ -1,3 +1,5 @@
+Please connect to GitHub via SSH, check out the instructions [here](https://help.github.com/articles/connecting-to-github-with-ssh/).
+
 # Forking and Pull Requests
 
 1. Fork the [if me](https://github.com/julianguyen/ifme) repo (if you haven't already done so).
