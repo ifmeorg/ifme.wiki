@@ -1,4 +1,4 @@
-Please connect to GitHub via SSH, check out the instructions [here](https://help.github.com/articles/connecting-to-github-with-ssh/).
+Please connect to GitHub via SSH and not HTTPS, check out the instructions [here](https://help.github.com/articles/connecting-to-github-with-ssh/).
 
 # Forking and Pull Requests
 
