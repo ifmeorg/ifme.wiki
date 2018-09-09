@@ -8,8 +8,8 @@ The UI is served up by the Rails application using eRuby HTML templates (in the 
 # Code Quality
 
 * We use **2 space** indentation.
-* We use **camelcase** for JS files.
-* We use **single quotes** for JS files.
+* We use **camelcase** for JS and SCSS files.
+* We use **single quotes** for JS and SCSS files.
 * We follow Airbnb's [JavaScript](https://github.com/airbnb/javascript) style guide.
 
 ## JSHint for Rails JavaScript
