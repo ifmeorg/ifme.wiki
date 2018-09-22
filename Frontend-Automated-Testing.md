@@ -14,7 +14,7 @@ To view the test results, go to `http://localhost:8888`.
 rake jasmine:ci
 ```
 
-# Jasmine for React JavaScript
+# Jest for React JavaScript
 
 The first thing to do is `cd client/` 
 
@@ -27,5 +27,5 @@ yarn test
 ## Run All Tests Indefinitely
 
 ```
-yarn test:watch
+yarn test --watch
 ```
