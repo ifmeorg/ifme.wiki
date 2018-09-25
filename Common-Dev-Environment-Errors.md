@@ -160,3 +160,19 @@ FATAL:  database "ifme_test" does not exist
 ```
 bin/rake db:create db:migrate RAILS_ENV=test
 ```
+
+## Running Dev Environment
+
+### Devise could not find the `Warden::Proxy` instance on your request environment.
+
+#### Error
+
+```
+Error during failsafe response: Devise could not find the `Warden::Proxy` instance on your request environment.
+21:30:29 web.1    | Make sure that your application is loading Devise and Warden as expected and that the `Warden::Manager` middleware is present in your middleware stack.
+21:30:29 web.1    | If you are seeing this on one of your tests, ensure that your tests are either executing the Rails middleware stack or that your tests are using the `Devise::Test::ControllerHelpers` module to inject the `request.env['warden']` object for you.
+```
+
+#### Fix
+
+You need to run Postgres in the background, if you're using macOS or Linux run `postgres -D /usr/local/var/postgres`
