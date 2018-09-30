@@ -1,4 +1,4 @@
-The app uses  **Ruby 2.3.4** and **Rails 5.1.6**. Please stick to these versions.
+The app uses  **Ruby 2.3.4** and **Rails 5.2.1**. Please stick to these versions.
 
 The steps below should work for Linux and macOS users. 
 
@@ -111,7 +111,7 @@ Continue to (A) or (B).
 ## Option (A) RVM
 
 ```
-rvm use ruby-2.3.4@rails5.1.6 --create
+rvm use ruby-2.3.4@rails5.2.1 --create
 ```
 
 ## Option (B) rbenv
