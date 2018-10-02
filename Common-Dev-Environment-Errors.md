@@ -34,7 +34,7 @@ rvm gemset pristine
 Requirements installation failed with status: 1. Failed to update Homebrew, follow instructions here: https://github.com/Homebrew/homebrew/wiki/Common-Issues and make sure brew update works before continuing.
 ```
 
-Encountered while trying to run: `rvm install ruby-2.3.1`
+Encountered while trying to run: `rvm install ruby-2.3.4`
 
 #### Fix
 
@@ -71,7 +71,7 @@ gem update
 #### Fix
 
 ```
-rvm use ruby-2.3.1@rails4.2.9 --create`
+rvm use ruby-2.3.4@rails5.2.1 --create`
 ```
 
 ### libv8 and therubyracer (macOS 10.11+)
