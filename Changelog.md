@@ -1,3 +1,5 @@
+# Deprecated for Github Releases
+
 Our changelog documents major feature releases and bug fixes.
 
 ## [#651] Changelog - 09-27-2017
