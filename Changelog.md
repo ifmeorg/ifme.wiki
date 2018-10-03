@@ -1,4 +1,4 @@
-# Deprecated for Github Releases
+**Deprecated for GitHub Releases**
 
 Our changelog documents major feature releases and bug fixes.
 
