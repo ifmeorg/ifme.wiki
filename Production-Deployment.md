@@ -17,7 +17,7 @@ Once created/pushed, the tag should create a new build called `build-test-deploy
 - Major copy changes
 - Major code refactors (functionality is changed)
 - Performance improvements
-- UI improvements
+- UI improvements (includes accessibility enhancements)
 - Bug fixes
 
 ## When to hold off deploying?
