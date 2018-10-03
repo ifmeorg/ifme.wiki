@@ -9,3 +9,20 @@ git push origin master --tags
 You can also use [GitHub Releases](https://github.com/ifmeorg/ifme/releases).
 
 Once created/pushed, the tag should create a new build called `build-test-deploy`. You can see its progress in our [CircleCI dashboard](https://circleci.com/gh/ifmeorg/workflows/ifme).
+
+## When to deploy?
+
+- Major feature releases
+- Major package updates
+- Major copy changes
+- Major code refactors (functionality is changed)
+- Performance improvements
+- UI improvements
+- Bug fixes
+
+## When to hold off deploying?
+
+- Minor package updates
+- Minor copy changes
+- Minor code refactors (functionality is not changed)
+- Adding/removing code comments 
