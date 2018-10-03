@@ -19,6 +19,7 @@ Once created/pushed, the tag should create a new build called `build-test-deploy
 - Performance improvements
 - UI improvements (includes accessibility enhancements)
 - Bug fixes
+- Database changes and migrations
 
 ## When to hold off deploying?
 
