@@ -18,7 +18,7 @@
 * [App Features](https://github.com/ifmeorg/ifme/wiki/App-Features)
 * [Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
 * [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms)
-* [Changelog (Deprecated)](https://github.com/ifmeorg/ifme/wiki/Changelog)
+* [Releases](https://github.com/ifmeorg/ifme/releases)
 * [Give Feedback](https://docs.google.com/forms/d/e/1FAIpQLSfqT0qNylzJom87MBwZvUx9LayA_DpUeZa7xAhwMPkcbTldFQ/viewform?c=0&w=1&usp=send_form)
 
 # Contributor Specific
