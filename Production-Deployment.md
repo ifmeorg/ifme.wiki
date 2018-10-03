@@ -10,4 +10,4 @@ git push origin master --tags
 
 You can also use [GitHub Releases](https://github.com/ifmeorg/ifme/releases).
 
-Once created/pushed, the tag should create a new build called `build-test-deploy`. You can see it's progress [here](https://circleci.com/gh/ifmeorg/workflows/ifme).
+Once created/pushed, the tag should create a new build called `build-test-deploy`. You can see its progress in our [CircleCI dashboard](https://circleci.com/gh/ifmeorg/workflows/ifme).
