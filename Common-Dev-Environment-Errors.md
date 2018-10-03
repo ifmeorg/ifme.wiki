@@ -176,3 +176,16 @@ Error during failsafe response: Devise could not find the `Warden::Proxy` instan
 #### Fix
 
 You need to run Postgres in the background, if you're using macOS or Linux run `postgres -D /usr/local/var/postgres`
+
+
+## App
+
+### Error screens when navigating to root, categories, or strategies screens while logged in
+
+#### Problem
+
+This is likely due to a lingering Category ID that is stored in a Strategy object. This _used_ to occur when a Category object was destroyed while there was a Strategy object that stored the corresponding Category ID (a recent PR fixed this).
+
+#### Fix
+
+There is a rake task setup to clean your database to eliminate the issue. Simply run `bundle exec rake cleaner:remove_lingering_categories`.
