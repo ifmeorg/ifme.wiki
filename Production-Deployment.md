@@ -1,4 +1,4 @@
-Once you merge to master, your changes are **not** automatically deployed to production. We also rely on tags create release notes.
+Once you merge to master, your changes are **not** automatically deployed to production. They are only deployed if a new tag is pushed. We rely on tags to create release notes.
 
 Master is only deployed to production when a [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) is created. We follow [Semver](https://semver.org/) conventions for versioning.
 
