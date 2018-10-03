@@ -39,3 +39,5 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 * If it goes red, don't panic! There two scenarios:
   - _Flakey failing tests_: we've noticed that acceptance tests involving translations will sometimes fail because of a race condition. If that's the case, rebuild the test in CircleCI.
   - _Valid failing tests_: the first thing to do is to revert the commit on master. Open a new PR when you've fixed the failing tests. Experiencing valid failing tests after merging to master should be unlikely because your PR must have passed tests before being merged to master.
+
+[Production Deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment)
