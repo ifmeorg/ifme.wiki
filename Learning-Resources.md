@@ -10,6 +10,8 @@ These are helpful resources to help further along skills!
 * [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
 * [Getting Started - React](https://reactjs.org/docs/getting-started.html)
 * [Introduction - Storybook](https://storybook.js.org/basics/introduction)
+* [Flow Documentation](https://flow.org/en/docs/)
+* [TypeScript vs. Flow](https://github.com/niieani/typescript-vs-flowtype)
 
 ## Collaboration
 
