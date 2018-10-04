@@ -35,6 +35,7 @@
     - [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
     - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
   - [Picking Up Issues](https://github.com/ifmeorg/ifme/wiki/Picking-Up-Issues)
+  - [Collaboration](https://github.com/ifmeorg/ifme/wiki/Collaboration)
   - [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
   - [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)
   - [Production Deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment)
