@@ -28,3 +28,4 @@ Once created/pushed, the tag should create a new build called `build-test-deploy
 - Minor code refactors (functionality is not changed)
 - Adding/removing code comments
 - React components/widgets that are not used in Rails
+- Updates to documentation e.g. README.md
