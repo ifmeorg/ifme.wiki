@@ -12,6 +12,7 @@ These are helpful resources to help further along skills!
 * [Introduction - Storybook](https://storybook.js.org/basics/introduction)
 * [Flow Documentation](https://flow.org/en/docs/)
 * [TypeScript vs. Flow](https://github.com/niieani/typescript-vs-flowtype)
+* [30 seconds of code (JavaScript)](https://30secondsofcode.org/)
 
 ## Collaboration
 
