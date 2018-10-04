@@ -10,14 +10,14 @@ Here are our [guidelines](https://medium.com/ifme/contributing-to-our-blog-a83c9
 
 Once your pitch has been accepted, here are our guidelines for collaboration:
 
-1. Join the #socialmedia channel in Slack, if you haven't signed up yet, please email join.ifme@gmail.com.
+1. Join the #blog channel in Slack, if you haven't signed up yet, please email join.ifme@gmail.com.
 2. Write your draft in [Google Docs](https://www.google.com/docs/about/) and give edit permissions to join.ifme@gmail.com to look at.
 
 The editing process happens in Google Docs, before notifying our editor(s) to take look, please make sure you proofread for spelling and grammar. We recommend using [Grammarly](https://www.grammarly.com/) along with manual proofreading!
 
 ## Non-anonymous Work
 
-1. When you're ready for the editing process, post a link to our draft to #socialmedia.
+1. When you're ready for the editing process, post a link to our draft to #blog.
 2. Once your post is ready for publication, let @julia on Slack know what your Medium username is. Create a Medium account if you haven't.
 3. She will add you as a writer to the https://medium.com/ifme/ publication.
 4. Create a new Medium post. Copy and paste your draft from Google Docs there. Don't worry about formatting, we will take care of that.
