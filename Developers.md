@@ -6,7 +6,8 @@ Assuming you've gone through the [Installation](https://github.com/ifmeorg/ifme/
   - [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
   - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
 * [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
-* [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices) 
+* [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)
+* [Production Deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment) 
 
 # Picking Up Issues
 
