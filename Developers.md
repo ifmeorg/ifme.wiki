@@ -1,5 +1,6 @@
-Assuming you've gone through the [Installation](https://github.com/ifmeorg/ifme/wiki/Installation) steps, please also familiarize yourself with the following before picking up an issue:
-
+* [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
+* [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
+* [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
 * [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices)
 * [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
@@ -10,4 +11,4 @@ Assuming you've gone through the [Installation](https://github.com/ifmeorg/ifme/
 * [Collaboration](https://github.com/ifmeorg/ifme/wiki/Collaboration)
 * [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
 * [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)
-* [Production Deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment) 
+* [Production Deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment)
