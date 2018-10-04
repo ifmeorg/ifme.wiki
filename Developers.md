@@ -1,4 +1,4 @@
-After going through our [Installation](https://github.com/ifmeorg/ifme/wiki/Installation) steps, please also familiarize yourself with our best practices below:
+After going through our [Installation](https://github.com/ifmeorg/ifme/wiki/Installation) steps, please familiarize yourself with our best practices below:
 
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
