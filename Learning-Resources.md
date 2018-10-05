@@ -1,12 +1,18 @@
 These are helpful resources to help further along skills!
 
 # Designers
+* [Figma Keyboard Shortcuts](http://shortcuts.fm/figma/)
 
 # Developers
 
+## Learn to Code Communities
+* [CodeNewbie](https://codenewbie.org)
+* [CodeBuddies](https://codebuddies.org/)
+* [freeCodeCamp](https://www.freecodecamp.org/)
+
 ## Language and Framework Specific
 
-* [Git](https://github.com/aSquare14/Git-Cheat-Sheet)
+* [Git Cheatsheet by @aSquare14](https://github.com/aSquare14/Git-Cheat-Sheet)
 * [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
 * [Getting Started - React](https://reactjs.org/docs/getting-started.html)
 * [Introduction - Storybook](https://storybook.js.org/basics/introduction)
@@ -21,6 +27,7 @@ These are helpful resources to help further along skills!
 * [The 10 Commandments of Navigating Code Reviews by Angie Jones](https://techbeacon.com/10-commandments-navigating-code-reviews)
 
 # Testers
+* [Manual Testing Tutorial for Beginners](https://www.guru99.com/manual-testing.html)
 
 # Translations
 
