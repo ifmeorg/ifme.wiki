@@ -5,27 +5,34 @@ These are helpful resources to help further along skills!
 
 # Developers
 
-## Learn to Code Communities
-* [CodeNewbie](https://codenewbie.org)
-* [CodeBuddies](https://codebuddies.org/)
-* [freeCodeCamp](https://www.freecodecamp.org/)
-
-## Language and Framework Specific
-
-* [Resources to learn Git](https://try.github.io/)
-* [Git Cheatsheet by @aSquare14](https://github.com/aSquare14/Git-Cheat-Sheet)
-* [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
+## Frontend
+* [The A11y Project](https://a11yproject.com/)
 * [Getting Started - React](https://reactjs.org/docs/getting-started.html)
 * [Introduction - Storybook](https://storybook.js.org/basics/introduction)
 * [Flow Documentation](https://flow.org/en/docs/)
 * [TypeScript vs. Flow](https://github.com/niieani/typescript-vs-flowtype)
 * [30 seconds of code (JavaScript)](https://30secondsofcode.org/)
 
+## Backend
+
+* [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
+
+## Git
+
+* [Resources to learn Git](https://try.github.io/)
+* [Git Cheatsheet by @aSquare14](https://github.com/aSquare14/Git-Cheat-Sheet)
+
 ## Collaboration
 
 * [The Recurse Center's Manual](https://www.recurse.com/manual)
 * [10 Ways to Improve Your Pairing Experience - ThoughtWorks](https://www.thoughtworks.com/insights/blog/10-ways-improve-your-pairing-experience)
 * [The 10 Commandments of Navigating Code Reviews by Angie Jones](https://techbeacon.com/10-commandments-navigating-code-reviews)
+
+## Learn to Code Communities
+
+* [CodeNewbie](https://codenewbie.org)
+* [CodeBuddies](https://codebuddies.org/)
+* [freeCodeCamp](https://www.freecodecamp.org/)
 
 # Testers
 * [Manual Testing Tutorial for Beginners](https://www.guru99.com/manual-testing.html)
