@@ -16,6 +16,8 @@ These are helpful resources to help further along skills!
 ## Backend
 
 * [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
+* [Rails Girls](http://railsgirls.com/)
+* [RailsBridge](http://www.railsbridge.org/)
 
 ## Git
 
