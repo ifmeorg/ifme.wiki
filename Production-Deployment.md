@@ -32,4 +32,4 @@ Once created/pushed, the tag should create a new build called `build-test-deploy
 
 # Monitoring on Production
 
-We have [Sentry](https://sentry.io) to monitor errors for both Ruby on Rails and React. To access our account, please direct message `@julia` on Slack.
+We have [Sentry](https://sentry.io) to monitor errors for both Ruby on Rails and React. You can view notifications in the #sentry channel on Slack.
