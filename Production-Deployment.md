@@ -29,3 +29,7 @@ Once created/pushed, the tag should create a new build called `build-test-deploy
 - Adding/removing code comments
 - React components/widgets that are not used in Rails
 - Updates to documentation e.g. README.md
+
+# Monitoring on Production
+
+We have [Sentry](https://sentry.io) to monitor errors for both Ruby on Rails and React. To access our account, please direct message `@julia` on Slack.
