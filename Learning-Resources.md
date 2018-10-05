@@ -22,6 +22,11 @@ These are helpful resources to help further along skills!
 * [Resources to learn Git](https://try.github.io/)
 * [Git Cheatsheet by @aSquare14](https://github.com/aSquare14/Git-Cheat-Sheet)
 
+## Software Engineering
+
+* [Refactoring by Martin Fowler](https://martinfowler.com/books/refactoring.html)
+* [Sandi Metz Blog (Ruby, OOP, Refactoring)](https://www.sandimetz.com/blog/)
+
 ## Collaboration
 
 * [The Recurse Center's Manual](https://www.recurse.com/manual)
