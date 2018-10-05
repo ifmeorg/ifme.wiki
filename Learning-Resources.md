@@ -12,6 +12,7 @@ These are helpful resources to help further along skills!
 
 ## Language and Framework Specific
 
+* [Resources to learn Git](https://try.github.io/)
 * [Git Cheatsheet by @aSquare14](https://github.com/aSquare14/Git-Cheat-Sheet)
 * [Ruby on Rails Guides](http://guides.rubyonrails.org/index.html)
 * [Getting Started - React](https://reactjs.org/docs/getting-started.html)
@@ -36,3 +37,5 @@ These are helpful resources to help further along skills!
 * [yahoo/react-intl Wiki](https://github.com/yahoo/react-intl/wiki)
 
 # Writers
+
+* [Tips and tricks for Medium writers](https://blog.medium.com/tips-and-tricks-for-medium-writers-1d79498101c3)
