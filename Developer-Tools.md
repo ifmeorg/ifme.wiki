@@ -4,6 +4,7 @@ We don't want access to developer tools preventing folks from having a positive 
 
 ## Code Editors
 * [Visual Studio Code](https://code.visualstudio.com/)
+  - [awesome-vscode (Curated list of useful packages/resources)](https://github.com/viatsko/awesome-vscode)
 * [Atom](https://atom.io/)
 
 ## Terminals
