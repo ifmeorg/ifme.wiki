@@ -30,11 +30,6 @@ Add locale initials to:
 * `validates :locale` inclusion array in `app/models/user.rb`
 * `config.i18n.available_locales` array in `config/application.rb`
 
-### React
-We'll want to add the locale initials to `client/app/libs/i18n/I18nSetup.js`
-* e.g. `import xx from 'react-intl/locale-data/xx';`
-* Add the locale before ptbr in the following: `addLocaleData([...en, ...es, ...it, ...nb, ...sv, ...nl, ...xx, ptbr]);`
-
 ## Testing
 
 Please do manual testing. View the app on your local development environment and ensure everything is a-ok.
