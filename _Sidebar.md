@@ -12,11 +12,6 @@
 * [Stickers](https://docs.google.com/forms/d/e/1FAIpQLSefDSXBzm1h6PLNgkndR34Vj1zbJyofGzjYEzoG0ZzOcI-txw/viewform)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
 
-# Feedback
-* [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines)
-* [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
-* [Give Feedback (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSfqT0qNylzJom87MBwZvUx9LayA_DpUeZa7xAhwMPkcbTldFQ/viewform?c=0&w=1&usp=send_form)
-
 # App Overview
 
 * [App Features](https://github.com/ifmeorg/ifme/wiki/App-Features)
@@ -24,7 +19,14 @@
 * [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms)
 * [Releases](https://github.com/ifmeorg/ifme/releases)
 
-# Contributor Specific
+# Feedback
+
+* [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines)
+* [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+* [Give Feedback (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSfqT0qNylzJom87MBwZvUx9LayA_DpUeZa7xAhwMPkcbTldFQ/viewform?c=0&w=1&usp=send_form)
+
+
+# Contributors
 
 * [Designers](https://github.com/ifmeorg/ifme/wiki/Designers)
 * [Developers](https://github.com/ifmeorg/ifme/wiki/Developers)
