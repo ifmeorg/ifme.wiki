@@ -5,4 +5,4 @@ Our mission is to improve conversations about mental health experiences with lov
 There is a growing number of companies and projects that are doing this, some of which we showcase on our [Resources](http://if-me.org/resources) page. That being said, we are open to feedback (and have received it in the past) from mental health professionals.
 
 ## Developers
-While we are always looking for ways to improve our tech stack and code quality, suggestions like, "You should move to Python and Django" without any reasoning or suggestion to a migration plan is not helpful. All software is legacy code and while you may not love our tech stack, we continue to use it because it has not blocked improvements from being made.
+While we are always looking for ways to improve our tech stack and code quality, suggestions like, "You should move to Python and Django" without stating any reasons why is **not** helpful. All software is legacy code and while you may not love our tech stack, we continue to use it because it has not blocked improvements from being made.
