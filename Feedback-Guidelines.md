@@ -20,4 +20,4 @@ Please send us feedback via [GitHub](https://github.com/ifmeorg/ifme/wiki/Creati
 
 ## Writers
 
-If you an encounter an issue with something you've seen on our [blog](http://medium.com/ifme), please email us at `join.ifme@gmail.com`. All of our blog content has met our [guidelines](https://medium.com/ifme/contributing-to-our-blog-a83c967cd958).
+Every post in our [blog](http://medium.com/ifme) has met our [guidelines](https://medium.com/ifme/contributing-to-our-blog-a83c967cd958). If you an encounter an issue with something you've seen on our blog, please email us at `join.ifme@gmail.com`.
