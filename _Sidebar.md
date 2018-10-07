@@ -7,12 +7,15 @@
   - [Contributor Appreciation](https://github.com/ifmeorg/ifme/wiki/Contributor-Appreciation)
   - [Contributor Blurb](https://github.com/ifmeorg/ifme/wiki/Contributor-Blurb)
   - [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
-* [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines)
-* [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
 * [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources)
 * [Thought Leadership](https://github.com/ifmeorg/ifme/wiki/Thought-Leadership)
 * [Stickers](https://docs.google.com/forms/d/e/1FAIpQLSefDSXBzm1h6PLNgkndR34Vj1zbJyofGzjYEzoG0ZzOcI-txw/viewform)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
+
+# Feedback
+* [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines)
+* [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+* [Give Feedback (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSfqT0qNylzJom87MBwZvUx9LayA_DpUeZa7xAhwMPkcbTldFQ/viewform?c=0&w=1&usp=send_form)
 
 # App Overview
 
@@ -20,7 +23,6 @@
 * [Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
 * [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms)
 * [Releases](https://github.com/ifmeorg/ifme/releases)
-* [Give Feedback](https://docs.google.com/forms/d/e/1FAIpQLSfqT0qNylzJom87MBwZvUx9LayA_DpUeZa7xAhwMPkcbTldFQ/viewform?c=0&w=1&usp=send_form)
 
 # Contributor Specific
 
