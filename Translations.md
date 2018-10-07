@@ -2,6 +2,8 @@ Doing translations require collaboration between translators and developers! Som
 
 # Translating
 
+Our translations are gender neutral and have a similar tone as talking to a loved one. We do not tolerate inappropriate or stigmatizing language.
+
 All of our translation files can be found in [/config/locales](https://github.com/julianguyen/ifme/tree/master/config/locales). Assuming that you'll be translating from English to a new language, you'll want to duplicate all of the files containing `en.yml`. We recommend copying and pasting the contents the English files into your new language files and then doing translations line by line.
 
 For example:
@@ -19,8 +21,6 @@ In every existing main translation file e.g. ptbr.yml, add an entry for the new 
      ptbr: Português
      sv: Svenska
 ```
-
-Please note, our translations are gender neutral and have a similar tone as talking to a loved one.
 
 # Developer Specific
 
