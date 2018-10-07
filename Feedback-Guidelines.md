@@ -6,7 +6,7 @@ There is a growing number of companies and projects that are doing this, some of
 
 ## Designers
 
-We recently went through a major redesign thanks to Nishiki Liu. In the past, we've gotten feedback to change our name, app colours, and logo. We are not changing our name and logo at this time, but are open to feedback with regards to improving colour contrast for accessibility.
+We recently went through a major redesign thanks to Nishiki Liu. We are not changing our name, logo, and colour scheme this time. We are open to changes to our logo and colours if they improve accessibility.
 
 ## Developers
 
