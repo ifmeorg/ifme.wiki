@@ -9,6 +9,11 @@ There is a growing number of companies and projects that are doing this, some of
 We recently went through a major redesign thanks to Nishiki Liu. In the past, we've gotten feedback to change our name, app colours, and logo. We are not changing our name and logo at this time, but are open to feedback with regards to improving colour contrast for accessibility.
 
 ## Developers
+
 While we are always looking for ways to improve our tech stack and code quality, suggestions like, "You should use Python and Django" without stating any reasons why is **not** helpful. All software is legacy code and while you may not "love" our main tech stack (Ruby on Rails and React), we continue to use it because it has not blocked improvements from being made. If it does block us in the future, we will take the appropriate steps to make changes.
 
 To address the occasional "You should use microservices" feedback we get, that is something we have discussed multiple times with respect to moving to a single-page app architecture. There is currently no plan to migrate to this architecture as we have other priorities.
+
+## Translations
+
+Please send us feedback via [GitHub](https://github.com/ifmeorg/ifme/wiki/Creating-Issues) or [Google Forms](https://github.com/ifmeorg/ifme/wiki/Translations) for improving translations. Our translations are gender neutral and have a similar tone as talking to a loved one. We do not tolerate inappropriate or stigmatizing language.
