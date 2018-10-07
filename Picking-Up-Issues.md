@@ -1,6 +1,6 @@
-Only pick up **one** issue at a time and please assign yourself as the assignee to it. If you need to be added as a collaborator to the repo, please let us know in #dev in Slack.
+Contributors can only pick up **one** issue at a time and must assign themselves to it. Simply stating, "I wanna work on this" does not assign you to the issue. If you are unable to assign yourself, that means you need to follow these [next steps](https://github.com/ifmeorg/ifme/wiki/Join-Our-Slack).
 
-If you need help figuring out what to work on, let us know in #dev!
+If you need help figuring out what to work on, let us know in #dev or #design!
 
 # Issue Etiquette
 
