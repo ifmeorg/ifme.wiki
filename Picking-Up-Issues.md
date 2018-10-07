@@ -2,7 +2,8 @@ Contributors can only pick up **one** issue at a time and must assign themselves
 
 If you need help figuring out what to work on, let us know in Slack.
 
-# Issue Etiquette
+# Etiquette
 
-* If you can no longer work on an issue, please un-assign yourself
-* The [issue template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/ISSUE_TEMPLATE.md) will appear when you create an issue. Please follow the instructions there!
+* If you can no longer work on an issue, please un-assign yourself.
+* If someone is already assigned to an issue, do not un-assign them (the exception is if you are an org admin) or submit a pull request with work related to that issue.
+* If you notice the person assigned to the issue hasn't made any updates in more than two weeks, you can @ them in a comment to check in.
