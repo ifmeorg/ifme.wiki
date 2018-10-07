@@ -5,5 +5,5 @@ If you need help figuring out what to work on, let us know in Slack.
 # Etiquette
 
 * If you can no longer work on an issue, please un-assign yourself.
-* If someone is already assigned to an issue, do not un-assign them (the exception is if you are an org admin) or submit a pull request with work related to that issue.
+* If someone is already assigned to an issue, do not un-assign them or submit a pull request with work related to that issue.
 * If you notice the person assigned to the issue hasn't made any updates in more than two weeks, you can @ them in a comment to check in.
