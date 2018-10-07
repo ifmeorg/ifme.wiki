@@ -12,7 +12,7 @@ We use [Slack](https://slack.com/) as our primary communication tool for contrib
 # Slack Code of Conduct
 
 * Our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies to Slack as well.
-* Please read our [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines) for giving effective feedback on our project.
+* Please review our [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines) for giving effective feedback on our project.
 * In Slack channels, we encourage the use of threads when a conversation about a topic goes back and forth.
 * Use `@here` and `@channel` only if you want to communicate something to the entire channel.
 * Use `@everyone` only if you want to communicate something to **ALL** of our contributors.
