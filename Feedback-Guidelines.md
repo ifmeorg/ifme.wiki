@@ -17,3 +17,7 @@ To address the occasional "You should use microservices" feedback we get, that i
 ## Translations
 
 Please send us feedback via [GitHub](https://github.com/ifmeorg/ifme/wiki/Creating-Issues) or [Google Forms](https://github.com/ifmeorg/ifme/wiki/Translations) for improving translations. Our translations are gender neutral and have a similar tone as talking to a loved one. We do not tolerate inappropriate or stigmatizing language.
+
+## Writers
+
+If you an encounter an issue with something you've seen on our [blog](http://medium.com/ifme), please email us at `join.ifme@gmail.com`. All of our blog content has met our [guidelines](https://medium.com/ifme/contributing-to-our-blog-a83c967cd958).
