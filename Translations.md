@@ -1,4 +1,4 @@
-Doing translations require collaboration between translators and developers! Sometimes the translator is also a developer which is cool, but not required. If you're interested in proposing a new language for our app to be in, please file ([example](https://github.com/ifmeorg/ifme/issues/830)] an issue and tag it under the label "translations". You don't have to be the person working on the translations either, but it would be helpful to suggest translators and developers who could help.
+Doing translations require collaboration between translators and developers! Sometimes the translator is also a developer which is cool, but not required. If you're interested in proposing a new language for our app to be in, please file an issue ([example](https://github.com/ifmeorg/ifme/issues/830)) and tag it under the label "translations". You don't have to be the person working on the translations either, but it would be helpful to suggest translators and developers who could help.
 
 # Translating
 
@@ -19,6 +19,8 @@ In every existing main translation file e.g. ptbr.yml, add an entry for the new 
      ptbr: Português
      sv: Svenska
 ```
+
+Please note, our translations are gender neutral and have a similar tone as talking to a loved one.
 
 # Developer Specific
 
