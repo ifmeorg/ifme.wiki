@@ -4,6 +4,10 @@ Our mission is to improve conversations about mental health experiences with lov
 
 There is a growing number of companies and projects that are doing this, some of which we showcase on our [Resources](http://if-me.org/resources) page. That being said, we are very open to feedback (and have received it in the past) from mental health professionals. We want to mindful of language, attitudes, and behaviours that promote empathetic, compassionate, and supportive dialogues about mental health.
 
+## Designers
+
+We recently went through a major redesign thanks to Nishiki Liu. In the past, we've gotten feedback to change our name, app colours, and logo. We are not changing our name and logo at this time, but are open to feedback with regards to improving colour contrast for accessibility.
+
 ## Developers
 While we are always looking for ways to improve our tech stack and code quality, suggestions like, "You should use Python and Django" without stating any reasons why is **not** helpful. All software is legacy code and while you may not "love" our main tech stack (Ruby on Rails and React), we continue to use it because it has not blocked improvements from being made. If it does block us in the future, we will take the appropriate steps to make changes.
 
