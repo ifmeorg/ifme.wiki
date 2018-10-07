@@ -1,5 +1,7 @@
 # Tracking Issues
 
+Please review our [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines) for giving effective feedback on our project.
+
 Please post any bugs, questions, or ideas on our
 [issues page](https://github.com/julianguyen/ifme/issues). If you prefer not to
 post publicly, you can post [here](http://goo.gl/forms/8EqoJDDiXY).
