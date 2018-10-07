@@ -8,6 +8,7 @@
   - [Contributor Blurb](https://github.com/ifmeorg/ifme/wiki/Contributor-Blurb)
   - [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
 * [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+* [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines)
 * [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources)
 * [Thought Leadership](https://github.com/ifmeorg/ifme/wiki/Thought-Leadership)
 * [Stickers](https://docs.google.com/forms/d/e/1FAIpQLSefDSXBzm1h6PLNgkndR34Vj1zbJyofGzjYEzoG0ZzOcI-txw/viewform)
