@@ -2,7 +2,7 @@ Our project is open source because we believe that improving mental health educa
 
 Our mission is to improve conversations about mental health experiences with loved ones, we are **not** looking to provide a medical or clinical service, which includes connecting our users to specific therapists or counselors.
 
-There is a growing number of companies and projects that are doing this, some of which we showcase on our [Resources](http://if-me.org/resources) page. That being said, we are open to feedback (and have received it in the past) from mental health professionals.
+There is a growing number of companies and projects that are doing this, some of which we showcase on our [Resources](http://if-me.org/resources) page. That being said, we are very open to feedback (and have received it in the past) from mental health professionals.
 
 ## Developers
 While we are always looking for ways to improve our tech stack and code quality, suggestions like, "You should use Python and Django" without stating any reasons why is **not** helpful. All software is legacy code and while you may not "love" our tech stack, we continue to use it because it has not blocked improvements from being made. If it does block us in the future, we will take the appropriate steps to make changes.
