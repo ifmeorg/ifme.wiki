@@ -22,9 +22,9 @@
 # Feedback
 
 * [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines)
-* [Creating Issues (GitHub)](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+* [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+  - [Picking Up Issues](https://github.com/ifmeorg/ifme/wiki/Picking-Up-Issues)
 * [Give Feedback (Google Forms)](https://docs.google.com/forms/d/e/1FAIpQLSfqT0qNylzJom87MBwZvUx9LayA_DpUeZa7xAhwMPkcbTldFQ/viewform?c=0&w=1&usp=send_form)
-* [Picking Up Issues](https://github.com/ifmeorg/ifme/wiki/Picking-Up-Issues)
 
 # Contributors
 
