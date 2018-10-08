@@ -6,7 +6,7 @@ There is a growing number of companies and projects that are doing this, some of
 
 ## Designers
 
-We recently went through a major redesign thanks to Nishiki Liu. We are not changing our name, logo, and colour scheme this time. We are open to minor updates to our logo and colours if they improve accessibility.
+We recently went through a major redesign thanks to Nishiki Liu. We are open to minor updates to our logo and colours if they improve accessibility.
 
 ## Developers
 
