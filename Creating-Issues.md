@@ -7,8 +7,8 @@ post publicly, you can post [here](http://goo.gl/forms/8EqoJDDiXY).
 # Labelling Issues
 
 If you create an issue, please tag it with the appropriate label. We use
-`feature` for feature work and `bug` for bugs. There are also labels that specify the tech stack or area of tech e.g. `ruby on rails` and `design`. Many of technical
-contributors are up and coming developers, so be sure to tag appropriate issues
+`feature` for feature work and `bug` for bugs. There are also labels that specify the tech stack or area of tech e.g. `ruby on rails` and `design`. Many of our technical
+contributors are new developers, so be sure to tag appropriate issues
 as `beginner friendly` or `first-timers-only`!
 
 For bugs, please list the reproduction steps and specify if the bug was produced
