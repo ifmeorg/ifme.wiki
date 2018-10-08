@@ -13,6 +13,6 @@ contributors are up and coming developers, so be sure to tag appropriate issues
 as `beginner friendly` or `first-timers-only`!
 
 For bugs, please list the reproduction steps and specify if the bug was produced
-locally or on production. Please also mention what OS and browser you are using.
+locally or on production. Please mention the operating system and browser (version number) you are using.
 
 Please follow the instructions in the [issue template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/ISSUE_TEMPLATE.md) that appears when creating a new issue.
