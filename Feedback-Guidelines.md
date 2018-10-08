@@ -6,7 +6,7 @@ There is a growing number of companies and projects that are doing this, some of
 
 ## Designers
 
-We recently went through a major redesign thanks to Nishiki Liu. We are open to minor updates to our logo and colours if they improve accessibility.
+We recently went through a major redesign thanks to Nishiki Liu. We are open to minor updates to our logo and colours if they improve accessibility. Overall design changes must improve usability.
 
 [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
 
