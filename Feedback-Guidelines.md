@@ -14,6 +14,8 @@ While we are always looking for ways to improve our tech stack and code quality,
 
 To address the occasional "You should use microservices" feedback we get, that is something we have discussed multiple times with respect to moving to a single-page app architecture. There is currently no plan to migrate to this architecture as we have other priorities.
 
+See: [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues)
+
 ## Translations
 
 Please send us feedback via [GitHub](https://github.com/ifmeorg/ifme/wiki/Creating-Issues) or [Google Forms](https://github.com/ifmeorg/ifme/wiki/Translations) for improving translations. Our translations are gender neutral and have a similar tone as talking to a loved one. We do not tolerate inappropriate or stigmatizing language.
