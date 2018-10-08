@@ -13,6 +13,8 @@ Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/i
 * As many words as you want for your blurb
 * Desired social media profile
 
+### OR
+
 ## Basic Profile
 
 * Name
@@ -30,6 +32,8 @@ This is a good first pull request to navigate the codebase. Many contributors ha
 
 * Please save the profile image as `app/assets/images/contributors/firstname_lastname.png`!
 * Add your blurb to `doc/pages/blurbs.json`.
+
+### OR
 
 ## Basic Profile
 
