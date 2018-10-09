@@ -26,7 +26,6 @@ In every existing main translation file e.g. ptbr.yml, add an entry for the new 
 
 ## Adding New Locale to i18n
 
-### Rails
 Add locale initials to the `config.i18n.available_locales` array in `config/application.rb`
 
 ## Testing
