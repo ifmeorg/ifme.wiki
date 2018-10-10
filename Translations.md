@@ -28,6 +28,10 @@ In every existing main translation file e.g. ptbr.yml, add an entry for the new 
 
 Add locale initials to the `config.i18n.available_locales` array in `config/application.rb`
 
+## Formatting
+
+Please run the new yml files through this [online formatter](https://onlineyamltools.com/prettify-yaml) with 1 space indentation.
+
 ## Testing
 
 Please do manual testing. View the app on your local development environment and ensure everything is a-ok.
