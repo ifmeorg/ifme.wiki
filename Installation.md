@@ -9,9 +9,6 @@ Operating system specific guides:
 Commons errors faced during installation are documented in this
 [guide](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors).
 
-<details>
-  <summary>1) Install Postgres (click to expand)</summary>
-
 # Postgres
 
 After installing Postgres, if you are asked to create a new user, please follow
@@ -53,10 +50,6 @@ createdb $(whoami)
 ## C. Windows
 
 Install via [graphical installer](http://www.postgresql.org/download/windows/)
-</details>
-
-<details>
-  <summary>2) Install Ruby on Rails (click to expand)</summary>
 
 # Ruby on Rails
 
@@ -117,21 +110,15 @@ rvm use ruby-2.3.4@rails5.2.1 --create
 ## Option (B) rbenv
 
  [rbenv-gemset](https://github.com/jf/rbenv-gemset)
-</details>
-
-<details>
-  <summary>3) Install Yarn (click to expand)</summary>
 
 # Install Yarn
 
-There are step-by-steps [here](https://yarnpkg.com/en/docs/install) for all of the major operating systems.
+Follow steps [here](https://yarnpkg.com/en/docs/install) for all of the major operating systems.
 
 ```
 cd client/
 yarn install
 ```
-
-</details>
 
 # Install Gems
 
