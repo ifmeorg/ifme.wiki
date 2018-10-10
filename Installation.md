@@ -7,6 +7,9 @@ Commons errors faced during installation are documented in this
 
 If you are asked to create a new user, please follow these [instructions](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors#postgresql-bad-connection).
 
+<details>
+  <summary>macOS (click to expand)</summary>
+
 ## macOS
 
 Install via [Homebrew](http://brew.sh/)
@@ -17,9 +20,12 @@ then start the postgres server:
 
 `postgres -D /usr/local/var/postgres`
 
-For more information, follow
-[this postgresql guide](http://exponential.io/blog/2015/02/21/install-postgresql-on-mac-os-x-via-brew/)
+For more information, follow this [guide](http://exponential.io/blog/2015/02/21/install-postgresql-on-mac-os-x-via-brew/)
 for a more detailed setup
+</details>
+
+<details>
+  <summary>Linux (click to expand)</summary>
 
 ## Linux
 
@@ -46,16 +52,24 @@ createdb $(whoami)
 2. Also install the `posgresql-server-dev` package for that version and `libpq-dev`; you'll need these later to build database-related gems.
 3. Run `ps -Af | grep postgres` to check whether the server was started during installation.
 4. If not, refer to the PostgreSQL documentation for [Starting the Database Server][https://www.postgresql.org/docs/9.6/static/server-start.html] (you may need to select your version at the top of the page).
+</details>
+
+<details>
+  <summary>Windows (click to expand)</summary>
 
 ## Windows
 
 Install via [graphical installer](http://www.postgresql.org/download/windows/).
+</details>
 
 # Ruby on Rails
 
 If you do not have Rails, use this handy [guide](http://installrails.com) macOS, Linux, and Windows. Check out this [guide](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rvm-on-debian-8) for Debian.
 
 If you're updating an existing installation through RVM **OR** rbenv. Most folks use RVM.
+
+<details>
+  <summary>RVM (click to expand)</summary>
 
 ## RVM
 
@@ -73,6 +87,10 @@ rvm install ruby-2.3.4
 ```
 
 Check that Ruby has been updated by running `ruby -v`.
+</details>
+
+<details>
+  <summary>rbenv (click to expand)</summary>
 
 ## rbenv
 
@@ -84,6 +102,7 @@ Run the following to install Ruby 2.3.4:
 ```
 rbenv install 2.3.4
 ```
+</details>
 
 # Gems
 
@@ -99,15 +118,23 @@ gem install bundler
 
 Make a gemset for the specific Ruby on Rails version through RVM **OR** rbenv.
 
+<details>
+  <summary>RVM (click to expand)</summary>
+
 ## RVM
 
 ```
 rvm use ruby-2.3.4@rails5.2.1 --create
 ```
+</details>
+
+<details>
+  <summary>rbenv (click to expand)</summary>
 
 ## rbenv
 
  [rbenv-gemset](https://github.com/jf/rbenv-gemset)
+</details>
 
 # Install Yarn
 
