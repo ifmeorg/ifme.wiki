@@ -69,8 +69,7 @@ If you're wondering why we don't just ignore the entire `node_modules` folder, i
 For the React JavaScript codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
 
 ```
-cd client
-yarn && yarn storybook
+cd client && yarn storybook
 ```
 
 Once you start it, type the localhost address in your browser indicated by the terminal. You can develop your React components in here by creating a `*.stories.jsx` file inside the `client/app/stories` folder. Look at the other existing stories as inspiration.
