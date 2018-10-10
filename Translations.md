@@ -8,18 +8,24 @@ All of our translation files can be found in [/config/locales](https://github.co
 
 For example:
 
-`back_to_top: Back to Top` copied and pasted from en.yml would become `back_to_top: Regresar al Inicio` in Spanish in es.yml
+`language: Language` copied and pasted from en.yml would become `language: Idioma` in Spanish in es.yml
 
 It is **highly** recommended that you work on translations with another fluent individual. They don't have to be a developer. Having a second pair of eyes will help catch translation errors!
 
-In every existing main translation file e.g. ptbr.yml, add an entry for the new language
+In every existing main translation file, add an entry for the new language
 
 ```
-  languages:
-     en: English
-     es: Español
-     ptbr: Português
-     sv: Svenska
+languages:
+  en: English
+  es: Español
+  nl: Nederlands
+  pt-BR: Português
+  sv: Svenska
+  various: Varios
+  vi: 'Tiếng Việt'
+  it: Italiano
+  nb: Norsk
+  de: Deutsch
 ```
 
 # Developer Specific
