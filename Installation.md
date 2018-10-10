@@ -36,7 +36,7 @@ It may also be necessary to install a separate development files package or the
 Ruby gem may not compile. On Ubuntu/Debian, this package is called
 postgresql-server-dev-X.Y (e.g. postgresql-server-dev-9.4). If you are unsure of
 what the package is for your distribution, continue following the instructions;
-usually bundler will let you know what you need to install.
+usually, bundler will let you know what you need to install.
 
 Most likely, PostgreSQL will be running under a new user called "postgresql" and
 your user will not have permission to connect to the database. You can add
