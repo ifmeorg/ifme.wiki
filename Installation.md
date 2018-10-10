@@ -325,7 +325,7 @@ bin/start_app
 
 To view the app, go to `http://localhost:3000`.
 
-To view the app on your mobile device, go to `http://[YOUR IP ADDRESS]:3000`.
+To debug on an Android device, pelase follow these [steps](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/).
 
 # Accessing the Database
 
