@@ -1,11 +1,5 @@
 The app uses  **Ruby 2.3.4** and **Rails 5.2.1**. Please stick to these versions.
 
-The steps below should work for Linux and macOS users. 
-
-Operating system specific guides:
-* [Windows](https://gist.github.com/KelseyDH/11198922)
-* [Debian](https://github.com/ifmeorg/ifme/wiki/Installation-for-Debian)
-
 Commons errors faced during installation are documented in this
 [guide](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors).
 
@@ -49,11 +43,14 @@ createdb $(whoami)
 
 ## Windows
 
-Install via [graphical installer](http://www.postgresql.org/download/windows/)
+Install via [graphical installer](http://www.postgresql.org/download/windows/).
 
 # Ruby on Rails
 
 If you do not have Rails, use this handy [guide](http://installrails.com).
+
+* [Windows](https://gist.github.com/KelseyDH/11198922)
+* [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rvm-on-debian-8)
 
 If you're updating an existing installation through RVM or rbenv. Most folks use RVM.
 
