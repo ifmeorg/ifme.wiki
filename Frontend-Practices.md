@@ -66,16 +66,6 @@ If you're wondering why we don't just ignore the entire `node_modules` folder, i
 
 # Development Environment
 
-## Initialization
-
-You will need to generate the localization bundles from the Rails side so that the JavaScript side can properly use them. From the project directory:
-
-```
-rake react_on_rails:locale
-```
-
-You should then see `/client/app/lib/i18n/default.js` and `/client/app/lib/i18n/translations.js` files.
-
 ## Storybook
 
 For the React JavaScript codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
