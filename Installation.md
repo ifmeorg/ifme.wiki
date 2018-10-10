@@ -337,7 +337,7 @@ rails db
 
 Note that `ifme_test` is used when running unit tests.
 
-# More Guides
+# What Next
 
 * [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices)
 * [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
