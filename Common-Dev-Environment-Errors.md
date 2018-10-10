@@ -109,10 +109,7 @@ To keep this information private, list `PSQL_USERNAME` and `PSQL_PASSWORD`
 under `config/env/test.env` and `config/env/development.env`, then add username
 and password to `config/database.yml`:
 
-```
-development: &default
-  ...
-```
+You may also want to set `PSQL_HOST="localhost"` in `config/env/test.env` and `config/env/development.env`.
 
 ### PostgreSQL Incompatible Version
 
