@@ -1,5 +1,3 @@
-After going through our [Installation](https://github.com/ifmeorg/ifme/wiki/Installation) steps, please familiarize yourself with our best practices below:
-
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
 * [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
