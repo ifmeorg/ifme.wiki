@@ -136,7 +136,7 @@ rvm use ruby-2.3.4@rails5.2.1 --create
  [rbenv-gemset](https://github.com/jf/rbenv-gemset)
 </details>
 
-# Install Yarn
+# Yarn
 
 Follow steps [here](https://yarnpkg.com/en/docs/install) for all of the major operating systems.
 
@@ -145,7 +145,7 @@ cd client/
 yarn install
 ```
 
-# Install Gems
+# Gems
 
 After cloning the app on your local machine, in your terminal run the following command in the `/ifme` directory
 
@@ -271,13 +271,6 @@ You can disable this gem when you deploy the app by commenting it out.
 ```
 
 You can read more about this gem [here](https://github.com/ryanb/letter_opener).
-
-### Secret Share
-
-Secret Share is a feature to share a moment, with a secret URL for a certain amount of time.
-
-You can enable this feature by adding `config.secret_share_enabled = true` to the development.rb file.
-
 </details>
 
 # Running the App Locally
