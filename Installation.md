@@ -3,7 +3,7 @@ The app uses  **Ruby 2.3.4** and **Rails 5.2.1**. Please stick to these versions
 Commons errors faced during installation are documented in this
 [guide](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors).
 
-# Postgres
+# PostgreSQL
 
 After installing Postgres, if you are asked to create a new user, please follow
 these [instructions](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors#postgresql-bad-connection).
@@ -41,18 +41,22 @@ sudo -u postgres createuser -s $(whoami)
 createdb $(whoami)
 ```
 
+### Debian
+
+1. Install the latest Debian package for PostgreSQL.
+2. Also install the `posgresql-server-dev` package for that version and `libpq-dev`; you'll need these later to build database-related gems.
+3. Run `ps -Af | grep postgres` to check whether the server was started during installation.
+4. If not, refer to the PostgreSQL documentation for [Starting the Database Server][https://www.postgresql.org/docs/9.6/static/server-start.html] (you may need to select your version at the top of the page).
+
 ## Windows
 
 Install via [graphical installer](http://www.postgresql.org/download/windows/).
 
 # Ruby on Rails
 
-If you do not have Rails, use this handy [guide](http://installrails.com).
+If you do not have Rails, use this handy [guide](http://installrails.com) macOS, Linux, and Windows. Check out this [guide](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rvm-on-debian-8) for Debian.
 
-* [Windows](https://gist.github.com/KelseyDH/11198922)
-* [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rvm-on-debian-8)
-
-If you're updating an existing installation through RVM or rbenv. Most folks use RVM.
+If you're updating an existing installation through RVM **OR** rbenv. Most folks use RVM.
 
 ## RVM
 
@@ -94,7 +98,7 @@ If you are missing `bundler`, please install it
 gem install bundler
 ```
 
-Make a gemset for the specific Ruby on Rails version through RVM or rbenv.
+Make a gemset for the specific Ruby on Rails version through RVM **OR** rbenv.
 
 ## RVM
 
