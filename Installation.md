@@ -1,9 +1,7 @@
 The app uses  **Ruby 2.3.4** and **Rails 5.2.1**. Please stick to these versions.
 
-Please review our [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow).
-
-Commons errors faced during installation are documented in this
-[guide](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors).
+* [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
+* [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
 
 # Dev Environment
 
