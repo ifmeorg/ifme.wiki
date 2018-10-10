@@ -1,5 +1,7 @@
 The app uses  **Ruby 2.3.4** and **Rails 5.2.1**. Please stick to these versions.
 
+Please review our [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow).
+
 Commons errors faced during installation are documented in this
 [guide](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors).
 
@@ -325,7 +327,7 @@ bin/start_app
 
 To view the app, go to `http://localhost:3000`.
 
-To debug on an Android device, pelase follow these [steps](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/).
+To debug on an Android device, please follow these [steps](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/).
 
 # Accessing the Database
 
@@ -334,3 +336,16 @@ rails db
 ```
 
 Note that `ifme_test` is used when running unit tests.
+
+# More Guides
+
+* [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices)
+* [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
+* [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing)
+  - [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
+  - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
+* [Picking Up Issues](https://github.com/ifmeorg/ifme/wiki/Picking-Up-Issues)
+* [Collaboration](https://github.com/ifmeorg/ifme/wiki/Collaboration)
+* [Pull Request Practices](https://github.com/ifmeorg/ifme/wiki/Pull-Request-Practices)
+* [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)
+* [Production Deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment)
