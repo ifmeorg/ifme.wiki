@@ -185,19 +185,6 @@ rvm use ruby-2.3.4@rails5.2.1 --create
 ## Yarn
 
 Follow steps [here](https://yarnpkg.com/en/docs/install) for all of the major operating systems.
-
-```
-cd client/
-yarn install
-```
-
-## Gems
-
-After cloning the app on your local machine, in your terminal run the following command in the `/ifme` directory
-
-```
-bundle install
-```
 </details>
 
 ## Configuration Files
@@ -237,7 +224,7 @@ The example files are not ignored by git.
   <summary>Optional (click to expand)</summary>
 
 ### Optional
-The following are not mandatory, but are required if you would like to test/use
+The following are not mandatory but are required if you would like to test/use
 these features.
 
 #### Pusher
@@ -252,7 +239,7 @@ generate keys, and update `PUSHER_APP_ID`, `PUSHER_KEY`, `PUSHER_SECRET` in
 [Google OAuth 2.0 IDs](https://console.developers.google.com) is used for
 OAuth (Sign in with Google) and Calendars (refill dates for Medications).
 If you would like to use this feature in your local environment, please create
-your own account, generate keys, and update `GOOGLE_CLIENT_ID` and
+your own account, generate keys and update `GOOGLE_CLIENT_ID` and
 `GOOGLE_CLIENT_SECRET` in `config/env/test.env` and `config/env/development.env`.
 You'll need to activate both the Google+ API and the Contacts API for OAuth, and
 the Calendar API for Calendars. Under the credentials tab, make sure to add the
@@ -267,7 +254,7 @@ with step by step instructions if you get lost in the process.
 [Google API](https://console.developers.google.com) is used for location
 autocomplete, specifically the Maps JavaScript API (which needs to be activated).
 If you would like to use this feature in your local environment, please create]
-your own account, generate keys, and update `GOOGLE_API_KEY` in
+your own account, generate keys and update `GOOGLE_API_KEY` in
 `config/env/test.env` and `config/env/development.env`.
 
 We have a [wiki](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
@@ -281,7 +268,7 @@ would like to use this feature in your local environment, please create your own
 `CLOUDINARY_API_KEY`, and `CLOUDINARY_API_SECRET` in `config/env/test.env` and
 `config/env/development.env`.
 
-If want to generate
+If you want to generate
 [static images](http://cloudinary.com/blog/how_to_deliver_your_static_images_through_a_cdn_in_ruby_on_rails)
 through the Cloudinary CDN, run `heroku run rake cloudinary:sync_static`.
 
