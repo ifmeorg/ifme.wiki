@@ -2,8 +2,8 @@ After going through our [Installation](https://github.com/ifmeorg/ifme/wiki/Inst
 
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
-* [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
 * [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
+* [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
 
 # Best Practices
 
