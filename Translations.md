@@ -30,7 +30,7 @@ Add locale initials to the `config.i18n.available_locales` array in `config/appl
 
 ## Formatting
 
-Please run the new yml files through this [online formatter](https://onlineyamltools.com/prettify-yaml) with 1 space indentation.
+Please run the new .yml files through this [Prettify YAML](https://onlineyamltools.com/prettify-yaml) with 2 space indentation.
 
 ## Testing
 
