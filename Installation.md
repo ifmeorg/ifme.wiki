@@ -14,7 +14,7 @@ Commons errors faced during installation are documented in this
 After installing Postgres, if you are asked to create a new user, please follow
 these [instructions](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors#postgresql-bad-connection).
 
-## A. macOS
+## macOS
 
 Install via [Homebrew](http://brew.sh/)
 
@@ -28,7 +28,7 @@ For more information, follow
 [this postgresql guide](http://exponential.io/blog/2015/02/21/install-postgresql-on-mac-os-x-via-brew/)
 for a more detailed setup
 
-## B. Linux
+## Linux
 
 Install using your package management software (e.g. apt, yum, etc.).
 
@@ -47,7 +47,7 @@ sudo -u postgres createuser -s $(whoami)
 createdb $(whoami)
 ```
 
-## C. Windows
+## Windows
 
 Install via [graphical installer](http://www.postgresql.org/download/windows/)
 
@@ -55,10 +55,9 @@ Install via [graphical installer](http://www.postgresql.org/download/windows/)
 
 If you do not have Rails, use this handy [guide](http://installrails.com).
 
-If you're updating an existing installation through RVM or rbenv, continue to
-(A) or (B).
+If you're updating an existing installation through RVM or rbenv. Most folks use RVM.
 
-## Option (A) RVM
+## RVM
 
 Assuming you have [RVM](https://rvm.io/rvm/install) installed, update to the
 latest version
@@ -75,7 +74,7 @@ rvm install ruby-2.3.4
 
 Check that Ruby has been updated by running `ruby -v`.
 
-## Option (B) rbenv
+## rbenv
 
 Follow instructions for updating rbenv at the project's [GitHub](https://github.com/rbenv/rbenv).
 Make sure you also upgrade `ruby-build` if you used Homebrew to install rbenv.
@@ -86,7 +85,7 @@ Run the following to install Ruby 2.3.4:
 rbenv install 2.3.4
 ```
 
-# Gems: After updating or installing Ruby
+# Gems
 
 Update the gem manager by running `gem update --system`.
 
@@ -99,15 +98,14 @@ gem install bundler
 ```
 
 Make a gemset for the specific Ruby on Rails version through RVM or rbenv.
-Continue to (A) or (B).
 
-## Option (A) RVM
+## RVM
 
 ```
 rvm use ruby-2.3.4@rails5.2.1 --create
 ```
 
-## Option (B) rbenv
+## rbenv
 
  [rbenv-gemset](https://github.com/jf/rbenv-gemset)
 
@@ -122,8 +120,7 @@ yarn install
 
 # Install Gems
 
-After cloning the app on your local machine, in your terminal run the following
-command in the `/ifme` directory
+After cloning the app on your local machine, in your terminal run the following command in the `/ifme` directory
 
 ```
 bundle install
