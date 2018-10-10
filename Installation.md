@@ -47,7 +47,7 @@ bin/rails server -b 0.0.0.0
 </details>
 
 <details>
-  <summary>Locally (click to expand)</summary>
+  <summary>Locally [Recommended] (click to expand)</summary>
 
 ## PostgreSQL
 
