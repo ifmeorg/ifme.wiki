@@ -64,9 +64,7 @@ Some NPM packages have Flow type enabled but fail the Flow checks (e.g. radium) 
 
 If you're wondering why we don't just ignore the entire `node_modules` folder, it's because some NPM Packages _do_ have correct type definitions, and we don't want to ignore those.
 
-# Development Environment
-
-## Storybook
+# Storybook
 
 For the React JavaScript codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
 
@@ -76,37 +74,6 @@ yarn && yarn storybook
 ```
 
 Once you start it, type the localhost address in your browser indicated by the terminal. You can develop your React components in here by creating a `*.stories.jsx` file inside the `client/app/stories` folder. Look at the other existing stories as inspiration.
-
-# Technical Design Considerations
-
-## Internationalization and Localization (i18n and l10n)
-
-In order for UI components to be reusable across multiple languages and locales, you will want to be able to pass-in text that could be written in any language. For example, creating an OK button:
-
-**Not i18n-friendly**
-```
-export default class OkButton extends React.Component<any> {
-  render() {
-    return <button {...this.props}>OK</button>;
-  }
-}
-
-// The JSX would be used like this
-<OkButton />
-```
-
-**i18n-friendly**
-```
-export default class OkButton extends React.Component<any> {
-  render() {
-    const { text, ...props } = this.props;
-    return <button {...props}>{text}</button>;
-  }
-}
-
-// The JSX would be used like this
-<OkButton text={localeBundle.OK} />
-```
 
 # Automated Testing
 
