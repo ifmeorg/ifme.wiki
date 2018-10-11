@@ -6,6 +6,12 @@ Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/i
 
 # Requirements
 
+**For folks who don't code**: Create an issue in GitHub with your request to be added to the page, including information on either the Full Profile or Basic Profile.
+
+**For folks who code**: This is a good first pull request to navigate the codebase. Many contributors have often said, "I don't feel right adding my profile without contributing anything". This is a contribution within itself!
+
+You can either fill out a full or basic profile, **don't do both**.
+
 ## Full Profile
 
 * Name
@@ -13,22 +19,7 @@ Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/i
 * As many words as you want for your blurb
 * Desired social media profile
 
-### OR
-
-## Basic Profile
-
-* Name
-* Desired social media profile
-
-# For Folks Who Don't Code
-
-Create an issue in GitHub with your request to be added to the page, including information on either the Full Profile or Basic Profile.
-
-# For Folks Who Do Code
-
-This is a good first pull request to navigate the codebase. Many contributors have often said, "I don't feel right adding my profile without contributing anything". This is a contribution within itself!
-
-## Full Profile
+### Developer Specific
 
 * Please save the profile image as `app/assets/images/contributors/firstname_lastname.png`!
 * Add your blurb to `doc/pages/blurbs.json`.
@@ -36,5 +27,10 @@ This is a good first pull request to navigate the codebase. Many contributors ha
 ### OR
 
 ## Basic Profile
+
+* Name
+* Desired social media profile
+
+### Developer Specific
 
 * Add to `doc/pages/contributors.json`.
