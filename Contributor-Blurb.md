@@ -10,7 +10,7 @@ Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/i
 
 **For folks who code**: This is a good first pull request to navigate the codebase. Many contributors have often said, "I don't feel right adding my profile without contributing anything". This is a contribution within itself!
 
-You can either fill out a full or basic profile, **don't do both**.
+### You can either fill out a full or basic profile, but DON'T do both.
 
 ## Full Profile
 
