@@ -3,7 +3,7 @@
 The UI is served up by the Rails application using eRuby HTML templates (in the `app/views` folder), which in turn contains `<script>` tags that load up JavaScript bundles. There are two main JavaScript codebases:
 
 1. Rails JavaScript in `app/assets/javascripts`, which the app is mostly written in, uses jQuery, and is no longer considered the latest best practice for web applications. We plan to move away from this codebase in favor of a React single-page application. These files end in `.js`.
-2. React JavaScript in `client/app/bundles` is written in React and Flow, is currently a work in progress. Part of this new codebase is also revamping the UI/UX design of the application. React component files end in `.jsx` and regular JavaScript files end in `.js`.
+2. React JavaScript in `client/` is written in React and Flow, is currently a work in progress. Part of this new codebase is also revamping the UI/UX design of the application. React component files end in `.jsx` and regular JavaScript files end in `.js`.
 
 # Code Quality
 
