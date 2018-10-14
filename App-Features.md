@@ -4,12 +4,12 @@ This page covers the main features of the app.
 
 Visit if me homepage: http://www.if-me.org/
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/landing-page.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-landing-page.png)
 
-Hit "Join" button on the menu found on the top-left corner
+Hit "Join" button in the middle of the page or on the menu found on the top-right corner.
 Option to sign up with Google account credentials is also available
  
-# Nav menu
+# Pages
 **Moments** - A Moment is an event and situation that affects your mental health. It can be positive or negative. Think of it as a journal entry or a status update. You can tag it with Strategies, Categories, and Moods. You can also choose which allies can view and comment. You can also make it only visible to you.
 
 **Moods** - A Mood is a tag describing your state of mind, feelings, and emotions.
@@ -28,40 +28,42 @@ Option to sign up with Google account credentials is also available
 
 # Moments
 
-Moments Menu drops down to two sub-categories
+Add a moment
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/moments-dropdown.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-moments-page.png)
 
-Add category by clicking on symbol highlighted below
+# Categories
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/add-category.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-categories-page.png)
+
+# Moods
+
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-moods-page.png)
 
 # Medications
 
 Keep track of your medication, add comments, and set a reminder for refill dates
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/medications-form.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-medications-page.png)
 
-Confirmation page
+Medication form
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/medications-confirmation.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-medications-form.png)
 
 # Strategies
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/strategy.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-strategies-page.png)
 
 # Groups
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/groups.png)
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-groups-page.png)
 
 # Allies
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/allies.png)
+
 Search for Allies to help you
+
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-allies-page.png)
 
 # Account Modification
 
-![](https://github.com/julianguyen/ifme/blob/master/public/wiki_images/account-dropdown.png)
-
-If me logo drops down to allow you to modify account or sign out
-
-
+![](https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/new-accounts-settings.png)
 
