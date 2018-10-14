@@ -28,12 +28,16 @@ These are helpful resources to help further along skills!
 
 * [Refactoring by Martin Fowler](https://martinfowler.com/books/refactoring.html)
 * [Sandi Metz Blog (Ruby, OOP, Refactoring)](https://www.sandimetz.com/blog/)
+* [Source Making - Refactoring](https://sourcemaking.com/refactoring)
+* [Aloha Ruby Conf 2012 Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs&t=181s)
 
 ## Collaboration
 
 * [The Recurse Center's Manual](https://www.recurse.com/manual)
 * [10 Ways to Improve Your Pairing Experience - ThoughtWorks](https://www.thoughtworks.com/insights/blog/10-ways-improve-your-pairing-experience)
 * [The 10 Commandments of Navigating Code Reviews by Angie Jones](https://techbeacon.com/10-commandments-navigating-code-reviews)
+* [Don't reset --hard: Strategies for Tackling Large Refactors by Siena Aguayo](https://academy.realm.io/posts/dont-reset-hard-strategies-for-tackling-large-refactors-aguayo-droidcon-boston-2017/)
+* [Two Households, Both Alike in Dignity: A Not-So-Tragedy of Refactoring Front-end APIs by Julia Nguyen](https://www.infoq.com/presentations/front-end-api-technical-debt?utm_source=twitter&utm_medium=link&utm_campaign=qcon)
 
 ## Learn to Code Communities
 
