@@ -22,38 +22,9 @@ Note that there are currently a lot of JSHint errors, so do not expect to run JS
 
 ## Linting for React JavaScript
 
-Running `yarn lint` in the client directory will run ESLint, Prettier, and Flow.
+Running `yarn lint` in the client directory will run [ESLint](https://eslint.org/), [Prettier](https://prettier.io/), and [Flow](https://flow.org).
 
-### ESLint for React JavaScript
-
-```
-cd client
-yarn lint:eslint
-```
-
-You can read about ESLint [here](https://eslint.org/).
-
-### Prettier for React JavaScript
-
-```
-cd client
-yarn lint:prettier
-```
-
-You can read about Prettier [here](https://prettier.io/).
-
-### Flow for React JavaScript
-
-We use Flow to be able to annotate types in JavaScript (since JavaScript is inherently an untyped language). You can read about Flow [here](https://flow.org).
-
-To run flow checks:
-
-```
-cd client
-yarn lint:flow
-```
-
-#### Types
+# Flow Types
 
 Some NPM packages have Flow type enabled but fail the Flow checks (e.g. radium) because it relies on an older Flow version compared to the main project. You'll want to put the package path under the `[ignore]` section of `client/.flowconfig`, for example:
 
