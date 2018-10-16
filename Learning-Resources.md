@@ -52,7 +52,6 @@ These are helpful resources to help further along skills!
 
 * [Localization vs. Internationalization - W3C](https://www.w3.org/International/questions/qa-i18n)
 * [Rails Internationalization](http://guides.rubyonrails.org/i18n.html)
-* [i18n-js](https://github.com/fnando/i18n-js)
 
 # Writers
 
