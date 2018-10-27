@@ -19,17 +19,17 @@ your development needs! You can also test with Google accounts.
 
 ```
 Email: test1@example.com
-Password: password99
+Password: passworD@99
 ```
 
 ```
 Email: test2@example.com
-Password: password99
+Password: passworD@99
 ```
 
 ```
 Email: test3@example.com
-Password: password99
+Password: passworD@99
 ```
 
 # Testing Guidelines
