@@ -32,6 +32,12 @@ Email: test3@example.com
 Password: passworD@99
 ```
 
+Admin accounts have access to the admin dashboard where reported users can be seen and users can be banned.
+```
+Email: admin@example.com
+Password: passworD@99
+```
+
 # Testing Guidelines
 
 We are using Selenium with Chrome for web browser automation. Always write tests
