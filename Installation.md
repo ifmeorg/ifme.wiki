@@ -24,6 +24,21 @@ or open a shell using
 docker-compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
 bash
 ```
+
+Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start.
+
+Once the application and database are running, there are a few housekeeping commands that must be run before the application can be accessed from the browser on the host machine.
+
+This command creates the database and the tables:
+```
+docker-compose exec app rake db:create db:migrate
+```
+
+This command creates the webpack_bundle.css file. Even though the command is run in the Dockerfile, it has to be run after the app has started in order to generate the assets. There is probably a different way to do this, but for now, this will get you up and running on Docker!
+```
+docker-compose exec app bundle exec rails assets:precompile
+```
+
 </details>
 
 <details>
