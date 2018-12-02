@@ -1,20 +1,4 @@
-# Jasmine for Rails JavaScript
-
-Make sure PhantomJS is installed locally, either through their [website](http://phantomjs.org) or by running `brew install phantomjs`.
-
-## GUI Version
-
-In a new terminal window, run `rake jasmine`.
-
-To view the test results, go to `http://localhost:8888`.
-
-## Command Line Version
-
-```
-rake jasmine:ci
-```
-
-# Jest for React JavaScript
+# Jest
 
 The first thing to do is `cd client/` 
 
