@@ -32,7 +32,7 @@ languages:
 
 ## Adding New Locale to i18n
 
-Add locale initials to the `config.i18n.available_locales` array in `config/application.rb`
+Add locale initials to the array that is returned from `Locale.available_locales` in [config/locale.rb](https://github.com/ifmeorg/ifme/blob/master/config/locale.rb).
 
 ## Formatting
 
@@ -42,9 +42,10 @@ Please run the new .yml files through this [Prettify YAML](https://onlineyamltoo
 
 Please do manual testing. View the app on your local development environment and ensure everything is a-ok.
 
-We have automated tests for i18n to make sure things don't go wrong.
-
-Please add your new translation files to the `LOCALES_FILES` object in `spec/support/compare_locales_support.rb` and add tests to `spec/compare_locales_support_spec.rb`.
+We have automated tests for i18n to make sure things don't go wrong.  These tests are dynamically generated based on the available locales and the files that are present.  To see what files and keys you may have missing, run the following: 
+```
+rspec spec/compare_locales_support_spec.rb
+```
 
 ## Dotting your i's and crossing your t's
 
