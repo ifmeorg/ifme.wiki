@@ -63,7 +63,7 @@ bin/rails server -b 0.0.0.0
 </details>
 
 <details>
-  <summary>Locally (click to expand)</summary>
+  <summary>Locally [More steps, but more control] (click to expand)</summary>
 
 ## PostgreSQL
 
