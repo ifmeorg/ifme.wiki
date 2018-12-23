@@ -7,7 +7,7 @@ The app uses  **Ruby 2.3.4** and **Rails 5.2.2**. Please stick to these versions
 # Dev Environment
 
 <details>
-  <summary>Docker (click to expand)</summary>
+  <summary>Docker [Faster] (click to expand)</summary>
 
 ## Docker
 
@@ -42,7 +42,7 @@ docker-compose exec app bundle exec rails assets:precompile
 </details>
 
 <details>
-  <summary>Vagrant (click to expand)</summary>
+  <summary>Vagrant [Faster] (click to expand)</summary>
 
 ## Vagrant
 
@@ -63,7 +63,7 @@ bin/rails server -b 0.0.0.0
 </details>
 
 <details>
-  <summary>Locally [Recommended] (click to expand)</summary>
+  <summary>Locally (click to expand)</summary>
 
 ## PostgreSQL
 
