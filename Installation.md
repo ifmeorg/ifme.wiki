@@ -343,6 +343,32 @@ To view the app, go to `http://localhost:3000`.
 
 To debug on an Android device, please follow these [steps](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/).
 
+# Testing Accounts
+
+They have been created in `db/seeds.rb`. Feel free to modify seeds.rb to help to
+your development needs! You can also test with Google accounts.
+
+```
+Email: test1@example.com
+Password: passworD@99
+```
+
+```
+Email: test2@example.com
+Password: passworD@99
+```
+
+```
+Email: test3@example.com
+Password: passworD@99
+```
+
+Admin accounts have access to the admin dashboard where reported users can be seen and users can be banned.
+```
+Email: admin@example.com
+Password: passworD@99
+```
+
 # Accessing the Database
 
 ```
