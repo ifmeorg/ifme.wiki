@@ -12,32 +12,6 @@ In a second terminal tab, run `bundle exec rails s`.
 
 This will allow you to place `debugger` in Ruby files and successfully debug.
 
-# Testing Accounts
-
-They have been created in `db/seeds.rb`. Feel free to modify seeds.rb to help to
-your development needs! You can also test with Google accounts.
-
-```
-Email: test1@example.com
-Password: passworD@99
-```
-
-```
-Email: test2@example.com
-Password: passworD@99
-```
-
-```
-Email: test3@example.com
-Password: passworD@99
-```
-
-Admin accounts have access to the admin dashboard where reported users can be seen and users can be banned.
-```
-Email: admin@example.com
-Password: passworD@99
-```
-
 # Testing Guidelines
 
 We are using Selenium with Chrome for web browser automation. Always write tests
