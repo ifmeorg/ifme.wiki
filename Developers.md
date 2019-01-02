@@ -8,6 +8,7 @@
 * [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices)
 * [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
 * [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing)
+  - [Before You Commit](https://github.com/ifmeorg/ifme/wiki/Before-You-Commit)
   - [Frontend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Frontend-Automated-Testing)
   - [Backend Automated Testing](https://github.com/ifmeorg/ifme/wiki/Backend-Automated-Testing)
 * [Picking Up Issues](https://github.com/ifmeorg/ifme/wiki/Picking-Up-Issues)
