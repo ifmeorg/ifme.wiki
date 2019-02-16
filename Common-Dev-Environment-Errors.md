@@ -142,6 +142,17 @@ PG::ConnectionBad (could not connect to server: No such file or directory
 
 `rm -rf /usr/local/var/postgres/postmaster.pid`
 
+_Please note the below was done on Arch Linux, so adjust as neccessary_
+
+If the above does not work, try to restart the service. If the service refuses to start, it will most likely output a log using journalctl. View this by running `journalctl -xe`.
+
+If the log reports that a file exists in `/var/postgres/data`, delete the file with super permissions.
+Recreate the server clusters:
+```
+sudo -iu postgres
+initdb -D /var/lib/postgres/data
+```
+
 ## Testing
 
 ### Test Database Doesn't exist
