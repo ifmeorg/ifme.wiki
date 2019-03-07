@@ -185,7 +185,7 @@ Error during failsafe response: Devise could not find the `Warden::Proxy` instan
 
 You need to run Postgres in the background, if you're using macOS or Linux run `postgres -D /usr/local/var/postgres`
 
-### Creating the development and test databases (MacOS Mojave)
+### Create the development and test databases (MacOS Mojave)
 
 ```
 bin/rake db:setup db:test:prepare
