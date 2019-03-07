@@ -185,6 +185,27 @@ Error during failsafe response: Devise could not find the `Warden::Proxy` instan
 
 You need to run Postgres in the background, if you're using macOS or Linux run `postgres -D /usr/local/var/postgres`
 
+### Creating the development and test databases (MacOS Mojave)
+
+```
+bin/rake db:setup db:test:prepare
+```
+
+#### Error
+
+```
+Sorry, you can't use byebug without Readline. To solve this, you need to
+rebuild Ruby with Readline support. If using Ubuntu, try `sudo apt-get
+install libreadline-dev` and then reinstall your Ruby.
+rake aborted!
+```
+
+#### Fix
+
+```
+ln -s /usr/local/opt/readline/lib/libreadline.dylib /usr/local/opt/readline/lib/libreadline.7.dylib
+```
+https://github.com/deivid-rodriguez/byebug/issues/289#issuecomment-453943189
 
 ## App
 
