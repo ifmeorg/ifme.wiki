@@ -186,7 +186,7 @@ Make a gemset for the specific Ruby on Rails version through RVM **OR** rbenv.
 ### RVM
 
 ```
-rvm use ruby-2.3.4@rails5.2.1 --create
+rvm use ruby-2.3.4@rails5.2.2 --create
 ```
 </details>
 
