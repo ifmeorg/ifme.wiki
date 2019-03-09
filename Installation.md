@@ -1,4 +1,4 @@
-The app uses  **Ruby 2.3.4** and **Rails 5.2.2**. Please stick to these versions.
+The app uses  **Ruby 2.6.0** and **Rails 5.2.2**. Please stick to these versions.
 
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
@@ -145,7 +145,7 @@ rvm get stable --autolibs=enable
 **Close and re-open the terminal window**
 
 ```
-rvm install ruby-2.3.4
+rvm install ruby-2.6.0
 ```
 
 Check that Ruby has been updated by running `ruby -v`.
@@ -159,10 +159,10 @@ Check that Ruby has been updated by running `ruby -v`.
 Follow instructions for updating rbenv at the project's [GitHub](https://github.com/rbenv/rbenv).
 Make sure you also upgrade `ruby-build` if you used Homebrew to install rbenv.
 
-Run the following to install Ruby 2.3.4:
+Run the following to install Ruby 2.6.0:
 
 ```
-rbenv install 2.3.4
+rbenv install 2.6.0
 ```
 </details>
 
@@ -186,7 +186,7 @@ Make a gemset for the specific Ruby on Rails version through RVM **OR** rbenv.
 ### RVM
 
 ```
-rvm use ruby-2.3.4@rails5.2.2 --create
+rvm use ruby-2.6.0@rails5.2.2 --create
 ```
 </details>
 
