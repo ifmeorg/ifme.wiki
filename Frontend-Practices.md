@@ -37,6 +37,8 @@ yarn storybook
 
 Once you start it, type the localhost address in your browser indicated by the terminal. You can develop your React components in here by creating a `*.stories.jsx` file inside the `client/app/stories` folder. Look at the other existing stories as inspiration.
 
+**You can access the production version of Storybook at [design.if-me.org](http://design.if-me.org).**
+
 # Automated Testing
 
 Please see our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) document, specifically the frontend document.
