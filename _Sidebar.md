@@ -18,6 +18,7 @@
 * [Branding Guidelines](https://github.com/ifmeorg/ifme/wiki/Branding-Guidelines)
 * [Supported Browsers and Platforms](https://github.com/ifmeorg/ifme/wiki/Supported-Browsers-and-Platforms)
 * [Releases](https://github.com/ifmeorg/ifme/releases)
+* [Design System](http://design.if-me.org/)
 
 # Feedback
 
