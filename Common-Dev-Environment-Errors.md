@@ -192,6 +192,7 @@ Make sure to start Postgres first to avoid internal server error.
 ```
 brew services start postgres
 ```
+Then create the development test databases using the following command:
 
 ```
 bin/rake db:setup db:test:prepare
