@@ -187,6 +187,12 @@ You need to run Postgres in the background, if you're using macOS or Linux run `
 
 ### Create the development and test databases (MacOS Mojave)
 
+Make sure to start Postgres first to avoid internal server error.
+
+```
+brew services start postgres
+```
+
 ```
 bin/rake db:setup db:test:prepare
 ```
