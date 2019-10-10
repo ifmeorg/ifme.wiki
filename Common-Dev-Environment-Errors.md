@@ -207,6 +207,26 @@ ln -s /usr/local/opt/readline/lib/libreadline.dylib /usr/local/opt/readline/lib/
 ```
 https://github.com/deivid-rodriguez/byebug/issues/289#issuecomment-453943189
 
+### No such file or directory: 'install'
+
+#### Error
+```
+== Installing npm packages ==
+00h00m00s 0/0: : ERROR: [Errno 2] No such file or directory: 'install'
+```
+
+#### Solution
+Remove `cmdtest` and `yarn`:
+```
+sudo apt remove cmdtest
+sudo apt remove yarn
+```
+Then install yarn globally using npm:
+```
+sudo npm install -g yarn
+```
+
+
 ## App
 
 ### Error screens when navigating to root, categories, or strategies screens while logged in
