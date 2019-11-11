@@ -4,6 +4,8 @@ Check out our [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning
 
 # Our Code Review Commandments
 
+Our use of the term commandments is inspired by [The 10 Commandments of Navigating Code Reviews](https://techbeacon.com/10-commandments-navigating-code-reviews) by Angie Jones.
+
 ## Collaboration
 
 * The [Contributor Convenant](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies in every communication channel we have in our contributor community, code reviews are no exception.
