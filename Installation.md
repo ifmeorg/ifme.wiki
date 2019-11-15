@@ -56,7 +56,7 @@ config.vm.network :forwarded_port, guest: 3000, host: 3000
 
 After that, run `vagrant up`. Then you're ready to run `vagrant ssh`!
 
-Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Now, you will want to follow-up the steps under the next "Locally" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
+Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, run `sudo apt-get update`. Now, you will want to follow-up the steps under the next "Locally" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
 
 </details>
 
