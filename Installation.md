@@ -7,7 +7,7 @@ The app uses  **Ruby 2.6.0** and **Rails 5.2.3**. Please stick to these versions
 # Dev Environment
 
 <details>
-  <summary>Docker [Faster] (click to expand)</summary>
+  <summary>Docker [Fastest] (click to expand)</summary>
 
 ## Docker
 
@@ -42,7 +42,7 @@ docker-compose exec app bundle exec rails assets:precompile
 </details>
 
 <details>
-  <summary>Vagrant [Faster] (click to expand)</summary>
+  <summary>Vagrant [If you don't want to install locally] (click to expand)</summary>
 
 ## Vagrant
 
@@ -54,14 +54,10 @@ Then add the following in the auto-generated Vagrantfile:
 config.vm.network :forwarded_port, guest: 3000, host: 3000
 ```
 
-After that, run `vagrant up`.
+After that, run `vagrant up`. Then you're ready to run `vagrant ssh`!
 
-Rails binds to 127.0.0.1, so you may need to specify 0.0.0.0 when starting the
-server for localhost.
+Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Now, you will want to follow-up the steps under the "Locally [More steps, but more control]" section inside of your box!
 
-```
-bin/rails server -b 0.0.0.0
-```
 </details>
 
 <details>
