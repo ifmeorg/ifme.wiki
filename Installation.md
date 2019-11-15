@@ -106,12 +106,11 @@ sudo -u postgres createuser -s $(whoami)
 createdb $(whoami)
 ```
 
-#### Debian
+#### Ubuntu/Debian
 
-1. Install the latest Debian package for PostgreSQL.
-2. Also install the `posgresql-server-dev` package for that version and `libpq-dev`; you'll need these later to build database-related gems.
-3. Run `ps -Af | grep postgres` to check whether the server was started during installation.
-4. If not, refer to the PostgreSQL documentation for [Starting the Database Server][https://www.postgresql.org/docs/9.6/static/server-start.html] (you may need to select your version at the top of the page).
+1. Install the latest Debian package for PostgreSQL via `sudo apt-get install postgresql postgresql-contrib posgresql-server-dev libpg-dev`.
+2. Run `ps -Af | grep postgres` to check whether the server was started during installation.
+3. If not, refer to the PostgreSQL documentation for [Starting the Database Server][https://www.postgresql.org/docs/9.6/static/server-start.html] (you may need to select your version at the top of the page).
 </details>
 
 <details>
