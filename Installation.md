@@ -46,13 +46,15 @@ docker-compose exec app bundle exec rails assets:precompile
 
 ## Vagrant
 
-Assuming [Vagrant](https://www.vagrantup.com/docs/installation/) is setup, you
-can add the following line to your Vagrantfile. Make sure to add it exactly as
-below - with `:` and not quotes, or it may not work properly.
+Assuming [Vagrant](https://www.vagrantup.com/docs/installation/) is setup (make sure you install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) as well), run `vagrant init hashicorp/precise32` in the `ifme` directory.
+
+Then add the following in the auto-generated Vagrantfile:
 
 ```
 config.vm.network :forwarded_port, guest: 3000, host: 3000
 ```
+
+After that, run `vagrant up`.
 
 Rails binds to 127.0.0.1, so you may need to specify 0.0.0.0 when starting the
 server for localhost.
