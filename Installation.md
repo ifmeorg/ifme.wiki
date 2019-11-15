@@ -130,9 +130,14 @@ Install via [graphical installer](http://www.postgresql.org/download/windows/).
 
 ## Ruby on Rails
 
-If you do not have Rails, use this handy [guide](http://installrails.com) macOS, Linux, and Windows. Check out this [guide](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rvm-on-debian-8) for Debian.
 
-If you're updating an existing installation through RVM **OR** rbenv. Most folks use RVM.
+Check out these recommended installation guides:
+* [macOS](http://installrails.com)
+* [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rvm-on-debian-8)
+* [Ubuntu and Fedora](http://guides.railsgirls.com/install#setup-for-linux)
+* [Windows](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-and-set-up-a-local-programming-environment-on-windows-10)
+
+If you're updating an existing installation through RVM **OR** rbenv. We recommend using RVM!
 
 <details>
   <summary>RVM (click to expand)</summary>
