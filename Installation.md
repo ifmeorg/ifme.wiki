@@ -7,7 +7,7 @@ The app uses  **Ruby 2.6.0** and **Rails 5.2.3**. Please stick to these versions
 # Dev Environment
 
 <details>
-  <summary>Docker [Fastest] (click to expand)</summary>
+  <summary>Docker [Fastest, especially recommended for Windows users] (click to expand)</summary>
 
 ## Docker
 
@@ -42,7 +42,7 @@ docker-compose exec app bundle exec rails assets:precompile
 </details>
 
 <details>
-  <summary>Vagrant [If you don't want to install locally] (click to expand)</summary>
+  <summary>Vagrant [If you don't want to install locally, especially recommended for Windows users] (click to expand)</summary>
 
 ## Vagrant
 
@@ -56,12 +56,12 @@ config.vm.network :forwarded_port, guest: 3000, host: 3000
 
 After that, run `vagrant up`. Then you're ready to run `vagrant ssh`!
 
-Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Now, you will want to follow-up the steps under the "Locally [More steps, but more control]" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
+Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Now, you will want to follow-up the steps under the next "Locally" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
 
 </details>
 
 <details>
-  <summary>Locally [More steps, but more control] (click to expand)</summary>
+  <summary>Locally [Recomended if you want to run the environment on your machine, works best for macOS and Linux users] (click to expand)</summary>
 
 ## PostgreSQL
 
