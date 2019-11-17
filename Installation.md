@@ -63,6 +63,10 @@ Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, 
 <details>
   <summary>Locally [Recomended if you want to run the environment on your machine, works best for macOS and Linux users] (click to expand)</summary>
 
+## A note Windows Subsystem for Linux (WSL) users
+
+Setting the project up on the Linux installation within WSL is certainly possible. Please proceed by following all Linux instructions within your Linux environment on Windows. Because Windows and the Linux subsystem share ports, it's important that you don't have things like Postgres running on both environments concurrently, as that may prevent Linux from running the application properly.
+
 ## PostgreSQL
 
 If you are asked to create a new user, please follow these [instructions](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors#postgresql-bad-connection).
