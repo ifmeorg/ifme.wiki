@@ -2,7 +2,7 @@
 
 The UI is served up by the Rails application using eRuby HTML templates (in the `app/views` folder), which in turn contains `<script>` tags that load up JavaScript bundles.
 
-React JavaScript in `client/` is written in React and Flow, is currently a work in progress. Part of this new codebase is also revamping the UI/UX design of the application. React component files end in `.jsx` and regular JavaScript files end in `.js`.
+React in `client/` is written with Flow.. Part of this new codebase is also revamping the UI/UX design of the application. React component files end in `.jsx` and regular JavaScript files end in `.js`.
 
 # Code Quality
 
@@ -28,7 +28,7 @@ If you're wondering why we don't just ignore the entire `node_modules` folder, i
 
 # Storybook
 
-For the React JavaScript codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
+For the React codebase, we use [Storybook](https://storybook.js.org) for interactive development and testing of the React UI components. To start this environment:
 
 ```
 cd client
@@ -38,6 +38,16 @@ yarn storybook
 Once you start it, type the localhost address in your browser indicated by the terminal. You can develop your React components in here by creating a `*.stories.jsx` file inside the `client/app/stories` folder. Look at the other existing stories as inspiration.
 
 **You can access the production version of Storybook at [design.if-me.org](http://design.if-me.org).**
+
+# How to use React in Rails
+
+We use a gem called [React on Rails](https://github.com/shakacode/react_on_rails) to inject React into Rails. After developing your React component in Storybook, you need to add the component to `client/app/startup/registration.js`. Then you are ready to add to Rails views.
+
+Here is an example of a React component in Rails:
+
+```
+<%= react_component('ComponentName', props: {} %>
+```
 
 # Automated Testing
 
