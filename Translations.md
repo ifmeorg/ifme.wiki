@@ -12,7 +12,7 @@ For example:
 
 It is **highly** recommended that you work on translations with another fluent individual. They don't have to be a developer. Having a second pair of eyes will help catch translation errors!
 
-In every existing main translation file, add an entry for the new language
+In every existing main translation file, add an entry for the new language. Please use the correct [HTML ISO language code](https://www.w3schools.com/tags/ref_language_codes.asp)!
 
 ```
 languages:
