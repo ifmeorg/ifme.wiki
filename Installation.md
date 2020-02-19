@@ -27,7 +27,7 @@ bash
 
 Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start.
 
-Once the application and database are running, there are a few housekeeping commands that must be run before the application can be accessed from the browser on the host machine.
+Once the application and database are running, there are a few housekeeping commands that must be run before the application can be accessed from the browser on the host machine. While the server is running, run the following in a new shell.
 
 This command creates the database and the tables:
 ```
