@@ -31,7 +31,7 @@ Once the application and database are running, there are a few housekeeping comm
 
 This command creates the database and the tables:
 ```
-docker-compose exec app rake db:create db:migrate
+docker-compose exec app bundle exec rake db:create db:migrate
 ```
 
 This command creates the webpack_bundle.css file. Even though the command is run in the Dockerfile, it has to be run after the app has started in order to generate the assets. There is probably a different way to do this, but for now, this will get you up and running on Docker!
