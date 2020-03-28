@@ -63,9 +63,65 @@ Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, 
 <details>
   <summary>Locally [Recomended if you want to run the environment on your machine, works best for macOS and Linux users] (click to expand)</summary>
 
-## A note Windows Subsystem for Linux (WSL) users
+## For Windows Subsystem for Linux (WSL) users
 
 Setting the project up on the Linux installation within WSL is certainly possible. Please proceed by following all Linux instructions within your Linux environment on Windows. Because Windows and the Linux subsystem share ports, it's important that you don't have things like Postgres running on both environments concurrently, as that may prevent Linux from running the application properly.
+
+## For macOS users
+
+Thank you @discombobulateme for putting together this summary of what the macOS installation looks like!
+
+<details>
+  <summary>Summary of macOS installation (click to expand)</summary>
+
+<img src="https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/macos-installation-map.png" usemap="#image-map" alt="Visual map of the macOS installation guide">
+
+<map name="image-map">
+    <area target="" alt="Setting up your developer environment" title="Setting up your developer environment" href="https://github.com/ifmeorg/ifme/wiki/Installation#dev-environment" coords="8,437,323,641" shape="rect">
+    <area target="" alt="Install XCode direct from your Apple Store" title="Install XCode direct from your Apple Store" href="" coords="323,785,117,670" shape="rect">
+    <area target="" alt="Click to install Ruby on Rail direct from their website" title="Click to install Ruby on Rail direct from their website" href="http://installrails.com/" coords="122,808,678,878" shape="rect">
+    <area target="" alt="Install Ruby from terminal using the command: rvm install ruby-2.6.0" title="Install Ruby from terminal using the command: rvm install ruby-2.6.0" href="" coords="130,890,752,975" shape="rect">
+    <area target="" alt="Make sure that you have a code editor, such as Atom or VCS installed" title="Make sure that you have a code editor, such as Atom or VCS installed" href="" coords="124,989,678,1053" shape="rect">
+    <area target="" alt="Github project page" title="Github project page" href="https://github.com/julianguyen/ifme" coords="264,352,41,177" shape="rect">
+    <area target="" alt="Fork the project repository" title="Fork the project repository" href="" coords="288,181,756,348" shape="rect">
+    <area target="" alt="Clone the forked project into your computer, this will be your project folder" title="Clone the forked project into your computer, this will be your project folder" href="" coords="764,183,1166,346" shape="rect">
+    <area target="" alt="Is highly recommended that you have Homebrew package manager installed" title="Is highly recommended that you have Homebrew package manager installed" href="http://brew.sh/" coords="336,606,1197,538" shape="rect">
+    <area target="" alt="Install Git. If you have Homebrew you can install with the following command line: brew install git" title="Install Git. If you have Homebrew you can install with the following command line: brew install git" href="" coords="690,493,461,418" shape="rect">
+    <area target="" alt="Install Yarn. If you have Homebrew you can install with the following command line: brew install yarn" title="Install Yarn. If you have Homebrew you can install with the following command line: brew install yarn" href="" coords="715,641,993,734" shape="rect">
+    <area target="" alt="Install PostgreSQL. If you have Homebrew you can install with the following command line: brew install postgresql" title="Install PostgreSQL. If you have Homebrew you can install with the following command line: brew install postgresql" href="" coords="773,816,1034,995" shape="rect">
+    <area target="" alt="To start PostgreSQL you can use the following command line: postgres -D /usr/local/var/postgres" title="To start PostgreSQL you can use the following command line: postgres -D /usr/local/var/postgres" href="" coords="1053,899,1386,993" shape="rect">
+    <area target="" alt="Steps to follow to set up your project environment" title="Steps to follow to set up your project environment" href="" coords="1193,171,1463,515" shape="rect">
+    <area target="" alt="Gems" title="Gems" href="" coords="1479,293,1683,338" shape="rect">
+    <area target="" alt="1 Create a gem set. Use the command line: rvm gemset create chooseTheNameYouWant" title="1 Create a gem set. Use the command line: rvm gemset create chooseTheNameYouWant" href="" coords="1537,355,1873,412" shape="rect">
+    <area target="" alt="2 Use gem set. Use the command line: rvm use 2.6.0@TheNameYouChoosed" title="2 Use gem set. Use the command line: rvm use 2.6.0@TheNameYouChoosed" href="" coords="1537,431,1873,482" shape="rect">
+    <area target="" alt="3 Install bundler. Use the command line: gem install bundler:1.17.3" title="3 Install bundler. Use the command line: gem install bundler:1.17.3" href="" coords="1539,495,1866,554" shape="rect">
+    <area target="" alt="4 Bundle install. Use the command line: bundle install" title="4 Bundle install. Use the command line: bundle install" href="" coords="1543,567,1862,627" shape="rect">
+    <area target="" alt="Configure files instructions link" title="Configure files instructions link" href="https://github.com/ifmeorg/ifme/wiki/Installation#configuration-files" coords="1218,649,1904,748" shape="rect">
+    <area target="" alt="Link with instructions on how to run the app" title="Link with instructions on how to run the app" href="https://github.com/ifmeorg/ifme/wiki/Installation#running-the-app" coords="1218,761,1531,814" shape="rect">
+    <area target="" alt="To start the app, use the command line: bin/start_app" title="To start the app, use the command line: bin/start_app" href="" coords="1215,839,1358,886" shape="rect">
+    <area target="" alt="To exit the app you can type: control + c keys" title="To exit the app you can type: control + c keys" href="" coords="1263,1002,1584,1068" shape="rect">
+    <area target="" alt="To check the app running go to your browser and go to http://localhost:3000" title="To check the app running go to your browser and go to http://localhost:3000" href="" coords="1617,787,1873,1031" shape="rect">
+</map>
+
+Before following the next steps please install: 
+
+### Install Xcode
+
+Get it on your App Store, this should also install git for you.
+
+### Install Homebrew
+
+Install through the [Homebrew](http://brew.sh/) site or through the terminal: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`.
+
+### Install Yarn
+
+`brew install yarn`
+
+### Install Code Editor
+
+This is up to your personal preference, though we highly recommend [Visual Code Studio](https://code.visualstudio.com/).
+
+</details>
 
 ## PostgreSQL
 
