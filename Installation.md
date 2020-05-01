@@ -323,9 +323,11 @@ generate keys, and update `PUSHER_APP_ID`, `PUSHER_KEY`, `PUSHER_SECRET` in
 
 [Google OAuth 2.0 IDs](https://console.developers.google.com) is used for
 OAuth (Sign in with Google) and Calendars (refill dates for Medications).
+
 If you would like to use this feature in your local environment, please create
 your own account, generate keys and update `GOOGLE_CLIENT_ID` and
 `GOOGLE_CLIENT_SECRET` in `config/env/test.env` and `config/env/development.env`.
+
 You'll need to activate both the Google+ API and the Contacts API for OAuth, and
 the Calendar API for Calendars. Under the credentials tab, make sure to add the
 Authorized redirect URI as `http://localhost:3000/users/auth/google_oauth2/callback`.
@@ -333,6 +335,18 @@ Note, you may have to hit the Save button twice for this to take effect.
 
 We have a [wiki](https://github.com/ifmeorg/ifme/wiki/Setup-Google-Auth-for-Testing)
 with step by step instructions if you get lost in the process.
+
+#### Facebook OAuth 2.0 IDs
+
+[Facebook OAuth 2.0 IDs](https://developers.facebook.com/) is used for
+OAuth (Sign in with Facebook).
+
+If you would like to use this feature in your local environment, please create
+your own account, generate keys and update `FACEBOOK_APP_ID` and
+`FACEBOOK_APP_SECRET` in `config/env/test.env` and `config/env/development.env`.
+
+You'll need to activate the Facebook Login product. Under the settings button for Facebook Login, make sure to add the
+Authorized redirect URI as `http://localhost:3000/users/auth/facebook/callback`.
 
 #### Google API
 
