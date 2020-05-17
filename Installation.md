@@ -1,4 +1,4 @@
-The app uses  **Ruby 2.6.0** and **Rails 5.2.4**. Please stick to these versions.
+The app uses  **Ruby 2.6.0** and **Rails 6.0.3**. Please stick to these versions.
 
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
@@ -255,7 +255,7 @@ Make a gemset for the specific Ruby on Rails version through RVM **OR** rbenv.
 ### RVM
 
 ```
-rvm use ruby-2.6.0@rails5.2.4 --create
+rvm use ruby-2.6.0@rails6.0.3 --create
 ```
 </details>
 
