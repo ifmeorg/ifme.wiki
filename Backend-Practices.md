@@ -45,3 +45,9 @@ If you add or modify a model, please run `annotate` to update the schema comment
 # Automated Testing
 
 Please see our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) document, specifically the backend document.
+
+# Maintaining Gemfile
+
+Running `bundle update` will update all gems and modify `Gemfile.lock`.
+
+You can also run `bundle exec bundle-audit check --ignore CVE-2015-9284 --update` to check for security vulnerabilities in gems. We're ignoring `CVE-2015-9284` because there is still no update on a CSRF vulnerability for OmniAuth. This [PR](https://github.com/omniauth/omniauth/pull/809) has more info.
