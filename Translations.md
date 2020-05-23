@@ -1,5 +1,8 @@
 Doing translations require collaboration between translators and developers! Sometimes the translator is also a developer which is cool, but not required. If you're interested in proposing a new language for our app to be in, please file an issue ([example](https://github.com/ifmeorg/ifme/issues/830)) and tag it under the label "translations". You don't have to be the person working on the translations either, but it would be helpful to suggest translators and developers who could help.
 
+We interview our translators in our [blog](https://medium.com/ifme/tagged/ifme) if 
+you want to learn more about them and their experience doing the translations.
+
 # Translating
 
 Our translations are gender neutral and have a similar tone as talking to a loved one. We do not tolerate inappropriate or stigmatizing language.
