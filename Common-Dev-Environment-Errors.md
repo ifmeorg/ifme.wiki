@@ -153,6 +153,20 @@ sudo -iu postgres
 initdb -D /var/lib/postgres/data
 ```
 
+### PostgreSQL Version Incompatible in macOS + Homebrew
+
+#### Error
+
+```
+The data directory was initialized by PostgreSQL version 11, which is not compatible with this version 12.3.
+```
+
+#### Fix
+
+```
+brew postgresql-upgrade-database
+```
+
 ## Testing
 
 ### Test Database Doesn't exist
