@@ -13,3 +13,9 @@ yarn test
 ```
 yarn test --watch
 ```
+
+## Run a Specific Test
+
+```
+yarn test -- client/app/components/Avatar/__tests__/Avatar.spec.jsx
+```
