@@ -426,6 +426,16 @@ To view the app, go to `http://localhost:3000`.
 
 To debug on an Android device, please follow these [steps](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/).
 
+When trying to use [pry](https://github.com/pry/pry) debugger, you might notice that the server stops at the line where you added `binding.pry`, but you cannot see the rails console to actually interact with the debugger, as per [this issue](https://github.com/pry/pry/issues/1290). To go around this, you could:
+1. Build assets:
+```
+bin/client.sh
+```
+2. In a separate terminal window, run the rails server:
+```
+bundle exec rails s -p 3000 -b '0.0.0.0'
+```
+
 # Testing Accounts
 
 They have been created in `db/seeds.rb`. Feel free to modify seeds.rb to help to
