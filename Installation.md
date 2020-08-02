@@ -315,8 +315,8 @@ these features.
 #### Pusher
 
 [Pusher](http://pusher.com) is used in-app notifications. If you would like to
-use this feature in your local environment, please create your own account,
-generate keys, and update `PUSHER_APP_ID`, `PUSHER_KEY`, `PUSHER_SECRET` in
+use this feature in your local environment, please create your own account (create a Channels project),
+generate keys, and update `PUSHER_APP_ID`, `PUSHER_KEY`, `PUSHER_SECRET`, and `PUSHER_CLUSTER` in
 `config/env/test.env` and `config/env/development.env`.
 
 #### Google OAuth 2.0 IDs
