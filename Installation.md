@@ -1,4 +1,4 @@
-The app uses  **Ruby 2.6.0** and **Rails 6.0.3**. Please stick to these versions.
+The app uses  **Ruby 2.6.6** and **Rails 6.0.3**. Please stick to these versions.
 
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
@@ -80,7 +80,7 @@ Thank you @discombobulateme for putting together this summary of what the macOS 
     <area target="" alt="Setting up your developer environment" title="Setting up your developer environment" href="https://github.com/ifmeorg/ifme/wiki/Installation#dev-environment" coords="8,437,323,641" shape="rect">
     <area target="" alt="Install XCode direct from your Apple Store" title="Install XCode direct from your Apple Store" href="" coords="323,785,117,670" shape="rect">
     <area target="" alt="Click to install Ruby on Rail direct from their website" title="Click to install Ruby on Rail direct from their website" href="http://installrails.com/" coords="122,808,678,878" shape="rect">
-    <area target="" alt="Install Ruby from terminal using the command: rvm install ruby-2.6.0" title="Install Ruby from terminal using the command: rvm install ruby-2.6.0" href="" coords="130,890,752,975" shape="rect">
+    <area target="" alt="Install Ruby from terminal using the command: rvm install ruby-2.6.6" title="Install Ruby from terminal using the command: rvm install ruby-2.6.6" href="" coords="130,890,752,975" shape="rect">
     <area target="" alt="Make sure that you have a code editor, such as Atom or VCS installed" title="Make sure that you have a code editor, such as Atom or VCS installed" href="" coords="124,989,678,1053" shape="rect">
     <area target="" alt="Github project page" title="Github project page" href="https://github.com/julianguyen/ifme" coords="264,352,41,177" shape="rect">
     <area target="" alt="Fork the project repository" title="Fork the project repository" href="" coords="288,181,756,348" shape="rect">
@@ -93,7 +93,7 @@ Thank you @discombobulateme for putting together this summary of what the macOS 
     <area target="" alt="Steps to follow to set up your project environment" title="Steps to follow to set up your project environment" href="" coords="1193,171,1463,515" shape="rect">
     <area target="" alt="Gems" title="Gems" href="" coords="1479,293,1683,338" shape="rect">
     <area target="" alt="1 Create a gem set. Use the command line: rvm gemset create chooseTheNameYouWant" title="1 Create a gem set. Use the command line: rvm gemset create chooseTheNameYouWant" href="" coords="1537,355,1873,412" shape="rect">
-    <area target="" alt="2 Use gem set. Use the command line: rvm use 2.6.0@TheNameYouChoosed" title="2 Use gem set. Use the command line: rvm use 2.6.0@TheNameYouChoosed" href="" coords="1537,431,1873,482" shape="rect">
+    <area target="" alt="2 Use gem set. Use the command line: rvm use 2.6.6@TheNameYouChoosed" title="2 Use gem set. Use the command line: rvm use 2.6.6@TheNameYouChoosed" href="" coords="1537,431,1873,482" shape="rect">
     <area target="" alt="3 Install bundler. Use the command line: gem install bundler:1.17.3" title="3 Install bundler. Use the command line: gem install bundler:1.17.3" href="" coords="1539,495,1866,554" shape="rect">
     <area target="" alt="4 Bundle install. Use the command line: bundle install" title="4 Bundle install. Use the command line: bundle install" href="" coords="1543,567,1862,627" shape="rect">
     <area target="" alt="Configure files instructions link" title="Configure files instructions link" href="https://github.com/ifmeorg/ifme/wiki/Installation#configuration-files" coords="1218,649,1904,748" shape="rect">
@@ -214,7 +214,7 @@ rvm get stable --autolibs=enable
 **Close and re-open the terminal window**
 
 ```
-rvm install ruby-2.6.0
+rvm install ruby-2.6.6
 ```
 
 Check that Ruby has been updated by running `ruby -v`.
@@ -228,10 +228,10 @@ Check that Ruby has been updated by running `ruby -v`.
 Follow instructions for updating rbenv at the project's [GitHub](https://github.com/rbenv/rbenv).
 Make sure you also upgrade `ruby-build` if you used Homebrew to install rbenv.
 
-Run the following to install Ruby 2.6.0:
+Run the following to install Ruby 2.6.6:
 
 ```
-rbenv install 2.6.0
+rbenv install 2.6.6
 ```
 </details>
 
@@ -255,7 +255,7 @@ Make a gemset for the specific Ruby on Rails version through RVM **OR** rbenv.
 ### RVM
 
 ```
-rvm use ruby-2.6.0@rails6.0.3 --create
+rvm use ruby-2.6.6@rails6.0.3 --create
 ```
 </details>
 
