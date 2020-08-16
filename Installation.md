@@ -418,9 +418,14 @@ bin/rake db:setup db:test:prepare
 Run `rake slugs:slugify` to update existing entries in the database with slugs
 (e.g. `moments/fun-slug`)
 
-Start the local server:
+If you have installed the app locally or through Vagrant, start the local server:
 ```
 bin/start_app
+```
+
+If you have installed the app through Docker, start the local server:
+```
+docker-compose up
 ```
 
 To view the app, go to `http://localhost:3000`.
