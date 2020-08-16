@@ -22,7 +22,6 @@ or open a shell using
 
 ```
 docker-compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
-bash
 ```
 
 Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start.
