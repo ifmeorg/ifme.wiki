@@ -38,6 +38,8 @@ This command creates the webpack_bundle.css file. Even though the command is run
 docker-compose exec app bundle exec rails assets:precompile
 ```
 
+If you're seeing any errors related to gems that need updating running `docker-compose build` to rebuild your image should fix things!
+
 </details>
 
 <details>
