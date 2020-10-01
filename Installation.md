@@ -365,7 +365,7 @@ with step by step instructions if you get lost in the process.
 [Cloudinary](https://cloudinary.com) is used to store profile pictures. If you
 would like to use this feature in your local environment, please create your own
 ]account, generate keys, and update `CLOUDINARY_CLOUD_NAME`,
-`CLOUDINARY_API_KEY`, and `CLOUDINARY_API_SECRET` in `config/env/test.env` and
+`CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`,  and `CLOUDINARY_SECURE_URL` in `config/env/test.env` and
 `config/env/development.env`.
 
 If you want to generate
