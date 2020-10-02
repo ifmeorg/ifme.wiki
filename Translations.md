@@ -7,7 +7,7 @@ you want to learn more about them and their experience doing the translations.
 
 Our translations are gender neutral and have a similar tone as talking to a loved one. We do not tolerate inappropriate or stigmatizing language.
 
-All of our translation files can be found in [/config/locales](https://github.com/julianguyen/ifme/tree/master/config/locales). Assuming that you'll be translating from English to a new language, you'll want to duplicate all of the files containing `en.yml`. We recommend copying and pasting the contents the English files into your new language files and then doing translations line by line.
+All of our translation files can be found in [/config/locales](https://github.com/julianguyen/ifme/tree/main/config/locales). Assuming that you'll be translating from English to a new language, you'll want to duplicate all of the files containing `en.yml`. We recommend copying and pasting the contents the English files into your new language files and then doing translations line by line.
 
 For example:
 
@@ -35,7 +35,7 @@ languages:
 
 ## Adding New Locale to i18n
 
-Add locale initials to the array that is returned from `Locale.available_locales` in [config/locale.rb](https://github.com/ifmeorg/ifme/blob/master/config/locale.rb).
+Add locale initials to the array that is returned from `Locale.available_locales` in [config/locale.rb](https://github.com/ifmeorg/ifme/blob/main/config/locale.rb).
 
 ## Formatting
 
@@ -52,6 +52,6 @@ rspec spec/compare_locales_support_spec.rb
 
 ## Dotting your i's and crossing your t's
 
-Your branch will be out of sync over time, and keys may be changed or added to the master branch. After syncing your branch to master you can run some tools to check against these changes to help identify them. The repository [ifmeorg/ifme-languagetools](https://github.com/ifmeorg/ifme-languagetools) contains scripts for comparing locales and offers writing style suggestions using a LanguageTool.org instance.
+Your branch will be out of sync over time, and keys may be changed or added to the main branch. After syncing your branch to main you can run some tools to check against these changes to help identify them. The repository [ifmeorg/ifme-languagetools](https://github.com/ifmeorg/ifme-languagetools) contains scripts for comparing locales and offers writing style suggestions using a LanguageTool.org instance.
 
 Huge thanks to @sexybiggetje, who translated our site to Dutch, for working on this tool!
