@@ -10,7 +10,7 @@ CircleCI to do that for you.
 * If your PR is proposing adoption of a new gem, framework, library, or npm package. Please call that out in the PR description and justify your reasons why.
 * Make sure commit messages are clear and concise are tagged with the issue
 number e.g. "[#99] Fixes some sample issue".
-* The following [pull request template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/PULL_REQUEST_TEMPLATE.md) will appear when you create your PR. Please follow the instructions there!
-* Make sure your branch is rebased off the latest version of master.
+* The following [pull request template](https://raw.githubusercontent.com/ifmeorg/ifme/main/.github/PULL_REQUEST_TEMPLATE.md) will appear when you create your PR. Please follow the instructions there!
+* Make sure your branch is rebased off the latest version of main.
 
 **Everyone is encouraged to participate in code reviews, so please do so! Check out our [Code Review Practices](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices)!**
