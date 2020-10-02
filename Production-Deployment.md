@@ -1,9 +1,9 @@
-Once you merge to master, your changes are **not** automatically deployed to production. Master is only deployed to production when a [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) is created. We follow [Semver](https://semver.org/) conventions for versioning. We rely on tags to create release notes.
+Once you merge to main, your changes are **not** automatically deployed to production. Main is only deployed to production when a [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) is created. We follow [Semver](https://semver.org/) conventions for versioning. We rely on tags to create release notes.
 
-From the master repo, we recommend you do:
+From the main branch, we recommend you do:
 ```
 git tag -a v[X.X.X] -m [Message here]
-git push origin master --tags
+git push origin main --tags
 ```
 
 Otherwise, you can do it through [GitHub Releases](https://github.com/ifmeorg/ifme/releases).
