@@ -8,7 +8,7 @@ Our use of the term commandments is inspired by [The 10 Commandments of Navigati
 
 ## Collaboration
 
-* The [Contributor Convenant](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies in every communication channel we have in our contributor community, code reviews are no exception.
+* The [Contributor Convenant](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md) applies in every communication channel we have in our contributor community, code reviews are no exception.
 * Code reviews are a learning experience for all parties involved so be cognizant of that. It's not an opportunity to shame others for knowing something or implementing something a certain way.
 * A lot of back and forth conversations in GitHub can create tension, so we recommend taking the conversation to another place if it's difficult to get your point across or understand something. Examples: one-on-one conversations on Slack or a voice/video call on Google Hangouts.
 * Ask lots of questions as both reviewers and reviewees! Making unconfirmed or false assumptions often leads to the negative repercussions of [unconscious bias and conscious bias](https://diversity.ucsf.edu/resources/unconscious-bias).
@@ -20,7 +20,7 @@ Our use of the term commandments is inspired by [The 10 Commandments of Navigati
 * Code must adhere to our [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices) and [Backend Practices](https://github.com/ifmeorg/ifme/wiki/Backend-Practices)
 * Test coverage is required and must follow our [Automated Testing](https://github.com/ifmeorg/ifme/wiki/Automated-Testing) practices.
 * We set up CircleCI, a continuous integration and delivery tool, to automatically run our tests and Codeclimate, a tool to run automated code quality checks, in pull requests. To save time, a reviewer does not have to point out syntax errors as the reviewee should update their code to meet Codeclimate's expectations. If a reviewee forgets to update their code based on Codeclimate's feedback before merging, a reviewer should kindly remind them to.
-* Sometimes Codeclimate is too picky! A PR is only mergeable to master when the CircleCI tests go green and a reviewer has approved it. If you're unable to make the Codeclimate tests go green because what it's asking for is unrelated to your changes or not a good ask, make a note of it in a PR comment. We will update our Codeclimate settings accordingly.
+* Sometimes Codeclimate is too picky! A PR is only mergeable to main when the CircleCI tests go green and a reviewer has approved it. If you're unable to make the Codeclimate tests go green because what it's asking for is unrelated to your changes or not a good ask, make a note of it in a PR comment. We will update our Codeclimate settings accordingly.
 * When describing a way to solve a coding problem, be concise and clear. You may link to articles that could help emphasize your point but don't overdo it. No one wants to be just told to read the manual.
 
 ## Review Cycles
@@ -33,13 +33,13 @@ Our use of the term commandments is inspired by [The 10 Commandments of Navigati
 * If a reviewer hasn't reviewed your code after a certain period of time you need it to be reviewed, kindly @ them in a comment in the PR with a reminder.
 * Oh no! You haven't heard back from your reviewer in a while. Unfortunately and fortunately, that's the nature of open source software. We're all working on this project voluntarily and it's important to create boundaries. As a mental health project, we gotta practice what we preach! Don't harass the reviewer to review your code. Post in #dev on Slack that you need a new pair of eyes to review.
 
-## Merging to Master
+## Merging to Main
 
 * Once the PR is approved, the reviewer can merge it or whoever else.
-* Monitor for a successful merge to master by checking the CircleCI build. You can find it for each commit in master [here](https://github.com/ifmeorg/ifme/commits/master)
-* If the build goes green, you're done! Your changes are deployed to master!
+* Monitor for a successful merge to main by checking the CircleCI build. You can find it for each commit in main [here](https://github.com/ifmeorg/ifme/commits/main)
+* If the build goes green, you're done! Your changes are deployed to main!
 * If it goes red, don't panic! There two scenarios:
   - _Flakey failing tests_: we've noticed that acceptance tests involving translations will sometimes fail because of a race condition. If that's the case, rebuild the test in CircleCI.
-  - _Valid failing tests_: the first thing to do is to revert the commit on master. Open a new PR when you've fixed the failing tests. Experiencing valid failing tests after merging to master should be unlikely because your PR must have passed tests before being merged to master.
+  - _Valid failing tests_: the first thing to do is to revert the commit on main. Open a new PR when you've fixed the failing tests. Experiencing valid failing tests after merging to main should be unlikely because your PR must have passed tests before being merged to main.
 
 What happens after? Well, [production deployment](https://github.com/ifmeorg/ifme/wiki/Production-Deployment)!
