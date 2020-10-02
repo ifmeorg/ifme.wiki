@@ -3,6 +3,10 @@
 * [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
 * [Installation](https://github.com/ifmeorg/ifme/wiki/Installation)
 
+# Learning Web Development through if-me.org
+
+These [slides](https://docs.google.com/presentation/d/1cjsIJkGZuTCrHss5J3NBCUeL3Zme3grPc_ufs71_1fg/edit?usp=sharing) were used to teach a workshop series with [Emergent Works](https://www.emergentworks.org/) (formerly the Code Cooperative). It also serves as a helpful walkthrough of our codebase.
+
 # Best Practices
 
 * [Frontend Practices](https://github.com/ifmeorg/ifme/wiki/Frontend-Practices)
