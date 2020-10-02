@@ -75,7 +75,7 @@ Thank you @discombobulateme for putting together this summary of what the macOS 
 <details>
   <summary>Summary of macOS installation (click to expand)</summary>
 
-<img src="https://github.com/ifmeorg/ifme/blob/master/public/wiki_images/macos-installation-map.png" usemap="#image-map" alt="Visual map of the macOS installation guide">
+<img src="https://github.com/ifmeorg/ifme/blob/main/public/wiki_images/macos-installation-map.png" usemap="#image-map" alt="Visual map of the macOS installation guide">
 
 <map name="image-map">
     <area target="" alt="Setting up your developer environment" title="Setting up your developer environment" href="https://github.com/ifmeorg/ifme/wiki/Installation#dev-environment" coords="8,437,323,641" shape="rect">
@@ -112,7 +112,7 @@ Get it on your App Store, this should also install git for you.
 
 ### Install Homebrew
 
-Install through the [Homebrew](http://brew.sh/) site or through the terminal: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`.
+Install through the [Homebrew](http://brew.sh/) site or through the terminal: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/main/install.sh)"`.
 
 ### Install Yarn
 
