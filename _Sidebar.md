@@ -1,9 +1,9 @@
 # Welcome
 
 * [Home](https://github.com/ifmeorg/ifme/wiki)
-* [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md)
+* [Code of Conduct](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md)
 * [Join Our Slack](https://github.com/ifmeorg/ifme/wiki/Join-Our-Slack)
-* [Contributing](https://github.com/ifmeorg/ifme/blob/master/CONTRIBUTING.md)
+* [Contributing](https://github.com/ifmeorg/ifme/blob/main/CONTRIBUTING.md)
   - [Contributor Appreciation](https://github.com/ifmeorg/ifme/wiki/Contributor-Appreciation)
   - [Contributor Blurb](https://github.com/ifmeorg/ifme/wiki/Contributor-Blurb)
   - [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
@@ -37,8 +37,8 @@
 
 # Templates
 
-* [Pull Request Template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/PULL_REQUEST_TEMPLATE.md)
-* [Issue Template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/ISSUE_TEMPLATE.md)
+* [Pull Request Template](https://raw.githubusercontent.com/ifmeorg/ifme/main/.github/PULL_REQUEST_TEMPLATE.md)
+* [Issue Template](https://raw.githubusercontent.com/ifmeorg/ifme/main/.github/ISSUE_TEMPLATE.md)
 
 # Work in Progress
   - [Single Page App Design](https://github.com/ifmeorg/ifme/wiki/Single-Page-App-Design)
