@@ -9,7 +9,7 @@
   - [Contributor Wellbeing](https://github.com/ifmeorg/ifme/wiki/Contributor-Wellbeing)
 * [Learning Resources](https://github.com/ifmeorg/ifme/wiki/Learning-Resources)
 * [Thought Leadership](https://github.com/ifmeorg/ifme/wiki/Thought-Leadership)
-* [Stickers](https://docs.google.com/forms/d/e/1FAIpQLSefDSXBzm1h6PLNgkndR34Vj1zbJyofGzjYEzoG0ZzOcI-txw/viewform)
+* [Stickers (Paused until further notice cause of COVID-19)](https://docs.google.com/forms/d/e/1FAIpQLSefDSXBzm1h6PLNgkndR34Vj1zbJyofGzjYEzoG0ZzOcI-txw/viewform)
 * [Donate](https://github.com/ifmeorg/ifme#donate)
 
 # App Overview
