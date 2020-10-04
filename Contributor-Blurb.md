@@ -2,7 +2,7 @@ In the spirit of open communication and community, we highly recommend that new
 contributors write a blurb on themselves, what mental health means to them, and
 why they are part of the project. The live page can be found [here](https://www.if-me.org/about).
 
-Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies here.
+Just a friendly reminder that our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md) applies here.
 
 # Requirements
 
