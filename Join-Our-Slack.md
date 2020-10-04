@@ -1,4 +1,4 @@
-We use [Slack](https://slack.com/) as our primary communication tool for contributors. You must read our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) before taking the next steps to join. Please note that we will not add you to our Slack workspace if your violate our Code of Conduct in your introductory email.
+We use [Slack](https://slack.com/) as our primary communication tool for contributors. You must read our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md) before taking the next steps to join. Please note that we will not add you to our Slack workspace if your violate our Code of Conduct in your introductory email.
 
 # Steps to Join
 
@@ -11,7 +11,7 @@ We use [Slack](https://slack.com/) as our primary communication tool for contrib
 
 # Slack Code of Conduct
 
-* Our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/master/code_of_conduct.md) applies to Slack as well.
+* Our [Code of Conduct](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md) applies to Slack as well.
 * Please review our [Feedback Guidelines](https://github.com/ifmeorg/ifme/wiki/Feedback-Guidelines) for giving effective feedback on our project.
 * In Slack channels, we encourage the use of threads when a conversation about a topic goes back and forth.
 * Use `@here` and `@channel` only if you want to communicate something to the entire channel.
