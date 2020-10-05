@@ -13,7 +13,7 @@ React in `client/` is written with Flow.. Part of this new codebase is also reva
 
 ## Linting
 
-Running `yarn lint` in the client directory will run [ESLint](https://eslint.org/), [Prettier](https://prettier.io/), and [Flow](https://flow.org).
+Running `yarn lint` in the client directory will run [ESLint](https://eslint.org/), [Prettier](https://prettier.io/), [Flow](https://flow.org) and [Stylelint](https://stylelint.io/).
 
 # Flow Types
 
