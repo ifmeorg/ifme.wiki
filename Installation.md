@@ -11,26 +11,27 @@ The app uses  **Ruby 2.6.6** and **Rails 6.0.3.3**. Please stick to these versio
 
 ## Docker
 
-Assuming [Docker](https://www.docker.com) is setup, you can start the server
-using
+Assuming [Docker](https://www.docker.com) is set up, you can start the server
+using. Additionally you will need to run a few one-time setup commands.
 
+First run the following one time command that builds the necessary images:
+```
+docker-compose build
+```
+
+After the images for running the app are created you will need to create the databases, run migrations, and seed test data:
+```
+docker-compose run app rake db:create db:migrate db:seed
+```
+
+You should be able to successfully run `up` to have the application run locally (*Note*: Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start)
 ```
 docker-compose up
 ```
 
-or open a shell using
-
+Or open a shell within the running `docker` image using:
 ```
 docker-compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
-```
-
-Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start.
-
-Once the application and database are running, there are a few housekeeping commands that must be run before the application can be accessed from the browser on the host machine. While the server is running, run the following in a new shell.
-
-This command creates the database and the tables:
-```
-docker-compose exec app bundle exec rake db:create db:migrate
 ```
 
 This command creates the webpack_bundle.css file. Even though the command is run in the Dockerfile, it has to be run after the app has started in order to generate the assets. There is probably a different way to do this, but for now, this will get you up and running on Docker!
