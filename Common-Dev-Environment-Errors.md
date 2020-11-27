@@ -16,6 +16,7 @@ If you've encountered an error that's not listed here and was able to resolve it
   * [PostgreSQL Version Incompatible in macOS + Homebrew](#postgresql-version-incompatible-in-macos--homebrew)
 * [Testing](#testing)
   * [Test Database Doesn't exist](#test-database-doesnt-exist)
+  * [Feature Tests on Windows using WSL](#feature-tests-on-windows-using-wsl)
 * [Running Dev Environment](#running-dev-environment)
   * [Devise could not find the Warden::Proxy instance on your request environment.](#devise-could-not-find-the-wardenproxy-instance-on-your-request-environment)
   * [Create the development and test databases (MacOS Mojave)](#create-the-development-and-test-databases-macos-mojave)
@@ -206,6 +207,61 @@ FATAL:  database "ifme_test" does not exist
 ```
 bin/rake db:create db:migrate RAILS_ENV=test
 ```
+
+### Feature Tests on Windows using WSL
+
+WSL by itself doesn't support a GUI yet so you can't use capybara to run feature/system specs in WSL terminal. You'll need to run it from a GUI environment to launch Chrome. 
+
+Make sure you install Google Chrome on WSL using the following:
+
+#### Installing Chrome
+
+```
+sudo apt-get update
+sudo apt-get install -y curl unzip xvfb libxi6 libgconf-2-4
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo apt install ./google-chrome-stable_current_amd64.deb
+```
+
+Check your chrome version: 
+
+```
+google-chrome --version
+```
+
+Install Chromedriver (make sure you replace the version number in `wget` with your chrome's version)
+
+```
+wget https://chromedriver.storage.googleapis.com/86.0.4240.22/chromedriver_linux64.zip
+unzip chromedriver_linux64.zip
+sudo mv chromedriver /usr/bin/chromedriver
+sudo chown root:root /usr/bin/chromedriver
+sudo chmod +x /usr/bin/chromedriver
+```
+
+You can check that chromedriver is installed and is using the correct version using the following:
+
+```
+chromedriver --version
+which chromedriver # should be /usr/bin/chromedriver
+```
+
+#### Setting up WSL via RDP
+
+```
+sudo apt update && sudo apt -y upgrade
+sudo apt -y install xfce4
+sudo apt-get install xrdp
+sudo cp /etc/xrdp/xrdp.ini /etc/xrdp/xrdp.ini.bak
+sudo sed -i 's/3389/3390/g' /etc/xrdp/xrdp.ini
+sudo sed -i 's/max_bpp=32/#max_bpp=32\nmax_bpp=128/g' /etc/xrdp/xrdp.ini
+sudo sed -i 's/xserverbpp=24/#xserverbpp=24\nxserverbpp=128/g' /etc/xrdp/xrdp.ini
+sudo /etc/init.d/xrdp start
+```
+
+In windows: run RDP, connect to `localhost:3390`, enter your username and password connecting to your WSL2 environment.
+
+You should now be in a virtual GUI of your WSL2 environment. You can open up a terminal in there to run feature and system specs. Chrome will popup in that environment to test.
 
 ## Running Dev Environment
 
