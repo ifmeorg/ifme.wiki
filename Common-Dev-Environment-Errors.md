@@ -2,6 +2,28 @@ If you've encountered an error that's not listed here and was able to resolve it
 
 *NOTE:* Consider restarting your terminal if you're noticing multiple commands not working.
 
+##### Table of Contents  
+
+* [Installation](#installation)  
+  * [Ruby](#ruby) 
+  * [Homebrew](#homebrew)
+  * [RVM and Gems](#rvm-and-gems)
+  * [libv8 and therubyracer (macOS 10.11+)](#libv8-and-therubyracer-macos-1011)
+  * [SSL (Windows)](#ssl-windows)
+  * [PostgreSQL Bad Connection](#postgresql-bad-connection)
+  * [PostgreSQL Incompatible Version](#postgresql-incompatible-version)
+  * [PostgreSQL Connection Bad](#postgresql-connection-bad)
+  * [PostgreSQL Version Incompatible in macOS + Homebrew](#postgresql-version-incompatible-in-macos--homebrew)
+* [Testing](#testing)
+  * [Test Database Doesn't exist](#test-database-doesnt-exist)
+* [Running Dev Environment](#running-dev-environment)
+  * [Devise could not find the Warden::Proxy instance on your request environment.](#devise-could-not-find-the-wardenproxy-instance-on-your-request-environment)
+  * [Create the development and test databases (MacOS Mojave)](#create-the-development-and-test-databases-macos-mojave)
+  * [No such file or directory: 'install'](#no-such-file-or-directory-install)
+* [App](#app)
+  * [Error screens when navigating to root, categories, or strategies screens while logged in](#error-screens-when-navigating-to-root-categories-or-strategies-screens-while-logged-in)
+
+
 ## Installation
 
 ### Ruby
@@ -25,6 +47,8 @@ rvm reinstall ruby
 ```
 rvm gemset pristine
 ```
+
+<a name="homebrew"/>
 
 ### Homebrew
 
