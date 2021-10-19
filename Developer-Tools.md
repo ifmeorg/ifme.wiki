@@ -17,6 +17,10 @@ We don't want access to developer tools preventing folks from having a positive 
 * [atom-pair](https://atom.io/packages/atom-pair) (Use in combination with a communication tool like Google Hangouts, Slack's built-in calls)
 * [Visual Studio Code Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) (Use in combination with a communication tool like Google Hangouts, Slack's built-in calls)
 
+## Dev Tools
+
+* [Deque Axe Accessibility Testing Chrome extension](https://www.deque.com/axe/)
+
 # Free Licenses to Tools
 
 Please direct message @julia on our contributor Slack workspace for access!
