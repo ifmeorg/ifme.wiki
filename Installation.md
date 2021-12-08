@@ -1,5 +1,25 @@
 The app uses  **Ruby 2.6.6** and **Rails 6.0.3.3**. Please stick to these versions.
 
+<details>
+  <summary>M1 Ruby 2.6.6 Install (click to expand)</summary>
+  
+  ### M1 Ruby Install
+  
+  Install using rbenv. You can find the installation guide [here](https://github.com/rbenv/rbenv).
+  If you get an implicit function declaration error, run the command:
+```
+RUBY_CFLAGS="-Wno-error=implicit-function-declaration" rbenv install 2.6.6
+```
+
+  Note: if you previously installed Ruby 2.6.6 with RVM, you must add this at the beginning of your $PATH in .zshrc:
+```
+/Users/username/.rbenv/shims:
+```
+
+  Run `bundle update ffi sassc`
+
+</details>
+
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
 * [Common Dev Environment Errors](https://github.com/ifmeorg/ifme/wiki/Common-Dev-Environment-Errors)
