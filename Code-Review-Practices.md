@@ -8,7 +8,7 @@ Our use of the term commandments is inspired by [The 10 Commandments of Navigati
 
 ## Collaboration
 
-* The [Contributor Convenant](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md) applies in every communication channel we have in our contributor community, code reviews are no exception.
+* The [Contributor Covenant](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md) applies in every communication channel we have in our contributor community, code reviews are no exception.
 * Code reviews are a learning experience for all parties involved so be cognizant of that. It's not an opportunity to shame others for knowing something or implementing something a certain way.
 * A lot of back and forth conversations in GitHub can create tension, so we recommend taking the conversation to another place if it's difficult to get your point across or understand something. Examples: one-on-one conversations on Slack or a voice/video call on Google Hangouts.
 * Ask lots of questions as both reviewers and reviewees! Making unconfirmed or false assumptions often leads to the negative repercussions of [unconscious bias and conscious bias](https://diversity.ucsf.edu/resources/unconscious-bias).
