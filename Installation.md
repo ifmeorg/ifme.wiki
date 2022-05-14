@@ -374,9 +374,20 @@ Authorized redirect URI as `http://localhost:3000/users/auth/facebook/callback`.
 
 #### Google API
 
-[Google API](https://console.developers.google.com) is used for location
-autocomplete, specifically the Maps JavaScript API (which needs to be activated).
-If you would like to use this feature in your local environment, please create]
+[Google API](https://console.developers.google.com) is used for location in the account profile and for saving Medication refill reminders to your calendar.
+
+To get location working, in the Maps API, enable the following:
+
+* Directions API
+* Distance Matrix API
+* Geocoding API
+* Maps Elevation API
+* Maps JavaScript API
+* Places API
+
+To get calendar working, enable the Google Calendar API.
+
+If you would like to use these feature in your local environment, please create]
 your own account, generate keys and update `GOOGLE_API_KEY` in
 `config/env/test.env` and `config/env/development.env`.
 
