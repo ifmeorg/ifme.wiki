@@ -346,7 +346,7 @@ generate keys, and update `PUSHER_APP_ID`, `PUSHER_KEY`, `PUSHER_SECRET`, and `P
 #### Google OAuth 2.0 IDs
 
 [Google OAuth 2.0 IDs](https://console.developers.google.com) is used for
-OAuth (Sign in with Google) and Calendars (refill dates for Medications).
+OAuth (Sign in with Google) and Calendars (refill dates for Medications and meetings for Groups).
 
 If you would like to use this feature in your local environment, please create
 your own account, generate keys and update `GOOGLE_CLIENT_ID` and
