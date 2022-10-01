@@ -55,3 +55,7 @@ rspec spec/compare_locales_support_spec.rb
 Your branch will be out of sync over time, and keys may be changed or added to the main branch. After syncing your branch to main you can run some tools to check against these changes to help identify them. The repository [ifmeorg/ifme-languagetools](https://github.com/ifmeorg/ifme-languagetools) contains scripts for comparing locales and offers writing style suggestions using a LanguageTool.org instance.
 
 Huge thanks to @sexybiggetje, who translated our site to Dutch, for working on this tool!
+
+## Translate our README
+
+Please translate our [README](https://github.com/ifmeorg/ifme/blob/main/README.md) as well and include a link to the newly translated README to the original and other translated files.
