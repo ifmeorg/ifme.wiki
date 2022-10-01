@@ -50,7 +50,7 @@ We have automated tests for i18n to make sure things don't go wrong.  These test
 rspec spec/compare_locales_support_spec.rb
 ```
 
-## Dotting your i's and crossing your t's
+## Dotting Your i's and Crossing Your t's
 
 Your branch will be out of sync over time, and keys may be changed or added to the main branch. After syncing your branch to main you can run some tools to check against these changes to help identify them. The repository [ifmeorg/ifme-languagetools](https://github.com/ifmeorg/ifme-languagetools) contains scripts for comparing locales and offers writing style suggestions using a LanguageTool.org instance.
 
