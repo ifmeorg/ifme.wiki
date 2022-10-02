@@ -12,9 +12,9 @@ The app uses  **Ruby 2.6.10** and **Rails 6.0.3.3**. Please stick to these versi
 ## Docker
 
 Assuming [Docker](https://www.docker.com) is set up, you can start the server
-using. Additionally you will need to run a few one-time setup commands.
+using. Additionally, you will need to run a few one-time setup commands.
 
-First run the following one time command that builds the necessary images:
+First, run the following one-time command that builds the necessary images:
 ```
 docker-compose build
 ```
@@ -58,7 +58,7 @@ config.vm.network :forwarded_port, guest: 3000, host: 3000
 
 After that, run `vagrant up`. Then you're ready to run `vagrant ssh`!
 
-Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, run `sudo apt-get update`. Now, you will want to follow-up the steps under the next "Locally" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
+Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, run `sudo apt-get update`. Now, you will want to follow up the steps under the next "Locally" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
 
 </details>
 
@@ -374,9 +374,9 @@ Authorized redirect URI as `http://localhost:3000/users/auth/facebook/callback`.
 
 #### Google API
 
-[Google API](https://console.developers.google.com) is used for location in the account profile and for saving Medication refill reminders to your calendar.
+[Google API](https://console.developers.google.com) is used for a location in the account profile and for saving Medication refill reminders to your calendar.
 
-To get location working, in the Maps API, enable the following:
+To get the location working, in the Maps API, enable the following:
 
 * Directions API
 * Distance Matrix API
@@ -385,9 +385,9 @@ To get location working, in the Maps API, enable the following:
 * Maps JavaScript API
 * Places API
 
-To get calendar working, enable the Google Calendar API.
+To get the calendar working, enable the Google Calendar API.
 
-If you would like to use these feature in your local environment, please create]
+If you would like to use these features in your local environment, please create]
 your own account, generate keys and update `GOOGLE_API_KEY` in
 `config/env/test.env` and `config/env/development.env`.
 
@@ -397,8 +397,7 @@ with step by step instructions if you get lost in the process.
 #### Cloudinary
 
 [Cloudinary](https://cloudinary.com) is used to store profile pictures. If you
-would like to use this feature in your local environment, please create your own
-]account, generate keys, and update `CLOUDINARY_CLOUD_NAME`,
+would like to use this feature in your local environment, please create your own account, generate keys, and update `CLOUDINARY_CLOUD_NAME`,
 `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`,  and `CLOUDINARY_SECURE_URL` in `config/env/test.env` and
 `config/env/development.env`.
 
