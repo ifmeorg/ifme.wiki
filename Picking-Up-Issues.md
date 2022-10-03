@@ -2,6 +2,8 @@ Contributors should only pick up **one** issue at a time and must assign themsel
 
 If you need help figuring out what to work on, let us know in Slack.
 
+Check out our guide on [Creating Issues](https://github.com/ifmeorg/ifme/wiki/Creating-Issues) if you haven't already!
+
 # Etiquette
 
 * If you can no longer work on an issue, please un-assign yourself.
