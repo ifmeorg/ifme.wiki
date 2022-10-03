@@ -18,6 +18,6 @@ locally or on production. Please mention the operating system and browser (versi
 
 Please follow the instructions in the [issue template](https://raw.githubusercontent.com/ifmeorg/ifme/main/.github/ISSUE_TEMPLATE.md) that appears when creating a new issue.
 
-## Picking Up Issues
+# Picking Up Issues
 
 Check out our guide on [Picking Up Issues](https://github.com/ifmeorg/ifme/wiki/Picking-Up-Issues)!
