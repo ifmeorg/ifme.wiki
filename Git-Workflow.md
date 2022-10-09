@@ -23,3 +23,11 @@ Periodically, you'll need to sync your repo with mine (the upstream). GitHub has
 2. [Syncing a Fork](https://help.github.com/articles/syncing-a-fork/)
   - On that page, it shows how to merge the main branch (steps 4 & 5).
 3. When your patch is completed, do not merge your patch into the main branch of your locally cloned fork. Your patch will be merged when you sync with the remote fork.
+
+# Checking Out Someone Else's Fork
+
+This is useful if you're doing a [code review](https://github.com/ifmeorg/ifme/wiki/Code-Review-Practices) and you want to demo someone's changes in your dev environment.
+
+1. Add someone's remote fork: `git remote add [username] https://github.com/[username]/ifme.git`
+2. Fetch their fork: `git fetch [username]`
+3. Checkout a specific branch: `git checkout --track [username]/[branch name]`
