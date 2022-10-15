@@ -142,8 +142,6 @@ then start the postgres server:
 
 `postgres -D /usr/local/var/postgres`
 
-For more information, follow this [guide](http://exponential.io/blog/2015/02/21/install-postgresql-on-mac-os-x-via-brew/)
-for a more detailed setup
 </details>
 
 <details>
