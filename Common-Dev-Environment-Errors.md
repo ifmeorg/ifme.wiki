@@ -21,6 +21,8 @@ If you've encountered an error that's not listed here and was able to resolve it
   * [Devise could not find the Warden::Proxy instance on your request environment.](#devise-could-not-find-the-wardenproxy-instance-on-your-request-environment)
   * [Create the development and test databases (MacOS Mojave)](#create-the-development-and-test-databases-macos-mojave)
   * [No such file or directory: 'install'](#no-such-file-or-directory-install)
+  * [exec ./docker-entrypoint.sh: no such file or directory](#exec-docker-entrypointsh-no-such-file-or-directory)
+  * [client.1 | sh: 1: bin/client.sh: not found](#client1--sh-1-binclientsh-not-found)
 * [App](#app)
   * [Error screens when navigating to root, categories, or strategies screens while logged in](#error-screens-when-navigating-to-root-categories-or-strategies-screens-while-logged-in)
 
@@ -334,7 +336,27 @@ sudo apt-get update
 sudo apt-get install yarn
 ```
 
+### exec ./docker-entrypoint.sh: no such file or directory
+While executing command `docker-compose up` you may get this error
 
+#### Error
+```
+exec ./docker-entrypoint.sh: no such file or directory
+```
+
+#### Solution
+Open this file `./docker-entrypoint.sh` in VS Code and change the 'End of Line Sequence' from CRLF to LF and save the file then rerun `docker-compose up` command.
+
+### client.1 | sh: 1: bin/client.sh: not found
+While executing command `docker-compose up` you may get this error
+
+#### Error
+```
+ ifme-app-1  | 00h00m00s client.1 | sh: 1: bin/client.sh: not found
+```
+
+#### Solution
+Open this file `bin/client.sh` in VS Code and change the 'End of Line Sequence' from CRLF to LF and save the file then rerun `docker-compose up` command.
 
 ## App
 
