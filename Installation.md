@@ -7,7 +7,7 @@ The app uses  **Ruby 2.6.10** and **Rails 6.0.4.8**. Please stick to these versi
 # Dev Environment
 
 <details>
-  <summary>Docker [Fastest, especially recommended for Windows users] (click to expand)</summary>
+  <summary>Docker [Works best for macOS (Apple Chip) and Windows users] (click to expand)</summary>
 
 ## Docker
 
@@ -44,7 +44,7 @@ If you're seeing any errors related to gems that need updating running `docker-c
 </details>
 
 <details>
-  <summary>Vagrant [If you don't want to install locally, especially recommended for Windows users] (click to expand)</summary>
+  <summary>Vagrant [Works best for Windows users] (click to expand)</summary>
 
 ## Vagrant
 
@@ -63,7 +63,7 @@ Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, 
 </details>
 
 <details>
-  <summary>Locally [Recomended if you want to run the environment on your machine, works best for macOS and Linux users] (click to expand)</summary>
+  <summary>Locally [Works best for macOS (Intel) and Linux users] (click to expand)</summary>
 
 ## For Windows Subsystem for Linux (WSL) users
 
