@@ -1,4 +1,4 @@
-The app uses  **Ruby 3.1.4** and **Rails 7.0.4.3**. Please stick to these versions.
+The app uses  **Ruby 3.1.4** and **Rails 7.0.6**. Please stick to these versions.
 
 * [Developer Tools](https://github.com/ifmeorg/ifme/wiki/Developer-Tools)
 * [Git Workflow](https://github.com/ifmeorg/ifme/wiki/Git-Workflow)
