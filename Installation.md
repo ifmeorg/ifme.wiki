@@ -28,7 +28,7 @@ docker compose run app bundle exec rake db:seed
 
 You should be able to successfully run `up` to have the application run locally (*Note*: Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start)
 ```
-docker-compose up
+docker compose up
 ```
 
 Or open a shell within the running `docker` image using:
