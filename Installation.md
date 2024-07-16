@@ -16,12 +16,14 @@ using. Additionally, you will need to run a few one-time setup commands.
 
 First, run the following one-time command that builds the necessary images:
 ```
-docker-compose build
+docker compose build
 ```
 
 After the images for running the app are created you will need to create the databases, run migrations, and seed test data:
 ```
-docker-compose run app rake db:create db:migrate db:seed
+docker compose run app bundle exec rake db:create
+docker compose run app bundle exec rake db:migrate 
+docker compose run app bundle exec rake db:seed
 ```
 
 You should be able to successfully run `up` to have the application run locally (*Note*: Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start)
@@ -31,15 +33,15 @@ docker-compose up
 
 Or open a shell within the running `docker` image using:
 ```
-docker-compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
+docker compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
 ```
 
 This command creates the webpack_bundle.css file. Even though the command is run in the Dockerfile, it has to be run after the app has started in order to generate the assets. There is probably a different way to do this, but for now, this will get you up and running on Docker!
 ```
-docker-compose exec app bundle exec rails assets:precompile
+docker compose exec app bundle exec rails assets:precompile
 ```
 
-If you're seeing any errors related to gems that need updating running `docker-compose build` to rebuild your image should fix things!
+If you're seeing any errors related to gems that need updating running `docker compose build` to rebuild your image should fix things!
 
 </details>
 
@@ -456,7 +458,7 @@ bin/start_app
 
 If you have installed the app through Docker, start the local server:
 ```
-docker-compose up
+docker compose up
 ```
 
 To view the app, go to `http://localhost:3000`.
