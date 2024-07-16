@@ -71,6 +71,9 @@ Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, 
 
 Setting the project up on the Linux installation within WSL is certainly possible. Please proceed by following all Linux instructions within your Linux environment on Windows. Because Windows and the Linux subsystem share ports, it's important that you don't have things like Postgres running on both environments concurrently, as that may prevent Linux from running the application properly.
 
+Installation guidelines for WSL can be found [here](https://learn.microsoft.com/en-us/windows/wsl/install).
+
+
 ## For macOS users
 
 Thank you @discombobulateme for putting together this summary of what the macOS installation looks like!
