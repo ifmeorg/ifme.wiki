@@ -12,7 +12,7 @@ The app uses  **Ruby 3.1.4** and **Rails 7.0.8.1**. Please stick to these versio
 ## Docker
 
 Assuming [Docker](https://www.docker.com) is set up, you can start the server
-using. Additionally, you will need to run a few one-time setup commands.
+using. See the [Get Started](https://docs.docker.com/get-started/get-docker/) guide for your operating system. Additionally, you will need to run a few one-time setup commands.
 
 First, run the following one-time command that builds the necessary images:
 ```
