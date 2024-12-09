@@ -4,6 +4,12 @@
 rspec
 ```
 
+When using Docker run:
+
+```
+docker-compose run app bundle exec rspec
+```
+
 # Specific Tests
 ## Specific File
 ```
