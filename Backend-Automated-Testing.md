@@ -4,12 +4,12 @@
 rspec
 ```
 
-When using Docker run:
+When using Docker, run:
 
 ```
 $ docker compose build
 $ docker-compose run app bundle exec rake assets:precompile
-$ docker-compose run app bundle exec rspec
+$ docker-compose -f docker-compose.test.yml run app bundle exec rspec
 ```
 
 # Specific Tests
