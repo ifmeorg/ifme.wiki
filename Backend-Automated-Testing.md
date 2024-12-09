@@ -7,6 +7,7 @@ rspec
 When using Docker run:
 
 ```
+$ docker compose build
 $ docker-compose run app bundle exec rake assets:precompile
 $ docker-compose run app bundle exec rspec
 ```
