@@ -11,8 +11,19 @@ The app uses  **Ruby 3.1.4** and **Rails 7.0.8.1**. Please stick to these versio
 
 ## Docker
 
-Assuming [Docker](https://www.docker.com) is set up, you can start the server
-using. See the [Get Started](https://docs.docker.com/get-started/get-docker/) guide for your operating system. Additionally, you will need to run a few one-time setup commands.
+### 🚀 Setting Up IfMe Locally with Docker
+
+Hey there! 👋 If you want to set up IfMe locally using Docker, you’re in the right place. Don’t worry if you’re new to this—I'll walk you through everything step by step. Just follow along, and you’ll have the app running in no time!
+
+Before You Start, make sure you have:
+
+* ✅ [Docker](https://www.docker.com) installed on your computer.
+* ✅ [Docker Compose](https://docs.docker.com/get-started/get-docker/)  installed as well.
+
+Once you’ve got that sorted, let’s get started! 🚀
+
+***
+
 
 First, run the following one-time command that builds the necessary images:
 ```
