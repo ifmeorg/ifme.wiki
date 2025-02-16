@@ -46,26 +46,8 @@ If you're seeing any errors related to gems that need updating running `docker c
 </details>
 
 <details>
-  <summary>Vagrant [Works best for Windows users] (click to expand)</summary>
-
-## Vagrant
-
-Assuming [Vagrant](https://www.vagrantup.com/docs/installation/) is setup (make sure you install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) as well), run `vagrant init hashicorp/precise32` in the `ifme` directory.
-
-Then add the following in the auto-generated Vagrantfile:
-
-```
-config.vm.network :forwarded_port, guest: 3000, host: 3000
-```
-
-After that, run `vagrant up`. Then you're ready to run `vagrant ssh`!
-
-Within the Vagrant box, you must do `cd /vagrant` to access our codebase. Next, run `sudo apt-get update`. Now, you will want to follow up the steps under the next "Locally" section inside of your box! Refer to installation steps for Linux, specifically Ubuntu.
-
-</details>
-
-<details>
-  <summary>Locally [Works best for macOS (Intel) and Linux users] (click to expand)</summary>
+ 
+   <summary>Locally [Works best for macOS (Intel) and Linux users] (click to expand)</summary>
 
 ## For Windows Subsystem for Linux (WSL) users
 
