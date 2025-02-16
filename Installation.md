@@ -24,36 +24,72 @@ Once you’ve got that sorted, let’s get started! 🚀
 
 ***
 
+### Step 1: Build the App (This Might Take a Bit)
 
-First, run the following one-time command that builds the necessary images:
+First, open your terminal and run the following one-time command that builds the necessary images:
 ```
 docker compose build
 ```
+This step downloads all the necessary dependencies and sets up the environment. While it might take a few minutes, you can grab a coffee while it works. 
 
-After the images for running the app are created you will need to create the databases, run migrations, and seed test data:
+***
+
+### Step 2: Setup the Database 
+
+Now that the images for running the app are created, you will need to create the databases, run migrations, and seed test data:
 ```
 docker compose run app bundle exec rake db:create
 docker compose run app bundle exec rake db:migrate 
 docker compose run app bundle exec rake db:seed
 ```
+What these do?
 
-You should be able to successfully run `up` to have the application run locally (*Note*: Running docker-compose for the first time will take more than a few minutes. Get yourself some coffee or tea and wait for the application to start)
+* `db:create `→ Creates a fresh database.
+* `db:migrate `→ Sets up all the necessary tables.
+* `db:seed` → Fills your database with some test data.
+*** 
+
+### Step 3: Start the App 🎉
+
+Now for the fun part—starting the application! Run:
 ```
 docker compose up
 ```
+This will launch IfMe on your local machine. 🚀 The first time might take a while, but after that, it’ll be much faster.
 
-Or open a shell within the running `docker` image using:
+*** 
+### (Optional) Step 4: Open a Shell Inside Docker
+If you ever need to run additional commands inside the running app, you can open a shell by running:
 ```
 docker compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
 ```
+This lets you interact with the app as if you were inside the container.
 
-This command creates the webpack_bundle.css file. Even though the command is run in the Dockerfile, it has to be run after the app has started in order to generate the assets. There is probably a different way to do this, but for now, this will get you up and running on Docker!
+*** 
+
+### Step 5: Fix Missing Styles (If Needed)
+
+If your app is running but styles look broken or missing, don’t worry! You just need to generate the frontend assets. Run:
 ```
 docker compose exec app bundle exec rails assets:precompile
 ```
+This command creates the webpack_bundle.css file. Even though it’s already included in the Dockerfile, it needs to be rerun after the app starts to generate the assets properly. There might be a better way to automate this, but for now, this will get you up and running! 
+*** 
 
-If you're seeing any errors related to gems that need updating running `docker compose build` to rebuild your image should fix things!
+### Troubleshooting: If Something Breaks 🛠️
+If you get errors about gems being outdated, you can try rebuilding everything with:
 
+```
+docker compose build
+```
+This will refresh the setup and fix most issues.
+
+*** 
+### What’s Next?
+If everything works, congratulations! Your local version of IfMe should now be up and running. Next, you might want to:
+
+* Check the logs: Run `docker compose` logs -f to see what’s happening in real-time.
+* Start contributing! Look for issues to work on and help improve IfMe.
 </details>
 
 <details>
