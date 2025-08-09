@@ -13,12 +13,11 @@ The app uses  **Ruby 3.1.4** and **Rails 7.0.8.1**. Please stick to these versio
 
 ### 🚀 Setting Up IfMe Locally with Docker
 
-Hey there! 👋 I'll walk you through the step-by-step process of setting up IfMe locally in your development environment. All you need to do is to follow the process carefully, and you’ll have the app running in no time!
+Hey there! 👋 We'll walk you through the step-by-step process of setting up the repo locally in your development environment. All you need to do is to follow the process carefully, and you’ll have the app running in no time!
 
-Before You Start, make sure you have:
+Before you start, make sure you have:
 
-* ✅ [Docker](https://www.docker.com) installed on your computer.
-* ✅ [Docker Compose](https://docs.docker.com/get-started/get-docker/)  installed as well.
+* ✅ [Docker](https://docs.docker.com/get-started/get-docker) installed on your computer and are signed in.
 
 Once you’ve got that sorted, let’s get started! 🚀
 
