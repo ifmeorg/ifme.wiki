@@ -60,7 +60,7 @@ This will launch IfMe on your local machine. 🚀 The first time might take a wh
 ### (Optional) Step 4: Open a Shell Inside Docker
 If you ever need to run additional commands inside the running app, you can open a shell by running:
 ```
-docker compose -f docker-compose.yml -f docker-compose.test.yml run --rm app
+docker compose -f docker-compose.yml -f docker-compose.test.yml run --rm app /bin/sh
 ```
 This lets you interact with the app as if you were inside the container.
 
