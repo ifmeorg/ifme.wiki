@@ -37,9 +37,7 @@ This step downloads all the necessary dependencies and sets up the environment. 
 
 Now that the images for running the app are created, you will need to create the databases, run migrations, and seed test data:
 ```
-docker compose run app bundle exec rake db:create
-docker compose run app bundle exec rake db:migrate 
-docker compose run app bundle exec rake db:seed
+docker compose run app bundle exec rake db:create && docker compose run app bundle exec rake db:migrate && docker compose run app bundle exec rake db:seed
 ```
 What these do?
 
